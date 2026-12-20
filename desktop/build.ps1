@@ -1,5 +1,6 @@
-param([switch]$Verify, [switch]$Restore, [switch]$StageOnly)
+param([switch]$Verify, [switch]$Restore, [switch]$RestoreRuntime, [switch]$StageOnly)
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.Drawing
@@ -8,7 +9,21 @@ $cache = Join-Path $root '.local'
 $sdk = Join-Path $cache 'webview\sdk'
 $version = '1.0.2903.40'
 $node = (Get-Command node.exe).Source
-$llama = Split-Path (& $node -p "require('./local.cjs').findRuntime()")
+$llamaVersion = 'b11671'
+if ($RestoreRuntime) {
+    $runtime = Join-Path $cache "llama-$llamaVersion"
+    [IO.Directory]::CreateDirectory($cache) | Out-Null
+    $archive = "$runtime.zip"
+    $url = "https://github.com/ggml-org/llama.cpp/releases/download/$llamaVersion/llama-$llamaVersion-bin-win-vulkan-x64.zip"
+    Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $archive
+    if ((Get-FileHash -LiteralPath $archive).Hash -ne '53758a131e48b51b284a41cec997a89446286b90340dd30f33f7e2532d1b7195') {
+        throw 'llama.cpp runtime hash mismatch'
+    }
+    $llama = Join-Path $runtime ([guid]::NewGuid().ToString('N'))
+    [IO.Compression.ZipFile]::ExtractToDirectory($archive,$llama)
+} else {
+    $llama = Split-Path (& $node -p "require('./local.cjs').findRuntime()")
+}
 if ($Restore) {
     [IO.Directory]::CreateDirectory((Split-Path $sdk)) | Out-Null
     if (-not (Test-Path -LiteralPath $sdk)) {
@@ -19,7 +34,7 @@ if ($Restore) {
     }
     $nodeVersion = & $node -v
     Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/nodejs/node/$nodeVersion/LICENSE" -OutFile "$cache\LICENSE-node.txt"
-    Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/ggml-org/llama.cpp/b11671/LICENSE" -OutFile "$cache\LICENSE-llama.txt"
+    Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/ggml-org/llama.cpp/$llamaVersion/LICENSE" -OutFile "$cache\LICENSE-llama.txt"
 }
 & $node build.cjs
 if ($LASTEXITCODE) { throw 'Page build failed' }
@@ -37,6 +52,19 @@ Copy-Item -LiteralPath $node -Destination $stage
 Copy-Item -LiteralPath "$llama\llama-server.exe","$llama\llama-server-impl.dll","$llama\llama.dll","$llama\llama-common.dll","$llama\mtmd.dll","$llama\libomp.dll","$llama\LICENSE-LLVM-OpenMP" -Destination "$stage\runtime"
 Copy-Item -Path "$llama\ggml*.dll" -Destination "$stage\runtime"
 $binaryDir = Split-Path $node
+# Official Node archives do not bundle the app-local Visual C++ runtime.
+if (-not (Test-Path -LiteralPath "$binaryDir\concrt140.dll")) {
+    $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+    $vs = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Redist.14.Latest -property installationPath
+    if (-not $vs) { throw 'Install the Visual Studio x64 Visual C++ Redistributable component.' }
+    $crt = Get-ChildItem -Path "$vs\VC\Redist\MSVC\*\x64\Microsoft.VC*.CRT" -Directory |
+        Sort-Object FullName -Descending | Select-Object -First 1
+    if (-not $crt) { throw 'No x64 Visual C++ runtime found.' }
+    $binaryDir = $crt.FullName
+}
+foreach ($file in 'concrt140.dll','msvcp140.dll','vcruntime140.dll','vcruntime140_1.dll') {
+    if (-not (Test-Path -LiteralPath "$binaryDir\$file")) { throw "Missing C++ runtime file: $file" }
+}
 Copy-Item -Path "$binaryDir\msvcp140*.dll","$binaryDir\vcruntime140*.dll","$binaryDir\concrt140.dll" -Destination $stage
 # Both node.exe and the model runtime can find the bundled C++ runtime.
 $zip = Join-Path $temp 'app.zip'

@@ -70,7 +70,26 @@ node tests/mark5-rescore.cjs
 
 ## 发布纯净包
 
-以后每个 Release 都使用 [release/showtime.py](release/showtime.py) 打包。发版前同步脚本、程序和 [Release 说明](release/NOTES.md) 中的版本号及下载链接。完成网页、插件和桌面构建后，在仓库根目录用 Python 3.9+ 运行以下命令。
+### GitHub Actions 自动发布
+
+为要发布的提交推送新的稳定版 tag。以下命令以 `v0.22.0` 为例。
+
+```sh
+git tag -a v0.22.0 -m "Showtime v0.22.0"
+git push origin refs/tags/v0.22.0
+```
+
+[Clean release](.github/workflows/release.yml) 仅在推送新的 `v主版本.次版本.修订号` tag 时发布。分支推送、预发布 tag、移动或删除已有 tag 均不会发布。在 **Actions → Clean release → Run workflow** 可手动试跑，下载保留 7 天的构建产物。手动运行始终跳过发布，版本号取自 [Codex 生成插件清单](plugins/max-cooking/.codex-plugin/plugin.json)。
+
+1. Windows 任务在临时检出目录中将 tag 写入网页、生成插件和启动说明，渲染 [Release 说明模板](release/NOTES.md)，不回写源码。
+2. 构建网页和插件，运行全部 Node 测试、词库和评分回归检查。恢复并校验桌面依赖，编译 Windows x64 程序，打包后解压检查词库、版本、校验值和两个插件。
+3. 只有发布任务可写入 Release。它核对 tag 所指的提交，创建草稿，上传三个 ZIP 并比对 GitHub 返回的 SHA-256，全部一致后才公开。发布说明会附上 GitHub 自动生成的变更记录。无需配置个人令牌。
+
+同名 Release 或草稿不会被覆盖。若上传中断，先检查对应草稿，确认是失败任务留下的草稿后再删除该草稿并重跑工作流。已公开的版本需要修复时，请使用新版本号。
+
+### 本地打包
+
+本地使用同一份插件清单中的版本号。完成网页、插件和[桌面构建](desktop/README.md)后，在仓库根目录用 Python 3.9+ 运行以下命令。
 
 ```sh
 python release/showtime.py

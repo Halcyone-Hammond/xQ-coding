@@ -6,7 +6,9 @@ from io import StringIO
 
 base = Path(__file__).resolve().parents[1]
 os.chdir(base)
-version = '0.21.0'
+version = json.loads(Path('plugins/max-cooking/.codex-plugin/plugin.json').read_bytes())['version']
+if not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version):
+    raise ValueError('Invalid release version')
 app = 'MAX-COOKING-v'+version
 output = base / 'dist' / ('v'+version)
 full_zip = app+'-Showtime.zip'

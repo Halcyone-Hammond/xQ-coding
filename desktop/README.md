@@ -13,6 +13,8 @@
 
 ## 开发与验证
 
+GitHub Actions 使用 `./desktop/build.ps1 -Restore -RestoreRuntime`。这个组合从上游下载指定版本的 WebView2 SDK 和 llama.cpp Windows x64 Vulkan 运行库，验证 SHA-256 后解压到 `.local`，不依赖预装的 llama.cpp。Node 目录缺少 C++ 运行库时，脚本通过 Visual Studio Installer 的 vswhere 查找 x64 Visual C++ Redistributable 组件。构建无需 GGUF 权重。
+
 在仓库根目录构建，使用 Windows 的 64 位 .NET Framework 编译器和 PowerShell。构建机使用 Node 24.24.0、llama.cpp b11671 Windows x64 Vulkan、Microsoft.Web.WebView2 1.0.2903.40。需要能找到 node.exe 和 llama-server.exe。可指定环境变量 LLAMA_SERVER。首次准备 SDK 和许可文件可运行 `desktop\build.ps1 -Restore`，之后运行 `desktop\build.ps1`。加 `-StageOnly` 可仅构建到新的临时目录并返回文件路径，方便在旧程序运行时先验证资源。构建缓存保存在 `.local`，无需随 EXE 分发。
 
 `-Verify` 编译独立的隐藏测试窗口。只有执行测试程序才会提交两道本机样题。正式包不包含该窗口的测试逻辑。测试代码记录最终正文和模型可见字段，不读取推理字段。用 `node tests/record-desktop.cjs` 校对并导出这两份记录。生成器界面与记录必须逐字相同，模型 ID 必须匹配，且每题正好一次 POST。

@@ -1,0 +1,103 @@
+name: Clean release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: clean-release-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.event.created
+    runs-on: windows-2025
+    timeout-minutes: 35
+    outputs:
+      tag: ${{ steps.version.outputs.tag }}
+      commit: ${{ steps.version.outputs.commit }}
+      artifact: clean-release-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Prepare version and release notes
+        id: version
+        env:
+          RELEASE_TAG: ${{ github.event_name == 'push' && github.ref_name || '' }}
+        run: |
+          python release/prepare.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          "commit=$(git rev-parse HEAD)" >> $env:GITHUB_OUTPUT
+      - name: Build web app and plugins
+        run: |
+          node build.cjs && node build-plugin.cjs && node build-mark.cjs
+      - name: Run regression tests
+        run: |
+          node --test "tests/*.test.cjs" && node tests/v020-report.cjs && node tests/mark5-rescore.cjs
+      - name: Build Windows x64 desktop application
+        run: ./desktop/build.ps1 -Restore -RestoreRuntime
+      - name: Package and test all three ZIPs
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: python release/showtime.py && python release/verify.py "$env:TAG"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: clean-release-${{ github.run_attempt }}
+          path: |
+            dist/${{ steps.version.outputs.tag }}/*.zip
+            dist/NOTES.md
+            dist/SHA256SUMS.txt
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref_type == 'tag' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.build.outputs.artifact }}
+      - name: Verify tag and publish only the three clean packages
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ needs.build.outputs.tag }}
+          COMMIT: ${{ needs.build.outputs.commit }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GH_REPO/commits/$TAG" --jq .sha)" = "$COMMIT"
+          existing=$(gh api --paginate "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name')
+          if grep -Fxq "$TAG" <<< "$existing"; then
+            echo "::error::A release or draft for $TAG already exists. Review it before retrying."
+            exit 1
+          fi
+          cd "$TAG"
+          sha256sum --check --strict ../SHA256SUMS.txt
+          gh release create "$TAG" --verify-tag --draft --title "MAX COOKING · Showtime $TAG" \
+            --notes "$(cat ../NOTES.md)" --generate-notes \
+            "MAX-COOKING-$TAG-Showtime.zip#完整包 · Windows / Web" \
+            "MAX-COOKING-plugins-$TAG.zip#插件包 · Codex / Claude Code（不保证 Claude Code 可用）" \
+            "xQc-Mark-v5.zip#评分包 · xQc-Mark 5"
+          id=$(gh release view "$TAG" --json databaseId --jq .databaseId)
+          gh api "repos/$GH_REPO/releases/$id" \
+            --jq '.assets[] | [(.digest | ltrimstr("sha256:")), .name] | join("  ")' > ../uploaded.txt
+          diff -u <(sort ../SHA256SUMS.txt) <(sort ../uploaded.txt)
+          test "$(gh api "repos/$GH_REPO/commits/$TAG" --jq .sha)" = "$COMMIT"
+          gh release edit "$TAG" --draft=false
