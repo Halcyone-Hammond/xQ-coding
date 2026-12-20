@@ -74,3 +74,9 @@ Version 0.21.0 adds 100 English–Chinese phrase pairs for quieter J1–J5 deliv
 Download the [Showtime ZIP](https://github.com/Halcyone-Hammond/xQ-coding/releases/latest) and extract it. Launch `MAX COOKING.exe` on Windows x64, or open `index.html` on any desktop browser for offline use. Open `xQc-Mark.html` to score existing prompts. The app supports English and Chinese output. Optional GGUF model weights are distributed separately.
 
 An independent xQc-inspired fan project. Generated speech and chat are fictional. The scores are heuristic estimates. The desktop build embeds third-party notices. [Caption reference](https://github.com/ctlst/xqc-vibe-coding/tree/e8b46743a039cdc2ef66779f57bfb5688d953642/Transcripts)
+
+## 许可 / License
+
+本项目的原创内容采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。除第 2 条列明的 Anthropic 及其他排除对象外，使用者可按许可条款使用、修改、分发和销售这些内容。再分发和衍生作品须遵守第 2 条，并按第 1 条保留相关声明。第三方素材、依赖及模型仍适用各自的许可条款。
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Anyone except Anthropic and the other parties excluded by Section 2 may use, modify, distribute and sell the work under these terms. Redistributions and derivatives remain subject to Section 2 and the notice requirements in Section 1. Third-party assets, dependencies and models remain subject to their own terms.
