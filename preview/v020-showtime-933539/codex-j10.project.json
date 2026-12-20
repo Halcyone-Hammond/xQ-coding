@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "lexiconVersion": 3,
+  "levels": {
+    "J": 10,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "mode": "tibo-reset",
+  "primalRage": true,
+  "language": "EN",
+  "seed": 933539,
+  "brief": {
+    "text": "I wanna make a movie of my China trip, Macau only.",
+    "fixed": ""
+  },
+  "format": "single-0.7",
+  "locks": {},
+  "draft": {
+    "kind": "model",
+    "edited": false,
+    "text": "Okay, okay, I know EXACTLY what I want! I wanna make a movie of my China trip, Macau only.\n\nIf I'm filming Macau at night, look where my thumb goes when I turn. I’m calling it before I click. I got my thumb out this time. I go, look, LOOK— My thumb covers half of Macau. I WAS BLOCKING THE WIND! Dude, I want a refund in channel points. Chat, “Move your thumb down a little.”\n\nCut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb! And then it’s— Chik—pah!\n\nWait, chat, “Your thumb gets a transition?” BRO, GIVE ME TWO SECONDS! MY THUMB GOES LEFT, WE'RE SOMEWHERE ELSE!\n\nI'm trying to get my thumb OUT and now I need it— I need it BACK!\n\nPut a small crew on that for me. Get an editor to match the direction my thumb moves!\n\nBro, I said “THUMB” and now I can’t UNSEE IT! When my thumb clears, put me across Macau. Do it!",
+    "source": "[\"I wanna make a movie of my China trip, Macau only.\",\"\",\"EN\"]",
+    "tuning": "[[10,4,7,6,8,5,4],933539]",
+    "model": "Codex · max-cooking:xqcify",
+    "notice": "",
+    "cookedCode": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539"
+  }
+}

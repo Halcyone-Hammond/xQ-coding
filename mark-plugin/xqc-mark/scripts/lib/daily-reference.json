@@ -1,0 +1,176 @@
+{
+  "sources": [
+    {
+      "file": "curriculum.js",
+      "sha256": "bf0ac1c149169b94143ceb2ea563ac00b8f90138860e8db908bffa80d07d5777"
+    },
+    {
+      "file": "curriculum-2.js",
+      "sha256": "6263f2dbb77fe116fc18c27c85abca6f4aa415290ac0d0642f3b4eff20635748"
+    }
+  ],
+  "calibration": {
+    "ids": [
+      "02-human-root",
+      "04-lock-it-in",
+      "14-astra-rarities",
+      "14-astra-one-of-one",
+      "17-git-thing",
+      "pg-23-new-era",
+      "pg-25-25-animations",
+      "pg-33-elevenlabs"
+    ],
+    "samples": 8,
+    "words": 802,
+    "meanBeat": 4.745562130177515,
+    "meanSentence": 7.711538461538462,
+    "shortEcho": 0.24937655860349128,
+    "phraseEcho": 3.117206982543641,
+    "metrics": {
+      "beat": [
+        0.44970414201183434,
+        0.35502958579881655,
+        0.16568047337278108,
+        0.029585798816568046
+      ],
+      "sentence": [
+        0.46153846153846156,
+        0.33653846153846156,
+        0.16346153846153846,
+        0.038461538461538464
+      ],
+      "fillers": 3.6159600997506236,
+      "repetition": 7.73067331670823,
+      "adjacent": 1.745635910224439,
+      "links": 5.112219451371571,
+      "questions": 5.769230769230769
+    }
+  },
+  "check": {
+    "ids": [
+      "03-cutscene-brief",
+      "08-notifications",
+      "11-zone-by-zone",
+      "pg-06-foot-pedal"
+    ],
+    "samples": 4,
+    "words": 443,
+    "meanBeat": 4.3431372549019605,
+    "meanSentence": 10.068181818181818,
+    "shortEcho": 0,
+    "phraseEcho": 1.3544018058690745,
+    "metrics": {
+      "beat": [
+        0.5392156862745098,
+        0.3137254901960784,
+        0.12745098039215685,
+        0.0196078431372549
+      ],
+      "sentence": [
+        0.36363636363636365,
+        0.29545454545454547,
+        0.2727272727272727,
+        0.06818181818181818
+      ],
+      "fillers": 4.966139954853273,
+      "repetition": 2.708803611738149,
+      "adjacent": 0.45146726862302483,
+      "links": 4.063205417607223,
+      "questions": 11.363636363636363
+    }
+  },
+  "between": {
+    "parts": {
+      "beat": 91.04884557373246,
+      "sentence": 86.1013986013986,
+      "fillers": 84.2674887671772,
+      "repetition": 51.89538959288218,
+      "adjacent": 41.09659236484755,
+      "links": 88.56713396116446,
+      "questions": 67.3469387755102
+    },
+    "score": 72.90339823381609
+  },
+  "all": {
+    "ids": [
+      "02-human-root",
+      "04-lock-it-in",
+      "14-astra-rarities",
+      "14-astra-one-of-one",
+      "17-git-thing",
+      "pg-23-new-era",
+      "pg-25-25-animations",
+      "pg-33-elevenlabs",
+      "03-cutscene-brief",
+      "08-notifications",
+      "11-zone-by-zone",
+      "pg-06-foot-pedal"
+    ],
+    "samples": 12,
+    "words": 1245,
+    "meanBeat": 4.594095940959409,
+    "meanSentence": 8.412162162162161,
+    "shortEcho": 0.1606425702811245,
+    "phraseEcho": 2.4899598393574296,
+    "metrics": {
+      "beat": [
+        0.4833948339483395,
+        0.33948339483394835,
+        0.15129151291512916,
+        0.025830258302583026
+      ],
+      "sentence": [
+        0.43243243243243246,
+        0.32432432432432434,
+        0.19594594594594594,
+        0.0472972972972973
+      ],
+      "fillers": 4.096385542168675,
+      "repetition": 5.943775100401607,
+      "adjacent": 1.285140562248996,
+      "links": 4.738955823293173,
+      "questions": 7.4324324324324325
+    }
+  },
+  "spoken": {
+    "ids": [
+      "02-human-root",
+      "04-lock-it-in",
+      "14-astra-rarities",
+      "14-astra-one-of-one",
+      "17-git-thing",
+      "pg-23-new-era",
+      "pg-25-25-animations",
+      "pg-33-elevenlabs",
+      "03-cutscene-brief",
+      "08-notifications",
+      "11-zone-by-zone",
+      "pg-06-foot-pedal"
+    ],
+    "samples": 12,
+    "words": 1245,
+    "meanBeat": 4.594095940959409,
+    "meanSentence": 8.412162162162161,
+    "shortEcho": 0.1606425702811245,
+    "phraseEcho": 2.4899598393574296,
+    "metrics": {
+      "beat": [
+        0.4833948339483395,
+        0.33948339483394835,
+        0.15129151291512916,
+        0.025830258302583026
+      ],
+      "sentence": [
+        0.43243243243243246,
+        0.32432432432432434,
+        0.19594594594594594,
+        0.0472972972972973
+      ],
+      "fillers": 4.096385542168675,
+      "repetition": 5.943775100401607,
+      "adjacent": 1.285140562248996,
+      "links": 6.586345381526105,
+      "questions": 7.4324324324324325
+    }
+  }
+}

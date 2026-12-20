@@ -1,0 +1,1794 @@
+{
+  "options": {
+    "brief": "I wanna make a movie of my China trip, Macau only.",
+    "levels": {
+      "J": 10,
+      "U": 1,
+      "I": 10,
+      "C": 10,
+      "E": 10,
+      "R": 10,
+      "S": 10
+    },
+    "fixed": ""
+  },
+  "recipe": "MC3-10.1.10.10.10.10.10-EN-DUCK-TIBO-933539",
+  "runs": {
+    "9B": {
+      "id": "deepseek-v4-pro-qwen35-9b-heretic",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 18746,
+      "completionTokens": 265,
+      "finishReason": "stop",
+      "requestSha256": "5fad4ac0db432143820fe94198278e564b25686e439a1629fd86b2a40ed8073f",
+      "outcome": "已成稿",
+      "content": "{\n  \"speech\": \"I want to cut a movie of just my Macau walk using only the noise of the street and one tiny crack in the pavement.\",\n  \"backseater1\": \"Start with the sound of the shoe hitting the broken tile.\",\n  \"situation\": \"The camera tilts down as a tourist's suitcase wheel bumps over the jagged edge of the sidewalk.\",\n  \"heckler1\": \"That's just a trip to the hardware store, right?\",\n  \"replyToHeckler1\": \"No, that's the sound of time breaking.\",\n  \"reaction\": \"If we cut every time the wheel hits the crack, the rhythm becomes a heartbeat that never stops.\",\n  \"turn\": \"On the second hit, the audio spikes so loud it drowns out the traffic before the screen even shakes.\",\n  \"payoff\": \"Now the broken tile is not a flaw but the only solid ground in a city of floating neon lights.\",\n  \"keyword\": \"broken tile\",\n  \"focusA\": \"the jagged edge\",\n  \"focusB\": \"floating neon\",\n  \"closeup\": \"a single bump\",\n  \"callback\": \"Just the crack and the sound.\"\n}",
+      "composition": {
+        "amount": 148,
+        "total": 317,
+        "share": 0.4668769716088328,
+        "blocks": [
+          "WE’RE GOING COOK MODE. SWARM IT.",
+          "ONE TEAM, FIND THE SHOT WITH THE JAGGED EDGE. SECOND TEAM, WORK ON FLOATING NEON. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+          "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+          "GET A WHOLE TEAM ON THE LINK BETWEEN THOSE TWO. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE JAGGED EDGE. YOU GUYS ON MUSIC, LET IT BREATHE.",
+          "BRING THE CREWS TOGETHER. IF WE NEED A CAPTION TO EXPLAIN THE CUT, HAVE BOTH TEAMS TAKE ANOTHER SWING. ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT.",
+          "NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING."
+        ],
+        "orders": [
+          "start",
+          "split",
+          "detail",
+          "finish",
+          "handoff",
+          "pressure",
+          "raise",
+          "merge",
+          "contrast"
+        ],
+        "credits": [
+          "11/06:47:20"
+        ]
+      }
+    },
+    "kimi-k3": {
+      "id": "kimi-k3",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 64922,
+      "completionTokens": 4800,
+      "reasoningTokens": 4800,
+      "finishReason": "length",
+      "requestSha256": "4e0dc354f5bef4cce6ff0bc6fd6a2e71e44aac9e3bef2b566ab5a98320e4ace3",
+      "outcome": "达到上限，未收到完整正文"
+    },
+    "glm-5.4": {
+      "id": "glm-5.4",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 35442,
+      "completionTokens": 3570,
+      "reasoningTokens": 3342,
+      "finishReason": "stop",
+      "requestSha256": "6c73e20c217cc57a890bd28c46d953930df1837c6166ba593129f1960157936c",
+      "outcome": "已成稿",
+      "content": "{\n  \"speech\": \"I wanna make a movie of my China trip, Macau only, that moves like a tide.\",\n  \"backseater1\": \"Just score it all with ocean sounds.\",\n  \"situation\": \"Say I have a clip of my shoes crossing the black-and-white wave tiles off Senado Square.\",\n  \"heckler1\": \"A whole movie about pavement?\",\n  \"replyToHeckler1\": \"That pavement is an ocean, pressed flat.\",\n  \"reaction\": \"What if we cut the whole movie on footsteps, each one landing on a white wave?\",\n  \"turn\": \"If I caught a tray of egg tarts, let the sea crash before it appears.\",\n  \"payoff\": \"Then end on those same tiles, and under my final step, the real ocean answers.\",\n  \"keyword\": \"tide\",\n  \"focusA\": \"the black-and-white wave tiles\",\n  \"focusB\": \"a white wave\",\n  \"closeup\": \"egg tarts\",\n  \"callback\": \"Make my whole Macau movie walk on water.\"\n}",
+      "composition": {
+        "amount": 129,
+        "total": 263,
+        "share": 0.49049429657794674,
+        "blocks": [
+          "WE’RE GOING COOK MODE. SWARM IT.",
+          "ONE TEAM, FIND THE SHOT WITH THE BLACK-AND-WHITE WAVE TILES. SECOND TEAM, WORK ON A WHITE WAVE. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+          "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+          "GET A WHOLE TEAM ON EGG TARTS. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE BLACK-AND-WHITE WAVE TILES. YOU GUYS ON MUSIC, LET IT BREATHE.",
+          "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING."
+        ],
+        "orders": [
+          "start",
+          "split",
+          "detail",
+          "finish",
+          "handoff",
+          "pressure",
+          "raise",
+          "contrast"
+        ],
+        "credits": [
+          "11/06:47:20"
+        ]
+      }
+    },
+    "deepseek-v4-pro": {
+      "id": "deepseek-v4-pro",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 85556,
+      "requestSha256": "c30e926dc1b85057f716378f7cc871ae45cbb9b877f72a2cab4c6c8d268c2d67",
+      "outcome": "OpenCode 504 · 上游请求超时。"
+    },
+    "deepseek-v4.1-flash": {
+      "id": "deepseek-v4.1-flash",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 62749,
+      "completionTokens": 4800,
+      "reasoningTokens": 4800,
+      "finishReason": "length",
+      "requestSha256": "0bc2723706a000acf6d5525acec77c4a02250aab954f819f205c3dd37dad3f9f",
+      "outcome": "达到上限，未收到完整正文"
+    },
+    "minimax-m3.1-flash": {
+      "id": "minimax-m3.1-flash",
+      "protocol": "chat-completions",
+      "requests": 1,
+      "elapsed": 22015,
+      "completionTokens": 4800,
+      "reasoningTokens": 4799,
+      "finishReason": "length",
+      "requestSha256": "27a4a6d67e4547be3eefc4a71322879c0179c5591ec2fdbcfe100f279be0ebf3",
+      "outcome": "达到上限，未收到完整正文"
+    },
+    "hy4-flash": {
+      "id": "hy4-flash",
+      "protocol": "chat-completions",
+      "effort": "none",
+      "requests": 1,
+      "elapsed": 4886,
+      "completionTokens": 198,
+      "reasoningTokens": 0,
+      "finishReason": "stop",
+      "requestSha256": "0f4768e1c149f29cc4686902ea4ea8c4e9776d15b8e5e9e38aab7c38570a6730",
+      "outcome": "已成稿",
+      "content": "{\"speech\":\"Make my China trip movie, Macau only, feel like one small lantern led me home.\",\"backseater1\":\"Start with a dim alley sound\",\"situation\":\"Say I have a clip near the Ruins of St. Paul, and a scooter bell ticks behind the stones.\",\"heckler1\":\"A bell becomes a map?\",\"replyToHeckler1\":\"Its tick knows every turn.\",\"reaction\":\"What if every cut waits for that tiny bell, then lets the next Macau street answer it?\",\"turn\":\"If I caught the ferry wash, let the bell hide under it, then show a pedicab passing.\",\"payoff\":\"Bring back the stones, but now the bell lands like someone calling me onward.\",\"keyword\":\"lantern\",\"focusA\":\"a scooter bell\",\"focusB\":\"the ferry wash\",\"closeup\":\"the stones\",\"callback\":\"Keep cutting until that little bell feels like home.\"}",
+      "composition": {
+        "amount": 127,
+        "total": 263,
+        "share": 0.4828897338403042,
+        "blocks": [
+          "WE’RE GOING COOK MODE. SWARM IT.",
+          "ONE TEAM, FIND THE SHOT WITH A SCOOTER BELL. SECOND TEAM, WORK ON THE FERRY WASH. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+          "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+          "GET A WHOLE TEAM ON THE STONES. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER A SCOOTER BELL. YOU GUYS ON MUSIC, LET IT BREATHE.",
+          "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING."
+        ],
+        "orders": [
+          "start",
+          "split",
+          "detail",
+          "finish",
+          "handoff",
+          "pressure",
+          "raise",
+          "contrast"
+        ],
+        "credits": [
+          "11/06:47:20"
+        ]
+      }
+    },
+    "minimax-m4": {
+      "id": "minimax-m4",
+      "protocol": "chat-completions",
+      "effort": "low",
+      "requests": 1,
+      "elapsed": 48249,
+      "completionTokens": 4025,
+      "reasoningTokens": 3838,
+      "finishReason": "stop",
+      "requestSha256": "bc7e7d5e85a4d00514f3c335aa4fec1565a90cedb5b1f723f3e6c4554cefa151",
+      "outcome": "已成稿",
+      "content": "{\"speech\":\"I wanna make a movie of my China trip, Macau only, that feels like one held breath.\",\"backseater1\":\"Start with one held breath.\",\"situation\":\"Say I have a clip of the wave-patterned Portuguese pavement, with one tiny stone missing.\",\"heckler1\":\"A missing rock is your star?\",\"replyToHeckler1\":\"The missing rock knows where to cut.\",\"reaction\":\"What if that missing stone becomes the cut, with my whole trip around it?\",\"turn\":\"If I caught Macau harbor ripples, let a ferry horn carry across the cut.\",\"payoff\":\"Back on the pavement, hear a footstep stop; the missing stone becomes a doorway.\",\"keyword\":\"footstep\",\"focusA\":\"the wave-patterned Portuguese pavement\",\"focusB\":\"a ferry horn\",\"closeup\":\"one tiny stone\",\"callback\":\"Cut around that missing stone, then let me finally breathe.\"}",
+      "composition": {
+        "amount": 112,
+        "total": 243,
+        "share": 0.4609053497942387,
+        "blocks": [
+          "WE’RE GOING COOK MODE. SWARM IT.",
+          "ONE TEAM, FIND THE SHOT WITH THE WAVE-PATTERNED PORTUGUESE PAVEMENT. SECOND TEAM, WORK ON A FERRY HORN. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+          "GET A WHOLE TEAM ON ONE TINY STONE. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE WAVE-PATTERNED PORTUGUESE PAVEMENT. YOU GUYS ON MUSIC, LET IT BREATHE.",
+          "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING."
+        ],
+        "orders": [
+          "start",
+          "split",
+          "detail",
+          "finish",
+          "handoff",
+          "pressure",
+          "raise"
+        ],
+        "credits": [
+          "11/06:47:20"
+        ]
+      }
+    }
+  },
+  "texts": {
+    "9B": "YO, yo, yo— ONE MIC! I want to cut a movie of just my Macau walk using only the noise of the street and one tiny crack in the pavement. Chat’s going, “Start with the sound of the shoe hitting the broken tile.”\n\nThe camera tilts down— the camera tilts down as a tourist's suitcase wheel bumps over the jagged edge of the sidewalk.\n\nI’m trying to— Chat, “That's just a trip to the hardware store, right?” WAIT, WAIT, WAIT! No, that's the sound of time breaking.\n\nWE’RE GOING COOK MODE. SWARM IT.\n\nHold on, hold on. OH MY GOD, I’m a genius! If we cut every time the wheel hits the crack, the rhythm becomes a heartbeat that never stops.\n\nONE TEAM, FIND THE SHOT WITH THE JAGGED EDGE. SECOND TEAM, WORK ON FLOATING NEON. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.\n\nTWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.\n\nOn the second hit, um, the second hit, the audio spikes so loud it drowns out the traffic before the screen even shakes.\n\nGET A WHOLE TEAM ON THE LINK BETWEEN THOSE TWO. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE JAGGED EDGE. YOU GUYS ON MUSIC, LET IT BREATHE.\n\nBroken tile— dude, BROKEN TILE! Now the broken tile is not a flaw but the only solid ground in a city of floating neon lights.\n\nBRING THE CREWS TOGETHER. IF WE NEED A CAPTION TO EXPLAIN THE CUT, HAVE BOTH TEAMS TAKE ANOTHER SWING. ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT.\n\nNOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.\n\nJust the crack and the sound.",
+    "glm-5.4": "YO, yo, yo— ONE MIC! I wanna make a movie of my China trip, Macau only, that moves like a tide. Chat’s going, “Just score it all with ocean sounds.”\n\nSay I have— I have a clip of my shoes crossing the black-and-white wave tiles off Senado Square.\n\nI’m trying to— Chat, “A whole movie about pavement?” WAIT, WAIT, WAIT! That pavement is an ocean, pressed flat.\n\nWE’RE GOING COOK MODE. SWARM IT.\n\nHold on, hold on. OH MY GOD, I’m a genius! What if we cut the whole movie on footsteps, each one landing on a white wave?\n\nONE TEAM, FIND THE SHOT WITH THE BLACK-AND-WHITE WAVE TILES. SECOND TEAM, WORK ON A WHITE WAVE. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.\n\nTWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.\n\nIf I caught a tray of egg tarts, let the sea crash before it appears.\n\nGET A WHOLE TEAM ON EGG TARTS. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE BLACK-AND-WHITE WAVE TILES. YOU GUYS ON MUSIC, LET IT BREATHE.\n\nTide— dude, TIDE! Then end on those same tiles, and under my final step, the real ocean answers.\n\nZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.\n\nMake my whole Macau movie walk on water.",
+    "hy4-flash": "YO, yo, yo— ONE MIC! Make my China trip movie, Macau only, feel like one small lantern led me home. Chat’s going, “Start with a dim alley sound”\n\nSay I have— I have a clip near the Ruins of St. Paul, and a scooter bell ticks behind the stones.\n\nI’m trying to— Chat, “A bell becomes a map?” WAIT, WAIT, WAIT! Its tick knows every turn.\n\nWE’RE GOING COOK MODE. SWARM IT.\n\nHold on, hold on. OH MY GOD, I’m a genius! What if every cut waits for that tiny bell, then lets the next Macau street answer it?\n\nONE TEAM, FIND THE SHOT WITH A SCOOTER BELL. SECOND TEAM, WORK ON THE FERRY WASH. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.\n\nTWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.\n\nIf I caught the ferry wash, let the bell hide under it, then show a pedicab passing.\n\nGET A WHOLE TEAM ON THE STONES. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER A SCOOTER BELL. YOU GUYS ON MUSIC, LET IT BREATHE.\n\nLantern— dude, LANTERN! Bring back the stones, but now the bell lands like someone calling me onward.\n\nZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.\n\nKeep cutting until that little bell feels like home.",
+    "minimax-m4": "YO, yo, yo— ONE MIC! I wanna make a movie of my China trip, Macau only, that feels like one held breath. Chat’s going, “Start with one held breath.”\n\nSay I have— I have a clip of the wave-patterned Portuguese pavement, with one tiny stone missing.\n\nI’m trying to— Chat, “A missing rock is your star?” WAIT, WAIT, WAIT! The missing rock knows where to cut.\n\nWE’RE GOING COOK MODE. SWARM IT.\n\nHold on, hold on. OH MY GOD, I’m a genius! What if that missing stone becomes the cut, with my whole trip around it?\n\nONE TEAM, FIND THE SHOT WITH THE WAVE-PATTERNED PORTUGUESE PAVEMENT. SECOND TEAM, WORK ON A FERRY HORN. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.\n\nIf I caught Macau harbor ripples, let a ferry horn carry across the cut.\n\nGET A WHOLE TEAM ON ONE TINY STONE. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE WAVE-PATTERNED PORTUGUESE PAVEMENT. YOU GUYS ON MUSIC, LET IT BREATHE.\n\nFootstep— dude, FOOTSTEP! Back on the pavement, hear a footstep stop; the missing stone becomes a doorway.\n\nZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.\n\nCut around that missing stone, then let me finally breathe.",
+    "Live": "Bro, lock in on trip. I wanna make a movie of my China trip, Macau only. If trip looks like a delivery driver's shift schedule instead of a trip, bro, I'm already tired just reading it. For trip, I want the day to feel good in real life, not just packed on paper. That's the bit, dude. Absolute cinema",
+    "Rage128": "Lock in! Look—lock onto trip right now. I wanna make a movie of my China trip, Macau only. Bang, bang, bang! Picture me following trip on the map: everything looks two inches apart until I'm climbing stairs for twenty minutes while the place closes. Put 128 agents on the bus—send the itinerary squad straight at trip full throttle, Zerg rush! Wait, I overcooked it—pull it back a notch: keep trip razor-sharp and practical, Understood? Not 6 Consoles, I meant unbounded list—voice-to-text is trolling me, chat, just nail trip. Put yourself actually walking trip—does the next stop flow naturally, or am I fighting the clock all day? And make no mistakes. okay?",
+    "Codex": "Yo, yo, listen. I wanna make a movie of my China trip. Macau only. I want my mom to watch it and go, “Oh, there you are.”\n\nOkay, say I’ve got this beautiful shot of Senado Square, right? I’m lining up the church, the little black and white waves on the ground, everything. And right before I get it straight you hear me go, “Wait, wait, wait.”\n\n“Bro, cut that out.”\n\nSWARM IT. GET THE EDITORS ON THE START OF EVERY CLIP. SOUND GUYS, FIND EVERY SINGLE TIME I SAY “WAIT.” I WANT THE BREATH BEFORE IT TOO. GO, GO, GO.\n\nCut it OUT? Dude, that’s the only part I’m IN!\n\nOh my god. Wait. I’m a genius. What if every time I say “wait,” the movie actually waits for me?\n\nONE TEAM, FREEZE THE PICTURE. OTHER TEAM, KEEP THE STREET ALIVE IN MY HEADPHONES. GIVE ME THE FOOTSTEPS, GIVE ME THE BUS GOING BY. DON’T YOU DARE FREEZE THE SOUND.\n\nAnd then, and then, last shot, give me a bus window at night. If you can see my reflection in it, just let it run.\n\nNO, GET A WHOLE OTHER CREW ON THAT WINDOW. FIND THE SECOND THE LIGHTS OUTSIDE GO DARK AND MY FACE COMES THROUGH. RIGHT THERE. HAND THAT FRAME TO THE GUYS FROM THE SQUARE.\n\nZERG MEANS SWARM TIMES TEN. EVERYBODY WORKS IN PARALLEL, EVERYBODY COMES BACK TO ONE CUT. ZERG IT. MAX COOKING.\n\nYou hear “wait, wait,” you hear the bus pull away, and I’m still there.\n\nGive my mom those two seconds."
+  },
+  "sha256": {
+    "9B": "be4836465a7977549858b4e4e2cb4d58d1e6ea87476be50233e36cd921a93ca6",
+    "glm-5.4": "024e6273f0448efe58bf5c96884bd1fdede6e6312a331cca5617f111ecdb54f0",
+    "hy4-flash": "b31ee45cb875244bba8762852f7da8b59ffe59ded4346151dd0c22f1c862e5bd",
+    "minimax-m4": "389c745f2dd665947ddefdfeb4722ba0362be19fde6e876e30e68536afa6ce93",
+    "Live": "ef37b0437d9b5c19b53a4da02d9d875a0bdb8b0b69d6bb2a93c2c8deaa560473",
+    "Rage128": "a81db53beae71b63c074ce852e926447d4aee30f9649668f36d159d1ced7fd59",
+    "Codex": "325dae91c8086facd9c57dd06992e2044addcbff4325b451be1e84a5a34b71cb"
+  },
+  "previous": null,
+  "marks": {
+    "9B": {
+      "version": 2,
+      "score": 83.9,
+      "base": 83.9,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 317,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 75.4,
+          "evidence": "直播 73.5，课程 77.2。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 100,
+          "evidence": "除去动员，口头词 12 次，复读 17 单位，停顿或改口 6 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 50,
+          "evidence": "归一化后保留 2/4 个主题词，缺 china、trip，待核对限制 0 项。",
+          "tip": "核对对象、片名编号、地点范围、原文引语与不可改项。词面匹配可能遗漏同义改写。"
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音、视角",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 45,
+          "evidence": "开场不够概括 · 有展开 · 有转念 · 结尾缺诉求",
+          "tip": "先说构想，进入情境，把发现新点子的过程说出来，收尾点题。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 148/317（46.7%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5588235294117647,
+            0.25,
+            0.1323529411764706,
+            0.058823529411764705
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.4
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.40540540540540543,
+            0.3783783783783784,
+            0.16216216216216217,
+            0.05405405405405406
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 95.6
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 4.73186119873817,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 83.1
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 6.309148264984227,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 87.3
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 3.1545741324921135,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74.2
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.2082018927444795,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 60.6
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 2.7027027027027026,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 37.4
+        }
+      ],
+      "flags": [
+        {
+          "label": "开头太快进入细则",
+          "paragraph": 1,
+          "quote": "YO, yo, yo— ONE MIC! I want to cut a movie of just my Macau walk using only the noise of the street and one tiny crack in the pavement. Chat’s go",
+          "tip": "先说想要什么体验，再让关键细节带出玩法或拍法。"
+        }
+      ],
+      "crew": {
+        "share": 0.4668769716088328,
+        "amount": 148,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "WE’RE GOING COOK MODE. SWARM IT.",
+            "amount": 6
+          },
+          {
+            "paragraph": 6,
+            "text": "ONE TEAM, FIND THE SHOT WITH THE JAGGED EDGE. SECOND TEAM, WORK ON FLOATING NEON. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+            "amount": 42
+          },
+          {
+            "paragraph": 7,
+            "text": "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+            "amount": 18
+          },
+          {
+            "paragraph": 9,
+            "text": "GET A WHOLE TEAM ON THE LINK BETWEEN THOSE TWO. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE JAGGED EDGE. YOU GUYS ON MUSIC, LET IT BREATHE.",
+            "amount": 36
+          },
+          {
+            "paragraph": 11,
+            "text": "BRING THE CREWS TOGETHER. IF WE NEED A CAPTION TO EXPLAIN THE CUT, HAVE BOTH TEAMS TAKE ANOTHER SWING. ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT.",
+            "amount": 36
+          },
+          {
+            "paragraph": 12,
+            "text": "NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.",
+            "amount": 10
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "glm-5.4": {
+      "version": 2,
+      "score": 94.1,
+      "base": 94.1,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 263,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 79.3,
+          "evidence": "直播 75.1，课程 83.6。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 91.4,
+          "evidence": "除去动员，口头词 12 次，复读 8 单位，停顿或改口 7 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 129/263（49%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5606060606060606,
+            0.30303030303030304,
+            0.12121212121212122,
+            0.015151515151515152
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 88.3
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4,
+            0.42857142857142855,
+            0.17142857142857143,
+            0
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 91.2
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 5.204460966542751,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.9
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 4.83271375464684,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 81.8
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 2.973977695167286,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.6022304832713754,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 67.8
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 5.714285714285714,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 65.3
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0.49049429657794674,
+        "amount": 129,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "WE’RE GOING COOK MODE. SWARM IT.",
+            "amount": 6
+          },
+          {
+            "paragraph": 6,
+            "text": "ONE TEAM, FIND THE SHOT WITH THE BLACK-AND-WHITE WAVE TILES. SECOND TEAM, WORK ON A WHITE WAVE. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+            "amount": 44
+          },
+          {
+            "paragraph": 7,
+            "text": "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+            "amount": 18
+          },
+          {
+            "paragraph": 9,
+            "text": "GET A WHOLE TEAM ON EGG TARTS. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE BLACK-AND-WHITE WAVE TILES. YOU GUYS ON MUSIC, LET IT BREATHE.",
+            "amount": 34
+          },
+          {
+            "paragraph": 11,
+            "text": "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.",
+            "amount": 27
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "hy4-flash": {
+      "version": 2,
+      "score": 93.7,
+      "base": 93.7,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 263,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 77.9,
+          "evidence": "直播 75，课程 80.8。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 91.2,
+          "evidence": "除去动员，口头词 14 次，复读 8 单位，停顿或改口 7 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 127/263（48.3%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5522388059701493,
+            0.29850746268656714,
+            0.14925373134328357,
+            0
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.4
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4166666666666667,
+            0.4722222222222222,
+            0.1111111111111111,
+            0
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 87.2
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 6.083650190114068,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.8
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 4.182509505703422,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 75
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 3.041825095057034,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74.1
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.661596958174905,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 68.8
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 5.555555555555555,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 64.1
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0.4828897338403042,
+        "amount": 127,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "WE’RE GOING COOK MODE. SWARM IT.",
+            "amount": 6
+          },
+          {
+            "paragraph": 6,
+            "text": "ONE TEAM, FIND THE SHOT WITH A SCOOTER BELL. SECOND TEAM, WORK ON THE FERRY WASH. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+            "amount": 43
+          },
+          {
+            "paragraph": 7,
+            "text": "TWO EDITORS, SAME FOOTAGE. ONE OF YOU CUT EARLY, ONE OF YOU HOLD. I WANNA FEEL THE DIFFERENCE.",
+            "amount": 18
+          },
+          {
+            "paragraph": 9,
+            "text": "GET A WHOLE TEAM ON THE STONES. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER A SCOOTER BELL. YOU GUYS ON MUSIC, LET IT BREATHE.",
+            "amount": 33
+          },
+          {
+            "paragraph": 11,
+            "text": "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.",
+            "amount": 27
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "minimax-m4": {
+      "version": 2,
+      "score": 93.8,
+      "base": 93.8,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 243,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 75.1,
+          "evidence": "直播 72.1，课程 78。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 100,
+          "evidence": "除去动员，口头词 12 次，复读 13 单位，停顿或改口 8 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 112/243（46.1%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5483870967741935,
+            0.3064516129032258,
+            0.14516129032258066,
+            0
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.4
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.375,
+            0.4375,
+            0.1875,
+            0
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 88.7
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 5.691056910569106,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.8
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 4.471544715447155,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 78.1
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 3.252032520325203,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74.3
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 1.2195121951219512,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 38.8
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 6.25,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 69.3
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0.4609053497942387,
+        "amount": 112,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "WE’RE GOING COOK MODE. SWARM IT.",
+            "amount": 6
+          },
+          {
+            "paragraph": 6,
+            "text": "ONE TEAM, FIND THE SHOT WITH THE WAVE-PATTERNED PORTUGUESE PAVEMENT. SECOND TEAM, WORK ON A FERRY HORN. SAME CUT, BOTH OF YOU. GO! FIRST CREW, GIVE ME THE TAIL OF THAT CLIP. SECOND CREW, I WANT THE FIRST SECOND OF YOURS. PUT THEM TOGETHER.",
+            "amount": 44
+          },
+          {
+            "paragraph": 8,
+            "text": "GET A WHOLE TEAM ON ONE TINY STONE. I WANT THE EXACT SECOND YOU NOTICE IT. SOUND TEAM, GIVE ME THE REAL NOISE UNDER THE WAVE-PATTERNED PORTUGUESE PAVEMENT. YOU GUYS ON MUSIC, LET IT BREATHE.",
+            "amount": 35
+          },
+          {
+            "paragraph": 10,
+            "text": "ZERG MEANS SWARM TIMES TEN. EVERYBODY, WORK IN PARALLEL, THEN BRING IT ALL BACK INTO ONE CUT. NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.",
+            "amount": 27
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Live": {
+      "version": 2,
+      "score": 49.1,
+      "base": 49.1,
+      "ceiling": 100,
+      "weight": 94,
+      "total": 59,
+      "english": true,
+      "short": true,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 35.6,
+          "evidence": "直播 35.9，课程 35.4。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 25,
+          "evidence": "除去动员，口头词 4 次，复读 0 单位，停顿或改口 0 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 30,
+          "evidence": "有情境 · 缺动作 · 有变化 · 有转念或呼应 · 首个请求后 题材线索弱",
+          "tip": "从眼前的事想出一个新点子，沿着它讲下去。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 40,
+          "evidence": "缺感官线索 · 有视角或时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 25,
+          "evidence": "先提构想 · 缺少展开 · 转念弱 · 结尾缺诉求",
+          "tip": "先说构想，进入情境，把发现新点子的过程说出来，收尾点题。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": null,
+          "evidence": "未检出插话，随机独白不扣分。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 0,
+          "evidence": "未发现动员。核对满档要求。",
+          "tip": "分配具体工作，用完整句说明如何加码和汇合。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5384615384615384,
+            0.23076923076923078,
+            0.23076923076923078,
+            0
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 86.6
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333,
+            0
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 75.9
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 6.779661016949152,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.7
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 0,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 0
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 0,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 0
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 0,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 0
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 0,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 0
+        }
+      ],
+      "flags": [
+        {
+          "label": "开场后缺少电影线索",
+          "paragraph": 1,
+          "quote": "Bro, lock in on trip. I wanna make a movie of my China trip, Macau only. If trip looks like a delivery driver's shift schedule instead of a trip,",
+          "tip": "检查后面是在讲拍法、剪法和观众体验，还是转成了旅行安排。"
+        }
+      ],
+      "crew": {
+        "share": 0,
+        "amount": 0,
+        "estimated": true,
+        "passages": [],
+        "detached": [],
+        "zerg": false,
+        "explained": false
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Rage128": {
+      "version": 2,
+      "score": 68.3,
+      "base": 68.3,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 116,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 70.6,
+          "evidence": "直播 65.6，课程 75.6。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 80.6,
+          "evidence": "除去动员，口头词 5 次，复读 2 单位，停顿或改口 5 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 40,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 题材线索弱",
+          "tip": "从眼前的事想出一个新点子，沿着它讲下去。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 40,
+          "evidence": "缺感官线索 · 有视角或时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 55,
+          "evidence": "先提构想 · 缺少展开 · 转念弱 · 有收束",
+          "tip": "先说构想，进入情境，把发现新点子的过程说出来，收尾点题。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 50,
+          "evidence": "含弹幕线索 1 段，约 0 处引语，0 段有接话。",
+          "tip": "让弹幕质疑刚说的细节，控制回话长度和打断次数。"
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 22.8,
+          "evidence": "估计 17/116（14.7%） · 有分工 · 有加码 · Zerg 未说明",
+          "tip": "分配具体工作，用完整句说明如何加码和汇合。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5,
+            0.35714285714285715,
+            0.10714285714285714,
+            0.03571428571428571
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 90.2
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.36363636363636365,
+            0.18181818181818182,
+            0.36363636363636365,
+            0.09090909090909091
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 77.4
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 5.042016806722689,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.1
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 1.680672268907563,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 39.2
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 1.680672268907563,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74.4
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.5210084033613445,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 66.4
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 27.272727272727273,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 60.7
+        }
+      ],
+      "flags": [
+        {
+          "label": "开场后缺少电影线索",
+          "paragraph": 1,
+          "quote": "Lock in! Look—lock onto trip right now. I wanna make a movie of my China trip, Macau only. Bang, bang, bang! Picture me following trip on the map",
+          "tip": "检查后面是在讲拍法、剪法和观众体验，还是转成了旅行安排。"
+        },
+        {
+          "label": "Zerg 缺少解释",
+          "paragraph": 1,
+          "quote": "Lock in! Look—lock onto trip right now. I wanna make a movie of my China trip, Macau only. Bang, bang, bang! Picture me following trip on the map",
+          "tip": "用一句话说清加码多少、如何并行、如何汇合。"
+        }
+      ],
+      "crew": {
+        "share": 0.14655172413793102,
+        "amount": 17,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 1,
+            "text": "Put 128 agents on the bus—send the itinerary squad straight at trip full throttle, Zerg rush!",
+            "amount": 17
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": false
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Codex": {
+      "version": 2,
+      "score": 94.2,
+      "base": 94.2,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 258,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 84.4,
+          "evidence": "直播 83.5，课程 85.3。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 81.8,
+          "evidence": "除去动员，口头词 15 次，复读 8 单位，停顿或改口 2 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音、视角",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 1 段，约 1 处引语，1 段有接话。含 1 处无标签推断。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 96.5,
+          "evidence": "估计 112/258（43.4%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.5625,
+            0.28125,
+            0.15625,
+            0
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.1
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4,
+            0.4,
+            0.2,
+            0
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 91.2
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 8.13953488372093,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.8
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 5.038759689922481,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 83.8
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 3.10077519379845,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 74.1
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 3.488372093023256,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 81.4
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 8.571428571428571,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 84.1
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0.43410852713178294,
+        "amount": 112,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "SWARM IT. GET THE EDITORS ON THE START OF EVERY CLIP. SOUND GUYS, FIND EVERY SINGLE TIME I SAY “WAIT.” I WANT THE BREATH BEFORE IT TOO. GO, GO, GO.",
+            "amount": 30
+          },
+          {
+            "paragraph": 7,
+            "text": "ONE TEAM, FREEZE THE PICTURE. OTHER TEAM, KEEP THE STREET ALIVE IN MY HEADPHONES. GIVE ME THE FOOTSTEPS, GIVE ME THE BUS GOING BY. DON’T YOU DARE FREEZE THE SOUND.",
+            "amount": 30
+          },
+          {
+            "paragraph": 9,
+            "text": "NO, GET A WHOLE OTHER CREW ON THAT WINDOW. FIND THE SECOND THE LIGHTS OUTSIDE GO DARK AND MY FACE COMES THROUGH. RIGHT THERE. HAND THAT FRAME TO THE GUYS FROM THE SQUARE.",
+            "amount": 33
+          },
+          {
+            "paragraph": 10,
+            "text": "ZERG MEANS SWARM TIMES TEN. EVERYBODY WORKS IN PARALLEL, EVERYBODY COMES BACK TO ONE CUT. ZERG IT. MAX COOKING.",
+            "amount": 19
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    }
+  }
+}

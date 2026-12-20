@@ -1,0 +1,321 @@
+{
+  "version": "0.20",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-7.4.7.8.8.5.4-ZH-DUCK-TIBO-933539",
+  "brief": "我想把这趟中国之行剪成一部电影，只剪澳门这一段。",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 8,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 15245,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 955,
+    "total_tokens": 1142,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "8e7f16d83337011681230874cced05b1f3df54a312a92134d575b1f1b1c8f23c",
+  "requestSha256": "b791ee5070536c2cf590262e1770841236ddb397b4a96938d45893ca013340c7",
+  "content": "{\n\"speech\": \"把澳门这段剪出来，别管别的。\",\n\"situation\": \"一把剪刀和一支笔\",\n\"reaction\": \"让剪刀尖抵着笔杆的中段\",\n\"turn\": \"移开剪刀后露出笔杆，我以为那是个金属刀片\",\n\"callback\": \"再切一次，让笔尖发出咔哒声\",\n\"guess\": \"I think it's a blade\",\n\"reveal\": \"It's just a hollow tube\",\n\"blurt\": \"Maybe the ink leaked out\",\n\"backseater1\": \"用笔杆当刀片很危险\",\n\"heckler1\": \"剪刀比笔更锋利\",\n\"replyToHeckler1\": \"笔杆也能划破纸\",\n\"keyword\": \"剪刀\",\n\"more\": \"叫一个剪辑师帮忙处理那个空镜头\"\n}",
+  "notice": "",
+  "text": "好，听着，听着！把澳门这段剪出来，别管别的。\n\n一把剪刀和一支笔。简直不真实，就这儿。有人说“用笔杆当刀片很危险”\n\n行，所以我刚刚说那个，意思是——让剪刀尖抵着笔杆的中段。\n\n这人说“剪刀比笔更锋利”等等！笔杆也能划破纸\n\n移开剪刀后露出笔杆，我以为那是个金属刀片。\n\n需要就叫大伙儿一起上。叫一个剪辑师帮忙处理那个空镜头\n\n再切一次，让笔尖发出咔哒声",
+  "mark": {
+    "version": 4,
+    "score": 54.4,
+    "base": 54.4,
+    "ceiling": 100,
+    "weight": 75,
+    "total": 143,
+    "english": false,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": null,
+        "evidence": "中文或混合稿，跳过英文基线。",
+        "tip": ""
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 91,
+        "evidence": "除去动员和观众引语，口头词 2 次，复读 6 单位，停顿或改口 2 次。",
+        "tip": ""
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 35,
+        "evidence": "开场缺少请求 · 第一人称",
+        "tip": "先告诉接收者要做什么，后文用设想展开。"
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 41.7,
+        "evidence": "归一化后保留 5/12 个主题词，缺 趟、china、之、成、部、movie、只，待核对限制 0 项。",
+        "tip": "核对对象、片名编号、地点范围、原文引语与不可改项。词面匹配可能遗漏同义改写。"
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 35,
+        "evidence": "新细节 20/20（第 5 段） · 细节引出用法 15/30（第 1 段） · 用法带来后果 0/30（第 1 段） · 后果引发新选择或反转 0/20",
+        "tip": "再试一次，让后果落到具体动作上",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 5,
+            "quote": "移开剪刀后露出笔杆，我以为那是个金属刀片",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 15,
+            "max": 30,
+            "paragraph": 1,
+            "quote": "把澳门这段剪出来，别管别的",
+            "tip": "让前面那个具体东西触发决定"
+          },
+          {
+            "label": "用法带来后果",
+            "points": 0,
+            "max": 30,
+            "paragraph": 1,
+            "quote": "把澳门这段剪出来，别管别的",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 10,
+        "evidence": "可感知的细节 10/25（第 1 段） · 位置或感官配合 0/25（第 1 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 0/25",
+        "tip": "交代声音与动作或观察位置的关系",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 10,
+            "max": 25,
+            "paragraph": 1,
+            "quote": "好，听着，听着",
+            "tip": "描述物体的声音、动作或外观"
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 0,
+            "max": 25,
+            "paragraph": 1,
+            "quote": "好，听着，听着",
+            "tip": "交代声音与动作或观察位置的关系"
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 27,
+        "evidence": "先说整体要求 0/20 · 细节推进到决定 20/30（第 7 段） · 前后句衔接 7/20（第 3 段） · 结尾回扣并可执行 0/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "先提出完整的大意"
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "再切一次，让笔尖发出咔哒声",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 7,
+            "max": 20,
+            "paragraph": 3,
+            "quote": "行，所以我刚刚说那个，意思是——让剪刀尖抵着笔杆的中段",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "再切一次，让笔尖发出咔哒声",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 25/143（17.5%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [],
+    "flags": [],
+    "crew": {
+      "share": 0.17482517482517482,
+      "amount": 25,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "需要就叫大伙儿一起上。叫一个剪辑师帮忙处理那个空镜头",
+          "amount": 25
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": null,
+    "words": 0,
+    "detail": []
+  },
+  "entertainment": {
+    "score": 55,
+    "words": 96,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 19,
+        "max": 25,
+        "reason": "口头词、短复读、重启",
+        "paragraph": 1,
+        "quote": "好，听着，听着！"
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 19,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句。表演集中，按分布折算",
+        "paragraph": 1,
+        "quote": "好，听着，听着！ … 把澳门这段剪出来，别管别的。"
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 7,
+        "max": 25,
+        "reason": "回应观众",
+        "paragraph": 4,
+        "quote": "等等！"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 10,
+        "max": 25,
+        "reason": "隔句重提「笔杆」附近的内容，只有词面重现",
+        "paragraph": 4,
+        "quote": "行，所以我刚刚说那个，意思是——让剪刀尖抵着笔杆的中段。 … 笔杆也能划破纸"
+      }
+    ],
+    "coverage": {
+      "count": 2,
+      "counts": [
+        1,
+        2,
+        0
+      ],
+      "reason": "开头 1 · 中段 2 · 收尾 0，有效分布 2/3。"
+    },
+    "note": "开头 1 · 中段 2 · 收尾 0，有效分布 2/3。"
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "54.4",
+    "",
+    "55"
+  ]
+}

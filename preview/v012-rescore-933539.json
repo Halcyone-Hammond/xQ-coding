@@ -1,0 +1,1752 @@
+{
+  "options": {
+    "brief": "Make GTA 7.",
+    "levels": {
+      "J": 10,
+      "U": 1,
+      "I": 10,
+      "C": 10,
+      "E": 10,
+      "R": 10,
+      "S": 10
+    },
+    "fixed": ""
+  },
+  "recipe": "MC3-10.1.10.10.10.10.10-EN-DUCK-TIBO-933539",
+  "source": "v011-comparison-933539.json",
+  "sourceHash": "1fa605a29de7bd72168b0525f1f047a922fe8dde8532be1510e6802a7b1081d8",
+  "texts": {
+    "9B": "YO, yo, yo— ONE MIC! Build a funny gameplay tradeoff in Grand Theft Auto VII where earning wanted stars makes a specific familiar city activity safer or cheaper, but only if you do it at the worst possible moment. Hold back the specific mechanic and the exact twist. Chat’s going, “Don't just make stars cost more gas; make the stars themselves alter how the city treats your normal errands.”\n\nYou are stuck in rush hour traffic behind a slow driver while a wanted level meter glows on your dashboard. The one rule is that every time you get a star, the city's automated systems prioritize your vehicle for a mundane, low-effort task, but only if you are currently stopped or crawling at a crawl.\n\nI’m trying to— Chat, “It sounds like a penalty, not a feature. Why would anyone want to be flagged by the cops just to get better parking?” WAIT, WAIT, WAIT! Because the city has decided that being chased is the most efficient way to process your daily commute now.\n\nWE’RE GOING COOK MODE. SWARM IT.\n\nIf you tap your brakes hard enough to earn a star, the traffic lights immediately turn green for your lane while everyone else waits, but your car must remain completely stationary until the light changes again.\n\nI WANT ONE TEAM ON THE GLOWING WANTED STAR COUNTER, ANOTHER TEAM ON THE SYNCHRONIZED GREEN TRAFFIC LIGHTS. GO, GO, BOTH OF YOU, RIGHT NOW. PUT THOSE TWO TEAMS IN THE SAME ROOM FROM DAY ONE. THEY NEED TO AGREE ON WHAT CHANGES AND WHY.\n\nHALF THE SWARM, TRY IT THE OBVIOUS WAY. OTHER HALF, DO THE EXACT OPPOSITE. COME BACK AND SHOW ME WHERE IT CHANGES. INCREASE EFFORT AND ALSO SWARM IT. I WANT THE OTHER GUYS COOKING WHILE YOU SHOW ME THE FIRST PASS.\n\nGIVE ME A CREW THAT DOES NOTHING BUT TIMING. A LITTLE EARLIER, A LITTLE LATER. BRING ME BOTH.\n\nNo, no, no, look at this! Alternatively, you could drift through an intersection at high speed to earn a star instantly, which grants you a temporary lane that bypasses all red lights, but forces your engine into a high-revving, noisy limping mode for ten seconds.\n\nWAIT. WHO’S ON THE LINK BETWEEN THOSE TWO? NOBODY? PULL ANOTHER SQUAD IN. I WANT A SQUAD JUST FOR THAT. YOU’VE GOT PEOPLE STANDING BEHIND THE PEOPLE COOKING? PUT THEM ON IT. MEGA SWARM THIS THING.\n\nHOLD UP, KEEP TWO PEOPLE FREE. I WANT THEM LOOKING FOR ANYTHING THAT COULD MESS WITH THE SYNCHRONIZED GREEN TRAFFIC LIGHTS. TRADE PLACES. LET THE FIRST TEAM TRY TO BREAK THE SECOND TEAM’S IDEA BEFORE I GET MY HANDS ON IT.\n\nStalled— dude, STALLED! The sound of your engine sputtering loudly while the traffic light stays green creates a jarring auditory loop that signals you are now trapped in a slow-moving vehicle despite having priority.\n\nBRING THE SWARM BACK TOGETHER. ONE VERSION. I WANT TO SEE IT ALL HAPPEN IN ONE GO, WITH EVERYBODY’S WORK IN THERE. SWARM WAS THE WARMUP. TAKE THAT SAME CREW, TURN THE EFFORT UP TEN TIMES. THAT’S WHAT I MEAN BY ZERG.\n\nNOW I WANT ONE OF YOU TO ARGUE WITH THE SWARM. FIND THE ONE THING WE MIGHT MISS WHILE EVERYBODY’S HYPING UP THE IDEA. MORE PEOPLE, SAME PROJECT. KEEP THE MEGA SWARM ON THE ONE I ASKED FOR. DON’T SPLIT THE ACTUAL IDEA IN HALF.\n\nNOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.\n\nBuild this mechanic so that the penalty for gaining a star is always a loss of control over time, making the chase feel like a terrible commute rather than an action sequence.",
+    "Live": "Bro, lock in on GTA 7. Make GTA 7. Imagine I read a whole page about GTA 7 and I'm still sitting here going, okay, but what actually happens when I hit that bit? If I put before and after on GTA 7 side by side, where would you point first? okay?",
+    "Rage128": "Listen up, chat! Okay, listen to me very carefully—lock onto GTA 7 right now. Make GTA 7. I'm about to go full rage prompt! I'm picturing GTA 7 right now—you could hand me the prettiest explanation on earth and I'd still be pointing right here going, dude, fix this spot. Hold on, hold on, let's reel it in—none of the fluff, just nail GTA 7, Understood? Dud, ignore the lagmasheen typo, obviously pc lag—keep GTA 7 super clean. What jumps out the second you actually hit GTA 7? Absolute cinema You know what I mean?",
+    "Codex": "Yo, yo, listen. Make GTA 7. I want a city where you can make a living driving a cab, and a way, WAY better living getting chased in one.\n\nChat’s going, “Put it on the phone.”\n\nSWARM IT. ONE TEAM ON THE CAB, ONE TEAM ON THE PHONE. GET THE RADIO GUYS IN HERE TOO. I WANT ALL THREE TEAMS SELLING ME THE SAME TERRIBLE IDEA.\n\nOkay, picture this. Two wanted stars. I’m sitting at a red light. The radio goes, “Why watch a police chase when you can be IN one?” Ding. Somebody wants a ride.\n\nGET A WHOLE CREW ON THAT AD. I NEED ANOTHER TEAM ON THE TIMING. YOU GUYS HAVE EXACTLY THE GAP BETWEEN “IN ONE” AND THE LIGHT TURNING GREEN TO GET THAT DING IN THERE.\n\nForty bucks for the trip. At drop-off, give me another forty for every wanted star I still have. I get busted, I get nothing.\n\n“Just lose the cops.” LOSE THE— DUDE, I’m pulling up, I’m pulling up, one star goes out, my fare drops from a hundred and twenty to EIGHTY. I just lost forty bucks for driving BETTER!\n\nSWARM THE METER. GET THE PEOPLE DOING THE STARS AND THE PEOPLE DOING THE MONEY ON THE SAME CLOCK. I WANT BOTH NUMBERS TO DROP ON THE SAME TICK.\n\nNow let me hear that ding again. Passenger left a review. One star. “Driver made me feel safe.”\n\nNO, NO, GET AN ENTIRE TEAM ON THAT ONE STAR. PULL THE PHONE GUYS BACK IN. SAME DING, SAME LITTLE STAR, COMPLETELY DIFFERENT PROBLEM. ZERG IT. MAX COOKING.\n\nGive me a taxi mission where I’m begging for that second star back."
+  },
+  "sha256": {
+    "9B": "c89c4c62e70de73f5f09ad891bf0b2907ed2e1d6d62774bc388e02b9582fbc61",
+    "Live": "a163d1958886db8d8a2ce3c332e0a0f1c725d1daa746707c75a8c9139a166ab3",
+    "Rage128": "290ed6ab648516cc9e3a16528fd55ffa15ea34f0010eacec3ae30d615a6a0b6f",
+    "Codex": "97a93fa7a47879336b263d35c04073169d62e766f121175d1f8b82eb1c90dd8e"
+  },
+  "previous": {
+    "9B": {
+      "version": 1,
+      "score": 65,
+      "base": 78.7,
+      "ceiling": 65,
+      "weight": 100,
+      "total": 604,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 70,
+          "evidence": "直播 62.5，课程 77.5。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 80.2,
+          "evidence": "除去动员，口头词 12 次，复读 6 单位，停顿或改口 3 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 0,
+          "evidence": "原文词面保留 0/1，待核对数字或引语 1 项。",
+          "tip": "核对遗漏的对象、数字、引语与限制。翻译或同义改写也会影响词面匹配。"
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，有比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 选择与后果",
+          "weight": 10,
+          "score": 80,
+          "evidence": "有假设 · 有动作 · 有因果词 · 有取舍词 · 遮住首段后 通缉、城市",
+          "tip": "让同一条规则下的第二种选择付出不同代价。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提要求 · 中段有具体线索 · 结尾有诉求",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 284/604（47%） · 有分工 · 有加码 · 0/3 个派工对象待核对",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.41935483870967744,
+            0.22580645161290322,
+            0.25806451612903225,
+            0.0967741935483871
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 87
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.32142857142857145,
+            0.39285714285714285,
+            0.17857142857142858,
+            0.10714285714285714
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 89.5
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 2.471169686985173,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 54.5
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 1.9769357495881383,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 44.6
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 1.1532125205930808,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 67.8
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.800658978583196,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 71.1
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 7.142857142857143,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 75.4
+        }
+      ],
+      "flags": [
+        {
+          "label": "核对原文限制",
+          "paragraph": 1,
+          "quote": "YO, yo, yo— ONE MIC! Build a funny gameplay tradeoff in Grand Theft Auto VII where earning wanted stars makes a specific familiar city activity s",
+          "tip": "未逐字找到 7"
+        }
+      ],
+      "crew": {
+        "share": 0.47019867549668876,
+        "amount": 284,
+        "estimated": false,
+        "keys": [
+          "start",
+          "split",
+          "handoff",
+          "contrast",
+          "cook",
+          "timing",
+          "detail",
+          "pressure",
+          "recall",
+          "swap",
+          "merge",
+          "raise",
+          "review",
+          "scope",
+          "finish"
+        ],
+        "detached": []
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Live": {
+      "version": 1,
+      "score": 64.6,
+      "base": 64.6,
+      "ceiling": 100,
+      "weight": 94,
+      "total": 52,
+      "english": true,
+      "short": true,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 65.4,
+          "evidence": "直播 66.7，课程 64。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 68.9,
+          "evidence": "除去动员，口头词 3 次，复读 2 单位，停顿或改口 1 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "原文词面保留 1/1，待核对数字或引语 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 选择与后果",
+          "weight": 10,
+          "score": 30,
+          "evidence": "有假设 · 有动作 · 有因果词 · 缺取舍词 · 遮住首段后 系列线索弱",
+          "tip": "让同一条规则下的第二种选择付出不同代价。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 40,
+          "evidence": "缺感官线索 · 有视角或时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 60,
+          "evidence": "先提要求 · 缺少展开 · 结尾有诉求",
+          "tip": "第一段交代构想，第二段进入情境，收尾重申想要的体验。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": null,
+          "evidence": "未检出插话，随机独白不扣分。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 0,
+          "evidence": "未发现动员。核对满档要求。",
+          "tip": "让不同队伍分别负责已提到的对象，别只堆口号。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.4444444444444444,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.1111111111111111
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.9
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 82.8
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 7.6923076923076925,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.8
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 3.8461538461538463,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 71.2
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 0,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 0
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 5.769230769230769,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 93.7
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 60,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 33.1
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0,
+        "amount": 0,
+        "estimated": false,
+        "keys": [],
+        "detached": []
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Rage128": {
+      "version": 1,
+      "score": 70.2,
+      "base": 70.2,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 99,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 72.3,
+          "evidence": "直播 71，课程 73.7。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 86.1,
+          "evidence": "除去动员，口头词 12 次，复读 4 单位，停顿或改口 8 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "原文词面保留 1/1，待核对数字或引语 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 选择与后果",
+          "weight": 10,
+          "score": 30,
+          "evidence": "有假设 · 有动作 · 有因果词 · 缺取舍词 · 遮住首段后 系列线索弱",
+          "tip": "让同一条规则下的第二种选择付出不同代价。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 60,
+          "evidence": "有感官线索 · 缺时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 60,
+          "evidence": "先提要求 · 缺少展开 · 结尾有诉求",
+          "tip": "第一段交代构想，第二段进入情境，收尾重申想要的体验。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 80,
+          "evidence": "含弹幕线索 1 段，约 0 处引语，0 段有接话。",
+          "tip": "让弹幕质疑刚说的细节，控制回话长度和打断次数。"
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 0,
+          "evidence": "未发现动员。核对满档要求。",
+          "tip": "让不同队伍分别负责已提到的对象，别只堆口号。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.4782608695652174,
+            0.43478260869565216,
+            0.043478260869565216,
+            0.043478260869565216
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 84.1
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.2222222222222222,
+            0.4444444444444444,
+            0.2222222222222222,
+            0.1111111111111111
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 79.6
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 13.131313131313131,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 68.1
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 4.040404040404041,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 73.4
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 2.0202020202020203,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 73.8
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 3.0303030303030303,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 74.8
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 33.333333333333336,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 52.6
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0,
+        "amount": 0,
+        "estimated": false,
+        "keys": [],
+        "detached": []
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Codex": {
+      "version": 1,
+      "score": 81.5,
+      "base": 81.5,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 278,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 69.7,
+          "evidence": "直播 66.2，课程 73.3。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 81.9,
+          "evidence": "除去动员，口头词 6 次，复读 13 单位，停顿或改口 2 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "原文词面保留 1/1，待核对数字或引语 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 选择与后果",
+          "weight": 10,
+          "score": 50,
+          "evidence": "缺假设 · 缺动作 · 有因果词 · 有取舍词 · 遮住首段后 通缉、城市、经济或任务",
+          "tip": "让同一条规则下的第二种选择付出不同代价。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提要求 · 中段有具体线索 · 结尾有诉求",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 1 段，约 1 处引语，0 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 39.2,
+          "evidence": "估计 49/278（17.6%） · 有分工 · 有加码",
+          "tip": "让不同队伍分别负责已提到的对象，别只堆口号。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.509090909090909,
+            0.2909090909090909,
+            0.16363636363636364,
+            0.03636363636363636
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 92.9
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4166666666666667,
+            0.3888888888888889,
+            0.1388888888888889,
+            0.05555555555555555
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 94.5
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 2.150537634408602,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 49.3
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 7.168458781362007,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 87.3
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 2.150537634408602,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 73.7
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 1.7921146953405018,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 52.2
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 2.7777777777777777,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 38.2
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0.17625899280575538,
+        "amount": 49,
+        "estimated": true,
+        "keys": [],
+        "detached": []
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    }
+  },
+  "marks": {
+    "9B": {
+      "version": 2,
+      "score": 85.8,
+      "base": 85.8,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 604,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 70,
+          "evidence": "直播 62.5，课程 77.5。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 80.2,
+          "evidence": "除去动员，口头词 12 次，复读 6 单位，停顿或改口 3 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 1/1 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，有比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 通缉、城市",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 45,
+          "evidence": "开场不够概括 · 有展开 · 有转念 · 有收束",
+          "tip": "先说构想，进入情境，把发现新点子的过程说出来，收尾点题。"
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 100,
+          "evidence": "估计 284/604（47%） · 有分工 · 有加码 · Zerg 有释义",
+          "tip": ""
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.41935483870967744,
+            0.22580645161290322,
+            0.25806451612903225,
+            0.0967741935483871
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 87
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.32142857142857145,
+            0.39285714285714285,
+            0.17857142857142858,
+            0.10714285714285714
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 89.5
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 2.471169686985173,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 54.5
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 1.9769357495881383,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 44.6
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 1.1532125205930808,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 67.8
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 2.800658978583196,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 71.1
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 7.142857142857143,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 75.4
+        }
+      ],
+      "flags": [
+        {
+          "label": "开头太快进入细则",
+          "paragraph": 1,
+          "quote": "YO, yo, yo— ONE MIC! Build a funny gameplay tradeoff in Grand Theft Auto VII where earning wanted stars makes a specific familiar city activity s",
+          "tip": "先说想要什么体验，再让关键细节带出玩法或拍法。"
+        },
+        {
+          "label": "疑似复述写作指令",
+          "paragraph": 1,
+          "quote": "YO, yo, yo— ONE MIC! Build a funny gameplay tradeoff in Grand Theft Auto VII where earning wanted stars makes a specific familiar city activity s",
+          "tip": "检查这句是否是给模型的写作提示。"
+        }
+      ],
+      "crew": {
+        "share": 0.47019867549668876,
+        "amount": 284,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 4,
+            "text": "WE’RE GOING COOK MODE. SWARM IT.",
+            "amount": 6
+          },
+          {
+            "paragraph": 6,
+            "text": "I WANT ONE TEAM ON THE GLOWING WANTED STAR COUNTER, ANOTHER TEAM ON THE SYNCHRONIZED GREEN TRAFFIC LIGHTS. GO, GO, BOTH OF YOU, RIGHT NOW. PUT THOSE TWO TEAMS IN THE SAME ROOM FROM DAY ONE. THEY NEED TO AGREE ON WHAT CHANGES AND WHY.",
+            "amount": 45
+          },
+          {
+            "paragraph": 7,
+            "text": "HALF THE SWARM, TRY IT THE OBVIOUS WAY. OTHER HALF, DO THE EXACT OPPOSITE. COME BACK AND SHOW ME WHERE IT CHANGES. INCREASE EFFORT AND ALSO SWARM IT. I WANT THE OTHER GUYS COOKING WHILE YOU SHOW ME THE FIRST PASS.",
+            "amount": 41
+          },
+          {
+            "paragraph": 8,
+            "text": "GIVE ME A CREW THAT DOES NOTHING BUT TIMING. A LITTLE EARLIER, A LITTLE LATER. BRING ME BOTH.",
+            "amount": 18
+          },
+          {
+            "paragraph": 10,
+            "text": "WAIT. WHO’S ON THE LINK BETWEEN THOSE TWO? NOBODY? PULL ANOTHER SQUAD IN. I WANT A SQUAD JUST FOR THAT. YOU’VE GOT PEOPLE STANDING BEHIND THE PEOPLE COOKING? PUT THEM ON IT. MEGA SWARM THIS THING.",
+            "amount": 36
+          },
+          {
+            "paragraph": 11,
+            "text": "HOLD UP, KEEP TWO PEOPLE FREE. I WANT THEM LOOKING FOR ANYTHING THAT COULD MESS WITH THE SYNCHRONIZED GREEN TRAFFIC LIGHTS. TRADE PLACES. LET THE FIRST TEAM TRY TO BREAK THE SECOND TEAM’S IDEA BEFORE I GET MY HANDS ON IT.",
+            "amount": 41
+          },
+          {
+            "paragraph": 13,
+            "text": "BRING THE SWARM BACK TOGETHER. ONE VERSION. I WANT TO SEE IT ALL HAPPEN IN ONE GO, WITH EVERYBODY’S WORK IN THERE. SWARM WAS THE WARMUP. TAKE THAT SAME CREW, TURN THE EFFORT UP TEN TIMES. THAT’S WHAT I MEAN BY ZERG.",
+            "amount": 42
+          },
+          {
+            "paragraph": 14,
+            "text": "NOW I WANT ONE OF YOU TO ARGUE WITH THE SWARM. FIND THE ONE THING WE MIGHT MISS WHILE EVERYBODY’S HYPING UP THE IDEA. MORE PEOPLE, SAME PROJECT. KEEP THE MEGA SWARM ON THE ONE I ASKED FOR. DON’T SPLIT THE ACTUAL IDEA IN HALF.",
+            "amount": 45
+          },
+          {
+            "paragraph": 15,
+            "text": "NOW GET EVERYBODY BACK ON IT. ZERG IT. MAX COOKING.",
+            "amount": 10
+          }
+        ],
+        "detached": [],
+        "zerg": true,
+        "explained": true
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Live": {
+      "version": 2,
+      "score": 69.5,
+      "base": 69.5,
+      "ceiling": 100,
+      "weight": 94,
+      "total": 52,
+      "english": true,
+      "short": true,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 65.4,
+          "evidence": "直播 66.7，课程 64。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 68.9,
+          "evidence": "除去动员，口头词 3 次，复读 2 单位，停顿或改口 1 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 1/1 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 40,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 题材线索弱",
+          "tip": "从眼前的事想出一个新点子，沿着它讲下去。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 40,
+          "evidence": "缺感官线索 · 有视角或时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": null,
+          "evidence": "未检出插话，随机独白不扣分。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 0,
+          "evidence": "未发现动员。核对满档要求。",
+          "tip": "分配具体工作，用完整句说明如何加码和汇合。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.4444444444444444,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.1111111111111111
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 89.9
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 82.8
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 7.6923076923076925,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 86.8
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 3.8461538461538463,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 71.2
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 0,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 0
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 5.769230769230769,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 93.7
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 60,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 33.1
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0,
+        "amount": 0,
+        "estimated": true,
+        "passages": [],
+        "detached": [],
+        "zerg": false,
+        "explained": false
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Rage128": {
+      "version": 2,
+      "score": 73,
+      "base": 73,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 99,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 72.3,
+          "evidence": "直播 71，课程 73.7。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 86.1,
+          "evidence": "除去动员，口头词 12 次，复读 4 单位，停顿或改口 8 次。",
+          "tip": ""
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 1/1 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 40,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 题材线索弱",
+          "tip": "从眼前的事想出一个新点子，沿着它讲下去。"
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 60,
+          "evidence": "有感官线索 · 缺时序词",
+          "tip": "用一个能被看见、听见或感觉到的变化说明意图。"
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 50,
+          "evidence": "含弹幕线索 1 段，约 0 处引语，0 段有接话。",
+          "tip": "让弹幕质疑刚说的细节，控制回话长度和打断次数。"
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 0,
+          "evidence": "未发现动员。核对满档要求。",
+          "tip": "分配具体工作，用完整句说明如何加码和汇合。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.4782608695652174,
+            0.43478260869565216,
+            0.043478260869565216,
+            0.043478260869565216
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 84.1
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.2222222222222222,
+            0.4444444444444444,
+            0.2222222222222222,
+            0.1111111111111111
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 79.6
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 13.131313131313131,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 68.1
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 4.040404040404041,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 73.4
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 2.0202020202020203,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 73.8
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 3.0303030303030303,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 74.8
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 33.333333333333336,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 52.6
+        }
+      ],
+      "flags": [],
+      "crew": {
+        "share": 0,
+        "amount": 0,
+        "estimated": true,
+        "passages": [],
+        "detached": [],
+        "zerg": false,
+        "explained": false
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    },
+    "Codex": {
+      "version": 2,
+      "score": 89.6,
+      "base": 89.6,
+      "ceiling": 100,
+      "weight": 100,
+      "total": 278,
+      "english": true,
+      "short": false,
+      "rows": [
+        {
+          "id": "cadence",
+          "label": "直播语流",
+          "weight": 25,
+          "score": 69.7,
+          "evidence": "直播 66.2，课程 73.3。两组等权。",
+          "tip": "优先看相似度最低的两项，保留自然断句。"
+        },
+        {
+          "id": "voice",
+          "label": "J · 开麦与改口",
+          "weight": 9,
+          "score": 82.5,
+          "evidence": "除去动员，口头词 6 次，复读 9 单位，停顿或改口 2 次。",
+          "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+        },
+        {
+          "id": "first",
+          "label": "首轮提需求",
+          "weight": 11,
+          "score": 100,
+          "evidence": "开场有请求 · 第一人称",
+          "tip": ""
+        },
+        {
+          "id": "intent",
+          "label": "原意与限制",
+          "weight": 10,
+          "score": 100,
+          "evidence": "归一化后保留 1/1 个主题词，待核对限制 0 项。",
+          "tip": ""
+        },
+        {
+          "id": "expertise",
+          "label": "U · 表达深度",
+          "weight": 6,
+          "score": 100,
+          "evidence": "U1 · 0 类术语，未见比较或检验词。",
+          "tip": ""
+        },
+        {
+          "id": "idea",
+          "label": "I · 联想与展开",
+          "weight": 10,
+          "score": 100,
+          "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 通缉、城市、经济或任务",
+          "tip": ""
+        },
+        {
+          "id": "frame",
+          "label": "C · 场面与感受",
+          "weight": 7,
+          "score": 100,
+          "evidence": "有感官线索 · 有视角或时序词",
+          "tip": ""
+        },
+        {
+          "id": "flow",
+          "label": "E · 构想到收束",
+          "weight": 9,
+          "score": 100,
+          "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+          "tip": ""
+        },
+        {
+          "id": "radio",
+          "label": "R · 弹幕与接话",
+          "weight": 6,
+          "score": 100,
+          "evidence": "含弹幕线索 2 段，约 2 处引语，1 段有接话。含 1 处无标签推断。",
+          "tip": ""
+        },
+        {
+          "id": "swarm",
+          "label": "S · 动员与加码",
+          "weight": 7,
+          "score": 82.2,
+          "evidence": "估计 121/278（43.5%） · 有分工 · 有加码 · Zerg 未说明",
+          "tip": "分配具体工作，用完整句说明如何加码和汇合。"
+        }
+      ],
+      "detail": [
+        {
+          "key": "beat",
+          "label": "停顿长度",
+          "value": [
+            0.509090909090909,
+            0.2909090909090909,
+            0.16363636363636364,
+            0.03636363636363636
+          ],
+          "stream": [
+            0.4792746113989637,
+            0.25,
+            0.15414507772020725,
+            0.11658031088082901
+          ],
+          "course": [
+            0.46153846153846156,
+            0.3395604395604396,
+            0.17582417582417584,
+            0.023076923076923078
+          ],
+          "similarity": 92.9
+        },
+        {
+          "key": "sentence",
+          "label": "句长分布",
+          "value": [
+            0.4166666666666667,
+            0.3888888888888889,
+            0.1388888888888889,
+            0.05555555555555555
+          ],
+          "stream": [
+            0.4396039603960396,
+            0.3069306930693069,
+            0.16633663366336635,
+            0.08712871287128712
+          ],
+          "course": [
+            0.41312741312741313,
+            0.3841698841698842,
+            0.16602316602316602,
+            0.03667953667953668
+          ],
+          "similarity": 94.5
+        },
+        {
+          "key": "fillers",
+          "label": "口头禅",
+          "value": 2.150537634408602,
+          "stream": 8.754280821917808,
+          "course": 5.131793795194775,
+          "similarity": 49.3
+        },
+        {
+          "key": "repetition",
+          "label": "短距复读",
+          "value": 7.168458781362007,
+          "stream": 9.075342465753424,
+          "course": 5.435036155819921,
+          "similarity": 87.3
+        },
+        {
+          "key": "adjacent",
+          "label": "紧邻复读",
+          "value": 2.150537634408602,
+          "stream": 4.045376712328767,
+          "course": 1.3762537905295078,
+          "similarity": 73.7
+        },
+        {
+          "key": "links",
+          "label": "连词",
+          "value": 1.7921146953405018,
+          "stream": 5.565068493150685,
+          "course": 4.641940751108001,
+          "similarity": 52.2
+        },
+        {
+          "key": "questions",
+          "label": "问句",
+          "value": 2.7777777777777777,
+          "stream": 13.663366336633663,
+          "course": 10.231660231660232,
+          "similarity": 38.2
+        }
+      ],
+      "flags": [
+        {
+          "label": "Zerg 缺少解释",
+          "paragraph": 10,
+          "quote": "NO, NO, GET AN ENTIRE TEAM ON THAT ONE STAR. PULL THE PHONE GUYS BACK IN. SAME DING, SAME LITTLE STAR, COMPLETELY DIFFERENT PROBLEM. ZERG IT. MAX",
+          "tip": "用一句话说清加码多少、如何并行、如何汇合。"
+        },
+        {
+          "label": "派工对象未在主讲中找到",
+          "paragraph": 8,
+          "quote": "SWARM THE METER. GET THE PEOPLE DOING THE STARS AND THE PEOPLE DOING THE MONEY ON THE SAME CLOCK. I WANT BOTH NUMBERS TO DROP ON THE SAME TICK.",
+          "tip": "检查“meter”是否确实服务这条需求，也可能是同义改写。"
+        }
+      ],
+      "crew": {
+        "share": 0.4352517985611511,
+        "amount": 121,
+        "estimated": true,
+        "passages": [
+          {
+            "paragraph": 3,
+            "text": "SWARM IT. ONE TEAM ON THE CAB, ONE TEAM ON THE PHONE. GET THE RADIO GUYS IN HERE TOO. I WANT ALL THREE TEAMS SELLING ME THE SAME TERRIBLE IDEA.",
+            "amount": 30
+          },
+          {
+            "paragraph": 5,
+            "text": "GET A WHOLE CREW ON THAT AD. I NEED ANOTHER TEAM ON THE TIMING. YOU GUYS HAVE EXACTLY THE GAP BETWEEN “IN ONE” AND THE LIGHT TURNING GREEN TO GET THAT DING IN THERE.",
+            "amount": 34
+          },
+          {
+            "paragraph": 8,
+            "text": "SWARM THE METER. GET THE PEOPLE DOING THE STARS AND THE PEOPLE DOING THE MONEY ON THE SAME CLOCK. I WANT BOTH NUMBERS TO DROP ON THE SAME TICK.",
+            "amount": 29
+          },
+          {
+            "paragraph": 10,
+            "text": "NO, NO, GET AN ENTIRE TEAM ON THAT ONE STAR. PULL THE PHONE GUYS BACK IN. SAME DING, SAME LITTLE STAR, COMPLETELY DIFFERENT PROBLEM. ZERG IT. MAX COOKING.",
+            "amount": 28
+          }
+        ],
+        "detached": [
+          "meter"
+        ],
+        "zerg": true,
+        "explained": false
+      },
+      "references": {
+        "streamWords": 4672,
+        "windows": 7,
+        "clips": 40,
+        "courseWords": 4287,
+        "rally": {
+          "swarm": 292,
+          "zerg": 23,
+          "cook": 233
+        }
+      }
+    }
+  }
+}

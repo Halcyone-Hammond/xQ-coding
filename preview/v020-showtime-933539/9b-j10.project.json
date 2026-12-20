@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "lexiconVersion": 3,
+  "levels": {
+    "J": 10,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "mode": "tibo-reset",
+  "primalRage": true,
+  "language": "EN",
+  "seed": 933539,
+  "brief": {
+    "text": "I wanna make a movie of my China trip, Macau only.",
+    "fixed": ""
+  },
+  "format": "single-0.7",
+  "locks": {},
+  "draft": {
+    "kind": "model",
+    "edited": false,
+    "text": "HOLY— okay, okay! I wanna make a movie of my China trip, Macau only.\n\nBut I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the camera jerks because I'm still holding the tripod with both hands.\n\nI’m watching this like it’s the bonus. I think I can nail the smooth transition right on the first take. I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint. That was just a slight atmospheric drift caused by the wind. I got baited by the thumbnail! THAT BIT? OUTRAGEOUS! I see this in chat, “Don't hold the tripod with both hands when you need to move it.”\n\nCut right on the blur, then replay the clean pan starting from the sign itself. Was it like that the first time? That’s gonna bother me all day.\n\nThis guy goes, “If the sign is that blurry, was it even real or a hologram?” BRO, GIVE ME TWO SECONDS! The sign was real but my grip was too tight for the quick move.\n\nI’m talking too fast. DUDE. I try to— I try to cover the mistake by zooming in on a random shoe, but the zoom ring squeaks loudly.\n\nSomebody help out with that part, please. Ask a sound designer to suggest a frequency that masks the squeak on the zoom.\n\nBut hold on. THIS part! Add a subtle low hum under the zoom cut to hide the squeak.",
+    "source": "[\"I wanna make a movie of my China trip, Macau only.\",\"\",\"EN\"]",
+    "tuning": "[[10,4,7,6,8,5,4],933539]",
+    "model": "deepseek-v4-pro-qwen35-9b-heretic",
+    "notice": "",
+    "cookedCode": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539"
+  }
+}

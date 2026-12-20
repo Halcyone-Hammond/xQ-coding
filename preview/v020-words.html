@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAX COOKING · 双语词库和 9B 回放</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#121411;color:#f9efd9;font:17px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1110px;margin:auto;padding:42px 24px}
+header{display:flex;flex-wrap:wrap;gap:15px 28px;align-items:center;justify-content:space-between}
+.logo{font:bold 14px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.14em;color:#efb45b}
+.logo:before{content:'';display:inline-block;width:9px;height:9px;border-radius:100%;background:#c0ed7c;box-shadow:0 0 9px #abec6066;margin-right:10px}
+h1{font-size:clamp(26px,5vw,42px);margin:6px 0;letter-spacing:.02em}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:24px 0 14px}
+button,input{background:#20241c;color:inherit;border:1px solid #505343;border-radius:8px;font:inherit;padding:8px 15px}
+input{min-width:0;max-width:100%;flex:1 1 210px;width:260px;max-width:320px}
+button{cursor:pointer;font-weight:650}
+input:focus,button:focus-visible,summary:focus-visible{outline:2px solid #ffcf7d;outline-offset:3px}
+button b{font:14px monospace;margin-left:10px;opacity:.85}
+button[aria-pressed=true]{background:#ffd089;color:#302409;border-color:#ffd089}
+button:hover{border-color:#ffd089}
+#intro,span,output,pre{font-size:15px;color:#c7c8b8;font-weight:400}
+#intro{margin:10px 0 20px}
+output{float:right;color:#d3ec98;padding-left:12px}
+section{border:1px solid #434939;border-radius:10px;overflow:hidden;background:#1b1e18}
+article{display:grid;grid-template-columns:100px 1fr 1fr;align-items:baseline;gap:8px 18px;padding:14px 18px;overflow-wrap:anywhere}
+article+article{border-top:1px solid #373c31}
+article:hover{background:#23271d}
+article div{font-weight:550}
+article div:last-child{color:#dbedab}
+span{display:block;margin-top:2px}
+small{font:600 14px/1.6 ui-monospace,Consolas,monospace;color:#f5bc72}
+[hidden]{display:none!important}
+.take{display:block;padding:24px}
+h2{font-size:21px;color:#d4ec9c}
+p,pre{white-space:pre-wrap;overflow-wrap:anywhere}
+summary{color:#ffcd82;cursor:pointer}
+pre{font-family:ui-monospace,Consolas,monospace}
+@media(max-width:660px){main{padding:24px 14px}article{grid-template-columns:1fr;gap:6px;padding:13px 15px}nav{display:grid;grid-template-columns:1fr 1fr;margin-top:16px}button{font-size:15px;padding:8px 4px}button b{margin-left:5px;font-size:12px}input{width:100%;max-width:none}.take{padding:15px}small{font-size:13px}}
+</style>
+<main><header><div><div class="logo">MAX COOKING　/　V0.20</div><h1>双语词库与实测回放</h1></div><input type="search" aria-label="在当前页签搜索" placeholder="搜场景或中英文表达"></header>
+<nav aria-label="词库分类"><button>临场造词<b>76</b></button><button>形容词<b>80</b></button><button>双语原句<b>72</b></button><button>中文 9B 回放<b>2</b></button></nav><output aria-live="polite"></output><p id="intro"></p><section id="words" data-intro="38 种场景，各备两种说法。C6 起有机会临时发明一个词，随口把它讲明白。" ><article><small>鼠标悬停</small><div lang="en">clickdodge<span>it ducks my click</span></div><div>躲指症<span>我一点，它就躲</span></div></article>
+<article><small>鼠标悬停</small><div lang="en">hoverghost<span>I get close and it ghosts me</span></div><div>悬停隐身术<span>鼠标一靠近，东西就没了</span></div></article>
+<article><small>保存失败</small><div lang="en">savenesia<span>it saves and then forgets</span></div><div>存档失忆症<span>明明存了，转头就忘</span></div></article>
+<article><small>保存失败</small><div lang="en">forgettosave<span>the save forgets itself</span></div><div>假装记住<span>存档把自己给忘了</span></div></article>
+<article><small>掉线</small><div lang="en">laglimbo<span>I’m halfway online</span></div><div>掉线悬空态<span>掉了，又没全掉</span></div></article>
+<article><small>掉线</small><div lang="en">ghostline<span>the light is on and nobody’s home</span></div><div>空壳在线<span>灯还亮着，线早断了</span></div></article>
+<article><small>掉帧</small><div lang="en">framehiccups<span>it moves in little gulps</span></div><div>画面打嗝<span>动一下，噎一下</span></div></article>
+<article><small>掉帧</small><div lang="en">stuttervision<span>I can count the pictures</span></div><div>卡帧连环画<span>每张图我都能数出来</span></div></article>
+<article><small>加载</small><div lang="en">waitscreenery<span>half the view is waiting</span></div><div>等景<span>等着等着，转圈都成风景了</span></div></article>
+<article><small>加载</small><div lang="en">clicklagoon<span>my click just sinks in</span></div><div>点击沼泽<span>点一下，跟掉进泥潭似的</span></div></article>
+<article><small>动效</small><div lang="en">glidesnap<span>it glides and then snaps into place</span></div><div>滑停脆<span>前面滑得顺，收住那下又脆</span></div></article>
+<article><small>动效</small><div lang="en">butterbrake<span>even the stop feels smooth</span></div><div>奶油刹<span>连停住那一下都是顺的</span></div></article>
+<article><small>验证</small><div lang="en">clicksuspense<span>I hit it and wonder if I’m in</span></div><div>一键悬疑<span>按完还得猜进没进去</span></div></article>
+<article><small>验证</small><div lang="en">submitxiety<span>my finger wants to press again</span></div><div>提交心慌症<span>手指头忍不住还想点一回</span></div></article>
+<article><small>报错</small><div lang="en">crashouflage<span>it hides the second I show someone</span></div><div>故障隐身术<span>一喊人来看，毛病就没了</span></div></article>
+<article><small>报错</small><div lang="en">bugroulette<span>same move, different disaster</span></div><div>报错盲盒<span>同一步，回回坏得不重样</span></div></article>
+<article><small>搜索</small><div lang="en">findability-ish<span>I almost find the thing I know is there</span></div><div>半搜半猜<span>明知它在，差一点就搜着了</span></div></article>
+<article><small>搜索</small><div lang="en">scrollquest<span>I’m still searching after the search</span></div><div>翻页寻宝<span>搜完还得自己找</span></div></article>
+<article><small>碎嘴</small><div lang="en">yaptempo<span>the rambling has a beat</span></div><div>碎嘴拍<span>碎嘴也能踩拍子</span></div></article>
+<article><small>碎嘴</small><div lang="en">stumbleflow<span>I trip on a word and land on the next</span></div><div>磕绊顺口劲<span>上一句磕巴，下一句刚好接上</span></div></article>
+<article><small>音乐</small><div lang="en">earglue<span>it sticks in my ear after it stops</span></div><div>黏耳劲<span>声音停了，耳朵还粘着呢</span></div></article>
+<article><small>音乐</small><div lang="en">beatmagnet<span>my head starts nodding on its own</span></div><div>吸拍力<span>脑袋自己就跟着点起来了</span></div></article>
+<article><small>旅行剪辑</small><div lang="en">tripsplice<span>one cut and I’m back on that trip</span></div><div>旅剪感<span>一剪，整个人就回到那趟旅程里了</span></div></article>
+<article><small>旅行剪辑</small><div lang="en">memorycam<span>it feels like I’m there again</span></div><div>回忆镜<span>一看就跟又去了一趟似的</span></div></article>
+<article><small>运镜</small><div lang="en">eyelockery<span>my eyes lock onto that shot</span></div><div>咬眼感<span>那个镜头一出来，眼睛就被咬住了</span></div></article>
+<article><small>运镜</small><div lang="en">lookpull<span>the shot pulls my eyes with it</span></div><div>拽眼力<span>镜头往哪儿带，眼睛就往哪儿走</span></div></article>
+<article><small>重量感</small><div lang="en">aftergrip<span>I let go and still feel the weight</span></div><div>松手余劲<span>手都松了，那股劲儿还在</span></div></article>
+<article><small>重量感</small><div lang="en">driftweight<span>I can feel the weight slide across</span></div><div>滑坠感<span>能感觉到那股分量滑向另一边</span></div></article>
+<article><small>读图</small><div lang="en">glancemath<span>one look and the numbers click</span></div><div>瞄算<span>瞄一眼，数字就对上了</span></div></article>
+<article><small>读图</small><div lang="en">chartgravity<span>one number pulls my eyes in</span></div><div>图表引力<span>有个数一下把眼睛拽过去了</span></div></article>
+<article><small>配色</small><div lang="en">colorpunch<span>the colors hit me all at once</span></div><div>撞色拳<span>颜色一下就撞过来了</span></div></article>
+<article><small>配色</small><div lang="en">eyefizz<span>the colors pop like bubbles</span></div><div>眼汽水<span>颜色跟汽水泡似的往外蹦</span></div></article>
+<article><small>点击</small><div lang="en">clickcrisp<span>the click feels sharp under my finger</span></div><div>点脆感<span>一点下去，指尖都觉得脆</span></div></article>
+<article><small>点击</small><div lang="en">thumbsync<span>my thumb and the screen move as one</span></div><div>指同步<span>手指一动，屏幕就跟上了</span></div></article>
+<article><small>布局</small><div lang="en">eyeflow<span>my eyes know exactly where to go</span></div><div>顺眼路<span>眼睛自己就知道往哪儿走</span></div></article>
+<article><small>布局</small><div lang="en">glancepath<span>I see the whole route in one look</span></div><div>一眼通<span>一眼就能顺着看下去</span></div></article>
+<article><small>路程</small><div lang="en">mapshort<span>it’s only close on the map</span></div><div>图近脚远<span>图上挨着，走起来可远了</span></div></article>
+<article><small>路程</small><div lang="en">walkmath<span>I’m counting the walking too</span></div><div>脚程账<span>走路花的时间也得算进去</span></div></article>
+<article><small>行文</small><div lang="en">mouthfeelings<span>I can hear the words as I read them</span></div><div>嘴感<span>一看这行字，耳边就有人说话</span></div></article>
+<article><small>行文</small><div lang="en">sentencebounce<span>one line bounces me into the next</span></div><div>句弹力<span>上一句刚落地，下一句就弹出来了</span></div></article>
+<article><small>代码</small><div lang="en">logictrail<span>I can follow the value all the way through</span></div><div>逻辑脚印<span>这个值一路怎么变的，我能跟得上</span></div></article>
+<article><small>代码</small><div lang="en">bugtrailers<span>I can see where it starts going wrong</span></div><div>虫脚印<span>能看见从哪一步开始跑偏</span></div></article>
+<article><small>画面</small><div lang="en">scrollbrake<span>my finger stops before my brain does</span></div><div>停划力<span>脑子还没反应，手指先停了</span></div></article>
+<article><small>画面</small><div lang="en">eyehook<span>I look away and it pulls me back</span></div><div>钩眼劲<span>都划过去了，眼睛又被勾回来了</span></div></article>
+<article><small>玩法</small><div lang="en">againability<span>I’m done and I still want another go</span></div><div>再来劲<span>都说不玩了，手还想再来一把</span></div></article>
+<article><small>玩法</small><div lang="en">handbrain<span>my hands get it before I do</span></div><div>手比脑快感<span>我还没懂，手先会了</span></div></article>
+<article><small>取舍</small><div lang="en">pickfreeze<span>both sound good and now I’m stuck</span></div><div>选择冻住症<span>听着都好，我反倒选不动了</span></div></article>
+<article><small>取舍</small><div lang="en">tradefog<span>the more I compare the less I know</span></div><div>取舍迷雾<span>越比越拿不准了</span></div></article>
+<article><small>提示词</small><div lang="en">promptstretch<span>one little line stretches into a whole rant</span></div><div>一句拉面<span>就一句话，扯着扯着变成一大段</span></div></article>
+<article><small>提示词</small><div lang="en">yapcompiler<span>the ramble comes out ready to paste</span></div><div>碎嘴编译器<span>嘀咕完就能直接贴出去</span></div></article>
+<article><small>走廊</small><div lang="en">shadowlag<span>I stop and the shadow takes one more step</span></div><div>影迟症<span>人停了，影子还多走一步</span></div></article>
+<article><small>走廊</small><div lang="en">afterstep<span>it’s that step after I stop</span></div><div>余步<span>停下之后，偏偏又多了那一步</span></div></article>
+<article><small>光线</small><div lang="en">lightflip<span>same picture, different light</span></div><div>换光感<span>画没动，光一换，味儿全变了</span></div></article>
+<article><small>光线</small><div lang="en">shadebend<span>the light changes how I read it</span></div><div>光影拐弯<span>换束光，看着就不一样了</span></div></article>
+<article><small>网格</small><div lang="en">meshport<span>the mesh crosses into the game</span></div><div>网格过门<span>网格跨进游戏那道门</span></div></article>
+<article><small>网格</small><div lang="en">shapehop<span>it goes from one tool into the game</span></div><div>模型跳门<span>模型从工具里跳进游戏</span></div></article>
+<article><small>续播</small><div lang="en">playnesia<span>I hit play and it forgets my spot</span></div><div>续播失忆症<span>一点继续，它就忘了刚才播到哪儿了</span></div></article>
+<article><small>续播</small><div lang="en">pausewarp<span>I pause here and come back somewhere else</span></div><div>暂停穿越<span>明明停在这儿，回来却跑别处去了</span></div></article>
+<article><small>烘焙</small><div lang="en">screencrunch<span>I can hear the crust through the picture</span></div><div>隔屏酥<span>隔着屏幕都听得见酥皮在响</span></div></article>
+<article><small>烘焙</small><div lang="en">buttervision<span>I can almost taste what I’m looking at</span></div><div>黄油视力<span>眼睛先尝到黄油味了</span></div></article>
+<article><small>宝箱</small><div lang="en">lootglow<span>I can tell it’s rare from way over here</span></div><div>宝气外溢<span>离这么远都看得出来是个稀罕货</span></div></article>
+<article><small>宝箱</small><div lang="en">raredar<span>I see it and instantly know it’s rare</span></div><div>稀有雷达<span>扫一眼就知道它稀有</span></div></article>
+<article><small>冲刺</small><div lang="en">dashsnap<span>my finger moves and I’m gone</span></div><div>蹿脆感<span>手指才一动，人就蹿出去了</span></div></article>
+<article><small>冲刺</small><div lang="en">tapzap<span>one tap and I’m already over there</span></div><div>点蹿<span>一点，人已经到那头了</span></div></article>
+<article><small>登录</small><div lang="en">loginlimbo<span>I’m stuck between signing in and getting in</span></div><div>卡门缝<span>登是登了，人还卡在门缝里</span></div></article>
+<article><small>登录</small><div lang="en">loopgin<span>I keep ending up back at sign-in</span></div><div>登录回旋门<span>绕了一圈，又回到登录那页了</span></div></article>
+<article><small>插件</small><div lang="en">plugguess<span>I’m still figuring out where it goes</span></div><div>插哪儿学<span>我还在琢磨这东西往哪儿插</span></div></article>
+<article><small>插件</small><div lang="en">plugmaze<span>I’m lost between the tools</span></div><div>插件迷宫<span>几个工具绕得我头都大了</span></div></article>
+<article><small>计时</small><div lang="en">tickgravity<span>I keep looking at the countdown</span></div><div>秒针引力<span>眼睛净往倒计时上跑</span></div></article>
+<article><small>计时</small><div lang="en">clockpull<span>every tick pulls me back in</span></div><div>时间钩子<span>每跳一下都把我拽回来</span></div></article>
+<article><small>剪点</small><div lang="en">beatsnip<span>the cut lands right in the beat</span></div><div>拍缝剪<span>画面正好切进鼓点那条缝里</span></div></article>
+<article><small>剪点</small><div lang="en">snarecut<span>that drum hit almost cuts the picture for me</span></div><div>鼓刃感<span>鼓点一响，像它自己把画面剪开了</span></div></article>
+<article><small>结算</small><div lang="en">doubletapocalypse<span>two taps and I’m worried I paid twice</span></div><div>双击大祸<span>连点两下，就怕钱也扣两遍</span></div></article>
+<article><small>结算</small><div lang="en">orderclone<span>one order tries to turn into two</span></div><div>订单分身术<span>下一单，差点蹦出来两单</span></div></article>
+<article><small>电影</small><div lang="en">framefever<span>I keep picturing that shot</span></div><div>画格上头<span>那个镜头在我脑子里来回放</span></div></article>
+<article><small>电影</small><div lang="en">screenpull<span>the whole scene pulls me in</span></div><div>入幕劲<span>整个画面把人拽进去了</span></div></article></section>
+<section id="color" data-intro="每档八种强调语气。C8 到 C10 还可能借用导演、歌手或动作明星来形容眼前的事。" hidden><article><small>C1</small><div lang="en">fine</div><div>行</div></article>
+<article><small>C1</small><div lang="en">all right</div><div>还行</div></article>
+<article><small>C1</small><div lang="en">okay</div><div>可以</div></article>
+<article><small>C1</small><div lang="en">passable</div><div>过得去</div></article>
+<article><small>C1</small><div lang="en">decent</div><div>像那么回事</div></article>
+<article><small>C1</small><div lang="en">fair enough</div><div>也成</div></article>
+<article><small>C1</small><div lang="en">reasonable</div><div>说得通</div></article>
+<article><small>C1</small><div lang="en">serviceable</div><div>能用</div></article>
+<article><small>C2</small><div lang="en">nice</div><div>不错</div></article>
+<article><small>C2</small><div lang="en">pretty nice</div><div>挺好</div></article>
+<article><small>C2</small><div lang="en">neat</div><div>挺利索</div></article>
+<article><small>C2</small><div lang="en">solid</div><div>挺扎实</div></article>
+<article><small>C2</small><div lang="en">pleasant</div><div>挺舒服</div></article>
+<article><small>C2</small><div lang="en">clean</div><div>挺干净</div></article>
+<article><small>C2</small><div lang="en">sharp</div><div>够利落</div></article>
+<article><small>C2</small><div lang="en">smooth</div><div>挺顺</div></article>
+<article><small>C3</small><div lang="en">good</div><div>好</div></article>
+<article><small>C3</small><div lang="en">really good</div><div>真好</div></article>
+<article><small>C3</small><div lang="en">sweet</div><div>带劲</div></article>
+<article><small>C3</small><div lang="en">spot-on</div><div>很准</div></article>
+<article><small>C3</small><div lang="en">crisp</div><div>脆生生的</div></article>
+<article><small>C3</small><div lang="en">super clean</div><div>真干净</div></article>
+<article><small>C3</small><div lang="en">pretty slick</div><div>有两下子</div></article>
+<article><small>C3</small><div lang="en">so satisfying</div><div>真解压</div></article>
+<article><small>C4</small><div lang="en">great</div><div>太棒了</div></article>
+<article><small>C4</small><div lang="en">so good</div><div>真过瘾</div></article>
+<article><small>C4</small><div lang="en">excellent</div><div>够漂亮</div></article>
+<article><small>C4</small><div lang="en">brilliant</div><div>妙啊</div></article>
+<article><small>C4</small><div lang="en">gorgeous</div><div>真好看</div></article>
+<article><small>C4</small><div lang="en">wicked</div><div>够狠</div></article>
+<article><small>C4</small><div lang="en">punchy</div><div>够劲儿</div></article>
+<article><small>C4</small><div lang="en">ridiculously clean</div><div>干净得离谱</div></article>
+<article><small>C5</small><div lang="en">awesome</div><div>帅炸了</div></article>
+<article><small>C5</small><div lang="en">amazing</div><div>太妙了</div></article>
+<article><small>C5</small><div lang="en">fantastic</div><div>太绝了</div></article>
+<article><small>C5</small><div lang="en">incredible</div><div>真没想到</div></article>
+<article><small>C5</small><div lang="en">electric</div><div>来电了</div></article>
+<article><small>C5</small><div lang="en">stunning</div><div>看得我一愣</div></article>
+<article><small>C5</small><div lang="en">wild</div><div>太野了</div></article>
+<article><small>C5</small><div lang="en">crazy good</div><div>好得有点过分</div></article>
+<article><small>C6</small><div lang="en">spectacular</div><div>太精彩了</div></article>
+<article><small>C6</small><div lang="en">phenomenal</div><div>绝了啊</div></article>
+<article><small>C6</small><div lang="en">insane</div><div>也太疯了</div></article>
+<article><small>C6</small><div lang="en">outrageous</div><div>离大谱了</div></article>
+<article><small>C6</small><div lang="en">unbelievable</div><div>我都不敢信</div></article>
+<article><small>C6</small><div lang="en">showstopping</div><div>一下就镇住全场了</div></article>
+<article><small>C6</small><div lang="en">mind-blowing</div><div>给我看傻了</div></article>
+<article><small>C6</small><div lang="en">absolutely filthy</div><div>这一下帅得犯规</div></article>
+<article><small>C7</small><div lang="en">epic</div><div>史诗级的</div></article>
+<article><small>C7</small><div lang="en">ridiculous</div><div>离谱到家了</div></article>
+<article><small>C7</small><div lang="en">monumental</div><div>阵仗真大</div></article>
+<article><small>C7</small><div lang="en">glorious</div><div>太痛快了</div></article>
+<article><small>C7</small><div lang="en">explosive</div><div>一下就炸开了</div></article>
+<article><small>C7</small><div lang="en">legendary</div><div>够封神了</div></article>
+<article><small>C7</small><div lang="en">colossal</div><div>气势拉满了</div></article>
+<article><small>C7</small><div lang="en">earthshaking</div><div>这动静能掀翻屋顶</div></article>
+<article><small>C8</small><div lang="en">unreal</div><div>简直不真实</div></article>
+<article><small>C8</small><div lang="en">otherworldly</div><div>跟外星来的似的</div></article>
+<article><small>C8</small><div lang="en">mesmerizing</div><div>看一眼就挪不开了</div></article>
+<article><small>C8</small><div lang="en">hypnotic</div><div>太上头了</div></article>
+<article><small>C8</small><div lang="en">sublime</div><div>妙到说不出话</div></article>
+<article><small>C8</small><div lang="en">impossibly slick</div><div>顺得不像真的</div></article>
+<article><small>C8</small><div lang="en">spellbinding</div><div>魂都给勾走了</div></article>
+<article><small>C8</small><div lang="en">transcendent</div><div>直接升天了</div></article>
+<article><small>C9</small><div lang="en">cosmic</div><div>宇宙级的</div></article>
+<article><small>C9</small><div lang="en">astronomical</div><div>天文级的</div></article>
+<article><small>C9</small><div lang="en">galactic</div><div>得拿银河当尺子</div></article>
+<article><small>C9</small><div lang="en">superhuman</div><div>超出人类极限了</div></article>
+<article><small>C9</small><div lang="en">cataclysmic</div><div>能把地壳掀翻</div></article>
+<article><small>C9</small><div lang="en">stratospheric</div><div>直冲云霄</div></article>
+<article><small>C9</small><div lang="en">reality-bending</div><div>这都能把现实掰弯了</div></article>
+<article><small>C9</small><div lang="en">mind-melting</div><div>脑子都快化了</div></article>
+<article><small>C10</small><div lang="en">interstellar</div><div>星际级的</div></article>
+<article><small>C10</small><div lang="en">out of this world</div><div>炸出银河系了</div></article>
+<article><small>C10</small><div lang="en">dimension-shattering</div><div>次元壁都碎了</div></article>
+<article><small>C10</small><div lang="en">universe-ending</div><div>宇宙都扛不住</div></article>
+<article><small>C10</small><div lang="en">cosmically unhinged</div><div>疯到宇宙尽头了</div></article>
+<article><small>C10</small><div lang="en">apocalyptic</div><div>天都要塌下来了</div></article>
+<article><small>C10</small><div lang="en">time-warping</div><div>时间都被它拧弯了</div></article>
+<article><small>C10</small><div lang="en">supernova-level</div><div>超新星爆发也就这样了</div></article></section>
+<section id="pairs" data-intro="先按整段匹配，再看单句。离线词库拿不准的表达会保留原文。" hidden><article><small>01</small><div lang="en">Exactly three shadows in the hallway. When the player stops, the third shadow takes one more step. No monsters.</div><div>走廊里只有三道影子。玩家一停，第三道多走一步。不要出现怪物。</div></article>
+<article><small>02</small><div lang="en">Keep the first image. Redo the second… wait, just change the lighting in the second one. Leave the chair alone.</div><div>第一张留着，第二张重做……等等，第二张只换灯，椅子别动。</div></article>
+<article><small>03</small><div lang="en">Fix the login bug. Keep the existing API. Add one regression test.</div><div>修复登录错误。保留现有 API。加一个回归测试。</div></article>
+<article><small>04</small><div lang="en">I need a xQc word generator.</div><div>给我做个 xQc 词汇生成器。</div></article>
+<article><small>05</small><div lang="en">Someone suggested Meshy. How do I get the mesh into the game? Hold off on installing any plugins.</div><div>有人跟我说用 Meshy。那网格怎么进游戏？先别装插件。</div></article>
+<article><small>06</small><div lang="en">Make a bakery homepage. I want the croissant in the hero image to feel close enough to touch.</div><div>做一个面包店主页，主图要让人觉得可颂触手可及。</div></article>
+<article><small>07</small><div lang="en">Design the opening shot for a rare chest. No captions. Other players should recognize it from far away.</div><div>设计一个稀有宝箱开箱镜头。不要字幕，其他玩家离很远也能认出来。</div></article>
+<article><small>08</small><div lang="en">Fix the media player restarting from the beginning on resume.</div><div>修复播放器暂停后继续会从头播放的问题。</div></article>
+<article><small>09</small><div lang="en">Make my dash feel snappier.</div><div>让冲刺的手感再利落一点。</div></article>
+<article><small>10</small><div lang="en">I wanna make a movie of my China trip, Macau only.</div><div>我想把这趟中国之行剪成一部电影，只剪澳门这一段。</div></article>
+<article><small>11</small><div lang="en">Make a racing game where the only button is the brake.</div><div>做一款赛车游戏，唯一的按键就是刹车。</div></article>
+<article><small>12</small><div lang="en">I want a horror short set in a laundromat. No monsters.</div><div>我想拍一部发生在自助洗衣店的恐怖短片。别出现怪物。</div></article>
+<article><small>13</small><div lang="en">Design a mug that makes my cheap tea feel expensive.</div><div>设计个马克杯，让我这便宜茶也能喝出点身价。</div></article>
+<article><small>14</small><div lang="en">Make a weather app for someone who never looks out the window.</div><div>给一个从来不往窗外看的人做个天气应用。</div></article>
+<article><small>15</small><div lang="en">Make a voice recorder for people who forget why they walked into a room.</div><div>给那种一进屋就忘了自己来干吗的人做个录音机。</div></article>
+<article><small>16</small><div lang="en">Build a focus timer that works offline.</div><div>做个离线也能用的专注计时器。</div></article>
+<article><small>17</small><div lang="en">Use 25 minutes for work and 5 minutes for a break.</div><div>专注 25 分钟，休息 5 分钟。</div></article>
+<article><small>18</small><div lang="en">Put Start, Pause and Reset under the countdown.</div><div>把「开始」「暂停」「重置」放在倒计时下方。</div></article>
+<article><small>19</small><div lang="en">Keep the current session after a refresh.</div><div>刷新页面后，当前这轮计时要接得上。</div></article>
+<article><small>20</small><div lang="en">No accounts, analytics or notifications.</div><div>不要账号、数据分析或通知。</div></article>
+<article><small>21</small><div lang="en">Cut a 45-second trailer from my rainy-day street footage.</div><div>用我下雨天拍的街景剪一支 45 秒的预告片。</div></article>
+<article><small>22</small><div lang="en">Open on the empty bus stop and hold it for 3 seconds.</div><div>开场给空荡荡的公交站一个 3 秒的镜头。</div></article>
+<article><small>23</small><div lang="en">Match the doors closing to the snare hit.</div><div>车门合上的那一下，正好卡在军鼓的鼓点上。</div></article>
+<article><small>24</small><div lang="en">End on the same empty bench with only the sound of rain.</div><div>结尾回到原来那张空长椅，声音只留雨声。</div></article>
+<article><small>25</small><div lang="en">No voice-over or extra footage.</div><div>不要旁白，也别添新素材。</div></article>
+<article><small>26</small><div lang="en">Arrange a pop ballad in A minor at 88 BPM.</div><div>用 A 小调给一首流行抒情歌编曲，速度定在 88 BPM。</div></article>
+<article><small>27</small><div lang="en">Leave the first verse to piano and voice.</div><div>第一段主歌只留钢琴和人声。</div></article>
+<article><small>28</small><div lang="en">Let the singer hold the last note of the bridge for two bars.</div><div>让歌手把桥段最后一个音唱足两个小节。</div></article>
+<article><small>29</small><div lang="en">Drop every instrument on the first beat of the final chorus.</div><div>最后一遍副歌的第一拍，所有乐器一起收声。</div></article>
+<article><small>30</small><div lang="en">Keep the existing lyrics exactly as written.</div><div>原有歌词一个字都别改。</div></article>
+<article><small>31</small><div lang="en">Design a double-sided A4 menu for a café.</div><div>设计一份 A4 双面的咖啡店菜单。</div></article>
+<article><small>32</small><div lang="en">Put just six coffees on the front, with three desserts and allergen information on the back.</div><div>正面只放六款咖啡，背面放三款甜品和过敏原说明。</div></article>
+<article><small>33</small><div lang="en">Keep the brand name 「桥下」 and all the original prices.</div><div>保留品牌名「桥下」和全部原价。</div></article>
+<article><small>34</small><div lang="en">Use ivory paper and dark brown type, leaving 12 mm of white space at the bottom.</div><div>用米白纸、深棕字，页脚留 12 毫米空白。</div></article>
+<article><small>35</small><div lang="en">No photos or QR codes.</div><div>不要照片，也不要二维码。</div></article>
+<article><small>36</small><div lang="en">Fix the cart submitting duplicate orders on a weak connection.</div><div>修复购物车在弱网下重复提交订单的问题。</div></article>
+<article><small>37</small><div lang="en">Two quick taps on 「结算」 must still place just one order.</div><div>连续点击两次「结算」时只能生成一笔订单。</div></article>
+<article><small>38</small><div lang="en">Let people retry a failed payment.</div><div>付款失败后允许重试。</div></article>
+<article><small>39</small><div lang="en">Keep the current API and database schema.</div><div>保留现有 API 和数据库结构。</div></article>
+<article><small>40</small><div lang="en">Add a regression test that reliably reproduces the issue and leave the login flow alone.</div><div>补一个能稳定复现问题的回归测试，不要改登录流程。</div></article>
+<article><small>41</small><div lang="en">Make a racing game where the only button is the brake.</div><div>做一款赛车游戏，只能踩刹车。</div></article>
+<article><small>42</small><div lang="en">Make me an epic gambling cartoon.</div><div>给我做一部史诗级的赌博题材动画片。</div></article>
+<article><small>43</small><div lang="en">Make the elevator faster.</div><div>让电梯再快点。</div></article>
+<article><small>44</small><div lang="en">Make the button bigger.</div><div>把按钮放大一点。</div></article>
+<article><small>45</small><div lang="en">I want a movie about my trip to Macau.</div><div>我想把澳门之旅拍成一部电影。</div></article>
+<article><small>46</small><div lang="en">Make a short film with an explosion.</div><div>拍一部有爆炸场面的短片。</div></article>
+<article><small>47</small><div lang="en">Make a film with a symmetrical corridor.</div><div>拍一部有对称长廊的电影。</div></article>
+<article><small>48</small><div lang="en">Make a trailer with a countdown.</div><div>剪一支带倒计时的预告片。</div></article>
+<article><small>49</small><div lang="en">Make a video of a martial arts punch.</div><div>拍一段武术出拳的视频。</div></article>
+<article><small>50</small><div lang="en">Make a film with a rooftop chase.</div><div>拍一部有屋顶追逐戏的电影。</div></article>
+<article><small>51</small><div lang="en">Write a song with a pop chorus.</div><div>写一首带流行副歌的歌。</div></article>
+<article><small>52</small><div lang="en">Make a song with a high note.</div><div>做一首带高音的歌。</div></article>
+<article><small>53</small><div lang="en">Make the transition smoother.</div><div>让转场更丝滑一点。</div></article>
+<article><small>54</small><div lang="en">Make the camera follow the player.</div><div>让镜头跟着玩家走。</div></article>
+<article><small>55</small><div lang="en">Fix the frame drops.</div><div>修复掉帧问题。</div></article>
+<article><small>56</small><div lang="en">Fix the save button that disappears on hover.</div><div>修复鼠标一放上去就消失的保存按钮。</div></article>
+<article><small>57</small><div lang="en">Fix the login bug.</div><div>修复登录错误。</div></article>
+<article><small>58</small><div lang="en">Keep the existing API.</div><div>保留现有 API。</div></article>
+<article><small>59</small><div lang="en">Add one regression test.</div><div>加一个回归测试。</div></article>
+<article><small>60</small><div lang="en">No monsters.</div><div>别出现怪物。</div></article>
+<article><small>61</small><div lang="en">Keep the first image.</div><div>保留第一张。</div></article>
+<article><small>62</small><div lang="en">Use the same colors.</div><div>沿用原来的配色。</div></article>
+<article><small>63</small><div lang="en">Fix the search box.</div><div>修复搜索框。</div></article>
+<article><small>64</small><div lang="en">Return only one result.</div><div>只返回一个结果。</div></article>
+<article><small>65</small><div lang="en">Make a game.</div><div>做一个游戏。</div></article>
+<article><small>66</small><div lang="en">Make an app.</div><div>做一个应用。</div></article>
+<article><small>67</small><div lang="en">Make a website.</div><div>做一个网站。</div></article>
+<article><small>68</small><div lang="en">Make a movie.</div><div>拍一部电影。</div></article>
+<article><small>69</small><div lang="en">Make GTA 7.</div><div>做个 GTA 7。</div></article>
+<article><small>70</small><div lang="en">Make a horror game.</div><div>做一款恐怖游戏。</div></article>
+<article><small>71</small><div lang="en">Write a short story.</div><div>写一篇短篇小说。</div></article>
+<article><small>72</small><div lang="en">Make a garden.</div><div>做一个花园。</div></article></section>
+<section id="replay" data-intro="本机 deepseek-v4-pro-qwen35-9b-heretic 的两份真实回包。正文用 v0.20 重新拼接，展开可核对当时的模型原文。" hidden><article class="take"><small>本机 9B　·　12.1 秒　·　MC3-7.4.6.5.5.1.1-ZH-DUCK-TIBO-933539</small><h2>修复搜索框，搜索时只返回一个匹配结果。保留原来的排序规则。</h2><p>哎哟兄弟们，手速要快，赶紧帮我把搜索框那个，那个功能给修一下哈，现在的问题是搜东西的时候它太贪心了，能匹配的乱蹦跶好几个结果，我只想要最精准的那一个匹配结果直接弹出来就行，但是！千万不要动原来的排序规则，那个顺序逻辑必须得原封不动地保留着，懂吗？</p><details><summary>查看这次请求的原始拼接块</summary><pre>{
+  "speech": "哎哟兄弟们，手速要快，赶紧帮我把搜索框那个功能给修一下哈，现在的问题是搜东西的时候它太贪心了，能匹配的乱蹦跶好几个结果，我只想要最精准的那一个匹配结果直接弹出来就行，但是！千万不要动原来的排序规则，那个顺序逻辑必须得原封不动地保留着，懂吗？"
+}</pre></details></article>
+<article class="take"><small>本机 9B　·　20.5 秒　·　MC3-7.4.7.8.8.5.4-ZH-DUCK-TIBO-933539</small><h2>我想把这趟中国之行剪成一部电影，只剪澳门这一段。</h2><p>我想把澳门那趟旅行的那段剪成电影。
+
+假如素材里有一个我假装淡定拍照的瞬间。哥们，等会。我盯着被剪掉的那一截。我可能最喜欢的就是那一截。看一眼就挪不开了，就这儿。弹幕说“把背景里的葡京酒店叠化成慢动作。”
+
+所以，我希望剪辑师把周围的杂音直接切掉，只留快门声和快门前的风声。
+
+等等，弹幕说“我表情管理太像表情包了。”哥们，等下！那也是素材里最真实的部分，必须保留。
+
+等会儿，等会儿。回看这个，我是说，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具。
+
+来个人帮忙弄一下这里。
+
+最后就按这个节奏剪，不许加特效或虚构景点。</p><details><summary>查看这次请求的原始拼接块</summary><pre>{
+  "speech": "我想把澳门那趟旅行的那段剪成电影。",
+  "situation": "假如素材里有一个我假装淡定拍照的瞬间，",
+  "reaction": "我希望剪辑师把周围的杂音直接切掉，只留快门声和快门前的风声。",
+  "turn": "回看这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具。",
+  "callback": "最后就按这个节奏剪，不许加特效或虚构景点。",
+  "guess": "我猜观众会以为我在拍什么艺术片。",
+  "reveal": "结果他们只看到我在找厕所。",
+  "blurt": "反正这趟旅行我确实没空上厕所，算我的错。",
+  "backseater1": "有人建议把背景里的葡京酒店叠化成慢动作，",
+  "heckler1": "有人说我表情管理太像表情包了，",
+  "replyToHeckler1": "那也是素材里最真实的部分，必须保留。",
+  "keyword": "快门声",
+  "more": "我们就从这一段开始剪吧。"
+}</pre></details></article></section></main>
+<script>
+const buttons=[...document.querySelectorAll('button')],tabs=[...document.querySelectorAll('section')],search=document.querySelector('input')
+let active
+function filter(){
+ const term=search.value.trim().toLowerCase()
+ let count=0
+ for(const item of active.children){
+   item.hidden=!item.textContent.toLowerCase().includes(term)
+   if(!item.hidden)count++
+ }
+ document.querySelector('output').textContent=term?(count?count+' 条':'没有匹配项'):''
+}
+function select(i){
+ active=tabs[i]
+ tabs.forEach((tab,j)=>{tab.hidden=i!==j;buttons[j].setAttribute('aria-pressed',String(i===j))})
+ document.querySelector('#intro').textContent=active.dataset.intro
+ search.value=''
+ filter()
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>{select(i);history.replaceState(null,'','#'+tabs[i].id)})
+search.oninput=filter
+select(Math.max(0,tabs.findIndex(x=>'#'+x.id===location.hash)))
+</script></html>

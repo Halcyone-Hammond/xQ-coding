@@ -1,0 +1,44 @@
+{
+  "version": "0.10",
+  "recipe": "MC3-10.1.10.10.10.10.10-EN-DUCK-TIBO-933539",
+  "brief": "Make GTA 7.",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "requests": 1,
+  "elapsedMs": 52933,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 644,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "settings": {
+    "max_tokens": 1536,
+    "seed": 933539,
+    "temperature": 0.78,
+    "top_p": 0.92,
+    "top_k": 40,
+    "repeat_penalty": 1.04,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "requestSha256": "62e22f1cc260388c09ac67d83f1c9441cc3fef0db998b41d7c830ef15db5f528",
+  "raw": {
+    "speech": "GTA 7. Here's the tradeoff: running late for work boosts your wanted level, but arriving on time drains your pay.",
+    "heckler1": "That's a lot of stress just to get a star rating.",
+    "replyToHeckler1": "Stress is the engine of this city, and you're paying for it in overtime.",
+    "reaction": "I sprint past a police cruiser while checking my watch, earning two stars instantly.",
+    "backseater1": "Walk normally to avoid detection and keep the stars low.",
+    "replyToBackseater1": "Walking is fine, but the game rewards urgency with a higher wanted level that feels like a badge of honor.",
+    "turn": "I stop at a red light to breathe, letting the star meter drop to one.",
+    "payoff": "Arriving five minutes late costs me $200 in bonus pay, but I only have one star to deal with.",
+    "keyword": "star",
+    "focusA": "the red traffic light",
+    "focusB": "the hourly wage deduction",
+    "closeup": "a flickering neon sign on a deli",
+    "callback": "I wish the police could just see how hard I'm working."
+  }
+}

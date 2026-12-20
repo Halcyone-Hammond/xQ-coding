@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 3,
+  "order": [
+    "J",
+    "U",
+    "I",
+    "C",
+    "E",
+    "R",
+    "S"
+  ],
+  "levelRange": [
+    1,
+    10
+  ],
+  "attributes": {
+    "J": {
+      "name": "Juice",
+      "zh": "情绪",
+      "levels": {
+        "1": "Corolla",
+        "2": "Sleepy",
+        "3": "Jason Duval",
+        "4": "Awake",
+        "5": "Energized",
+        "6": "Sauced",
+        "7": "Juiced",
+        "8": "Overclocked",
+        "9": "Nuclear",
+        "10": "THE JUICE"
+      },
+      "summary": "说话有多来劲",
+      "description": "J1 懒得开口，高 I 时会怀疑自己为什么要折腾。J5 正常说，J7 日常直播，J10 抢自己的话。"
+    },
+    "U": {
+      "name": "Understanding",
+      "zh": "了解程度",
+      "levels": {
+        "1": "Goblin",
+        "2": "Level Zero",
+        "3": "Retard",
+        "4": "Somebody",
+        "5": "Apprentice",
+        "6": "Informed",
+        "7": "Competent",
+        "8": "Master",
+        "9": "GrandMaster",
+        "10": "TOP 500"
+      },
+      "summary": "对题材有多熟",
+      "description": "低档靠比划，中档会叫出名字，高档用行话。你给的专名始终保留。"
+    },
+    "I": {
+      "name": "Imagination",
+      "zh": "帮忙构思",
+      "levels": {
+        "1": "Ctrl+V",
+        "2": "Conservative",
+        "3": "Practical",
+        "4": "Go Brain",
+        "5": "Creative",
+        "6": "Inventive",
+        "7": "Visionary",
+        "8": "Surreal",
+        "9": "Delirious",
+        "10": "GO AI"
+      },
+      "summary": "让 xQc 替你想多少",
+      "description": "R1 和 S1–7 时，I1 本地口播，I2–4 可在多句里选重音。I5 起可以提点子，I10 放开想。"
+    },
+    "C": {
+      "name": "Cinematics",
+      "zh": "电影感",
+      "levels": {
+        "1": "Mundane",
+        "2": "Ordinary",
+        "3": "Stylish",
+        "4": "Dramatic",
+        "5": "Cinematic",
+        "6": "Spectacular",
+        "7": "Epic",
+        "8": "Like Picasso",
+        "9": "Cosmic",
+        "10": "INTERSTELLAR"
+      },
+      "summary": "话说得多有画面",
+      "description": "沿原方向加强用词和节奏。Good、Awesome、Spectacular 一路升到 Cosmic。C6 起偶尔临场造词，C8–10 还可能拿导演或明星打比方。"
+    },
+    "E": {
+      "name": "Elaboration",
+      "zh": "展开程度",
+      "levels": {
+        "1": "Kimi Raikkonen",
+        "2": "Minimal",
+        "3": "Concise",
+        "4": "Essential",
+        "5": "Descriptive",
+        "6": "Detailed",
+        "7": "Exhaustive",
+        "8": "Obsessive",
+        "9": "Biblical",
+        "10": "DORMAMMU.."
+      },
+      "summary": "把想法讲多细",
+      "description": "E1 一口气说完，E5 普通需求，E7 边讲边琢磨，E10 同一个点讲到刹不住。"
+    },
+    "R": {
+      "name": "Radio Chatter",
+      "zh": "弹幕干扰",
+      "levels": {
+        "1": "Radio Silence",
+        "2": "Static",
+        "3": "Lurkers",
+        "4": "Viewers",
+        "5": "Chats",
+        "6": "Backseaters",
+        "7": "Hecklers",
+        "8": "Chat War",
+        "9": "Gotham",
+        "10": "A TRUMP DEBATE"
+      },
+      "summary": "弹幕多常打断他",
+      "description": "R1 静音。R2–8 最多回两条，R9 最多三条，R10 可能吵起来。J 也会影响反应。"
+    },
+    "S": {
+      "name": "Swarm",
+      "zh": "分配人手",
+      "min": 0,
+      "levels": {
+        "0": "Zero",
+        "1": "Solo",
+        "2": "Duo",
+        "3": "Squad",
+        "4": "Team",
+        "5": "Studio",
+        "6": "Corporation",
+        "7": "Swarm",
+        "8": "Mega Swarm",
+        "9": "Clones in Star Wars",
+        "10": "ZERG RUSH"
+      },
+      "summary": "想叫多少智能体帮忙",
+      "description": "S0 关机，S1 单人，S2 起加人分工，S10 全员上。只写动员台词，实际生成最多请求一次。"
+    }
+  },
+  "primalRage": {
+    "off": "CLEAN",
+    "on": "DUCKING",
+    "scope": "prompt",
+    "allowStrongProfanity": false
+  },
+  "modes": {
+    "tibo-reset": {
+      "pointCap": null
+    },
+    "civilian": {
+      "pointCap": 40
+    }
+  },
+  "defaults": {
+    "mode": "tibo-reset",
+    "primalRage": true,
+    "levels": {
+      "J": 7,
+      "U": 4,
+      "I": 5,
+      "C": 6,
+      "E": 6,
+      "R": 5,
+      "S": 4
+    }
+  },
+  "proposedTuning": {
+    "forms": [
+      {
+        "id": "swarm-king",
+        "min": {
+          "S": 8,
+          "J": 7
+        }
+      },
+      {
+        "id": "signal-pirate",
+        "min": {
+          "R": 8,
+          "I": 7
+        }
+      },
+      {
+        "id": "auteur",
+        "min": {
+          "C": 8,
+          "E": 6
+        }
+      },
+      {
+        "id": "inspector",
+        "min": {
+          "E": 8
+        },
+        "max": {
+          "J": 6
+        }
+      },
+      {
+        "id": "host"
+      }
+    ]
+  }
+}

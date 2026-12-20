@@ -1,0 +1,19 @@
+{
+  "name": "xqc-mark",
+  "version": "5.0.0",
+  "description": "Grade an existing spoken prompt with the local xQc-Mark 5 and Entertainment 2 rules. No generation.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "xQc-Mark",
+    "shortDescription": "Score existing prompts and see evidence for each grade",
+    "longDescription": "Check a finished Chinese or English prompt against its original brief and optional JUICERS settings with the local scorer.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "用 $xqc-mark:score 给上面那条成稿打分，告诉我 xQc-Mark 和 Entertainment 各多少分。",
+      "Use $xqc-mark:score to grade the supplied prompt and explain the weakest checks."
+    ]
+  },
+  "author": {
+    "name": "MAX COOKING"
+  }
+}

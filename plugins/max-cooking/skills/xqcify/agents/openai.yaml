@@ -1,0 +1,4 @@
+interface:
+  display_name: "MAX COOKING"
+  short_description: "Cook one JUICERS prompt in English or Chinese"
+  default_prompt: "Use $max-cooking:xqcify to turn my brief into a single prompt using my chosen JUICERS settings."

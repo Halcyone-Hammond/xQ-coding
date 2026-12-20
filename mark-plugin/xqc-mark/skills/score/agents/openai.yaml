@@ -1,0 +1,4 @@
+interface:
+  display_name: "xQc-Mark"
+  short_description: "Score an existing prompt with xQc-Mark and Entertainment"
+  default_prompt: "Use $xqc-mark:score to grade my existing prompt and show the scores."

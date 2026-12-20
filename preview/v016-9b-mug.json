@@ -1,0 +1,452 @@
+{
+  "version": "0.16",
+  "source": "Windows · llama.cpp · COOK",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "brief": "Design a mug that makes my cheap tea feel expensive.",
+  "seed": 933539,
+  "calls": 1,
+  "status": 200,
+  "stats": "HTTP 200 · 结束 stop · 输入 730 · 输出 198 · 其中推理 — · 可见正文 735 字符",
+  "content": "{\n\"speech\": \"I want a mug that makes my cheap tea feel expensive, one that changes the whole experience.\",\n\"situation\": \"I'm holding my cheap tea in a paper cup at work, and it feels like I'm settling for less.\",\n\"backseater1\": \"Just put more effort into the shape of the handle.\",\n\"reaction\": \"So make the handle thicker so my thumb gets a real grip on it.\",\n\"heckler1\": \"But a plastic cup can't be elegant, right?\",\n\"replyToHeckler1\": \"The curve of the handle is what matters most to me.\",\n\"turn\": \"I turn the cup and feel the weight shift under my palm.\",\n\"keyword\": \"curve\",\n\"more\": \"Tell your team to focus on the curve of the handle in this scene.\",\n\"callback\": \"Make the handle have a gentle curve so the tea feels expensive.\"\n}",
+  "text": "I want a mug that makes my cheap tea feel expensive, one that changes the whole experience.\n\nI’m sitting here, I’m like— I'm holding my cheap tea in a paper cup at work, and it feels like I'm settling for less. Chat, “Just put more effort into the shape of the handle.”\n\nSo make the handle thicker so my thumb gets a real grip on it.\n\nBro goes, “But a plastic cup can't be elegant, right?” Wait, wait! The curve of the handle is what matters most to me.\n\nAnd I turn the cup, uh, I turn the cup and feel the weight shift under my palm.\n\nCan I get one team just for that? Tell your team to focus on the curve of the handle in this scene.\n\nMake the handle have a gentle curve so the tea feels expensive.",
+  "offlineIdentical": false,
+  "mark": {
+    "version": 3,
+    "score": 79.1,
+    "base": 79.1,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 141,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 77,
+        "evidence": "直播 73.4，课程 80.5。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 73.5,
+        "evidence": "除去动员和观众引语，口头词 4 次，复读 5 单位，停顿或改口 1 次。",
+        "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 6/6 个主题词，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 7 段） · 用法带来后果 0/30（第 7 段） · 后果引发新选择或反转 0/20",
+        "tip": "再试一次，让后果落到具体动作上",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "I’m sitting here, I’m like— I'm holding my cheap tea in a paper cup at work, and it feels like I'm settling for less",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 30,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Make the handle have a gentle curve so the tea feels expensive",
+            "tip": ""
+          },
+          {
+            "label": "用法带来后果",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Make the handle have a gentle curve so the tea feels expensive",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 60,
+        "evidence": "可感知的细节 25/25（第 5 段） · 位置或感官配合 25/25（第 5 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 10/25（第 5 段）",
+        "tip": "说清在哪一刻发生了什么变化",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 5,
+            "quote": "And I turn the cup, uh, I turn the cup and feel the weight shift under my palm",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 5,
+            "quote": "And I turn the cup, uh, I turn the cup and feel the weight shift under my palm",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 10,
+            "max": 25,
+            "paragraph": 5,
+            "quote": "And I turn the cup, uh, I turn the cup and feel the weight shift under my palm",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 57,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 3 段） · 前后句衔接 7/20（第 7 段） · 结尾回扣并可执行 10/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "I want a mug that makes my cheap tea feel expensive, one that changes the whole experience",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 3,
+            "quote": "So make the handle thicker so my thumb gets a real grip on it",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 7,
+            "max": 20,
+            "paragraph": 7,
+            "quote": "Make the handle have a gentle curve so the tea feels expensive",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 10,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Make the handle have a gentle curve so the tea feels expensive",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 22/141（15.6%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.38095238095238093,
+          0.14285714285714285,
+          0.38095238095238093,
+          0.09523809523809523
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 74.8
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.09090909090909091,
+          0.45454545454545453,
+          0.36363636363636365,
+          0.09090909090909091
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 66.5
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 5.673758865248227,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.8
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 6.382978723404255,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 87.3
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0.7092198581560284,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 48.9
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 4.964539007092198,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 95.5
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 18.181818181818183,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 78.9
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.15602836879432624,
+      "amount": 22,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Can I get one team just for that? Tell your team to focus on the curve of the handle in this scene.",
+          "amount": 22
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 71.6,
+    "words": 98,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.35714285714285715,
+          0.14285714285714285,
+          0.42857142857142855,
+          0.07142857142857142
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 67.7
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.14285714285714285,
+          0.2857142857142857,
+          0.42857142857142855,
+          0.14285714285714285
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 67.2
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 5.1020408163265305,
+        "reference": 4.096385542168675,
+        "similarity": 89.1
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 5.1020408163265305,
+        "reference": 5.943775100401607,
+        "similarity": 92.4
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 1.0204081632653061,
+        "reference": 1.285140562248996,
+        "similarity": 88.5
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 6.122448979591836,
+        "reference": 6.586345381526105,
+        "similarity": 96.3
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 0,
+        "reference": 7.4324324324324325,
+        "similarity": 0
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 78,
+    "words": 98,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 19,
+        "max": 25,
+        "reason": "口头词、短复读、重启",
+        "paragraph": 2,
+        "quote": "I’m sitting here, I’m like— I'm holding my cheap tea in a paper cup at work, and it feels like I'm settling…"
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 4,
+        "quote": "So make the handle thicker so my thumb gets a real grip on it. … Wait, wait!"
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 18,
+        "max": 25,
+        "reason": "把自己演进去、回应观众",
+        "paragraph": 2,
+        "quote": "I’m sitting here, I’m like— I'm holding my cheap tea in a paper cup at work, and it feels like I'm settling…"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 16,
+        "max": 25,
+        "reason": "隔句重提「expensive」附近的内容",
+        "paragraph": 7,
+        "quote": "I want a mug that makes my cheap tea feel expensive, one that changes the whole experience. … Make the handle have a gentle curve so the tea feels expensive."
+      }
+    ],
+    "note": ""
+  }
+}

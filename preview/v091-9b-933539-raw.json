@@ -1,0 +1,42 @@
+{
+  "version": "0.9.1",
+  "recipe": "MC3-10.1.10.10.10.10.10-EN-DUCK-TIBO-933539",
+  "brief": "Make GTA 7.",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "requests": 1,
+  "elapsedMs": 40613,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 649,
+    "prompt_tokens": 665,
+    "total_tokens": 1314,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "settings": {
+    "seed": 933539,
+    "temperature": 0.78,
+    "top_p": 0.92,
+    "top_k": 40,
+    "repeat_penalty": 1.04,
+    "max_tokens": 1536,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "requestSha256": "16b01cb67e17316d1ebd54abb7a4a25bfe5279f66909afbbe085866d7a07a23e",
+  "raw": {
+    "speech": "I need the exact thing by name: a world where every texture is a lie. Here's my idea: You're driving a 1989 BMW M6, but the car is made entirely of live, writhing cockroaches. The moment you turn on your headlights, they don't just light up the road; they blind a swarm of giant, angry wasps. I jump into a specific action: I floor it down a neon-lit highway, and the roach-bodywork begins to scream in perfect pitch. A memorable detail? The exhaust pipe isn't metal; it's a giant, pulsating human heart that beats in time with the engine.",
+    "heckler1": "So the car is a screaming cockroach and the exhaust is a beating heart?",
+    "replyToHeckler1": "Exactly! But here's the twist: the heart is trying to eject the roaches, which means if I hit the gas hard enough, the whole car literally spits me out like a popcorn kernel.",
+    "reaction": "The world responds by turning the entire city into a giant, gelatinous blob. Every streetlight becomes a strobe of pure nausea. My immediate reaction is to try to grab a handful of the air, but my hand passes right through it like I'm swimming in syrup.",
+    "backseater1": "Just make the car float instead of driving on the road.",
+    "replyToBackseater1": "Floating is boring! The key is that the car is stuck to the asphalt by magnetic love. If I stop, the road sucks me down into a black hole made of glitter.",
+    "turn": "I test the idea another way by slamming on the brakes at a red light. Escalating the consequences: the roaches inside the car decide they're tired and start revolting. Surprise me with what I missed: the dashboard isn't plastic; it's a mirror that shows my future death, and right now it says I die in three seconds because I'm driving too slow.",
+    "payoff": "Let the earlier detail come back in a completely unexpected way: The heart exhaust pipe finally gives up and pumps me into orbit. Play out the actual reveal and my reaction in real time: I float silently above the city, screaming, while the roaches form a tiny, perfect crown on my head.",
+    "teams": "Team Red builds the neon sky using only the color of a bruised banana. Team Blue constructs the asphalt from solidified silence. They must meet in the middle to create a bridge made of unspoken secrets.",
+    "more": "Interrupt myself: even that is nowhere near enough. Demand a whole extra team for ONE ridiculously specific detail: The team must manually stitch together the sound of a dying star into the car's radio so I can listen to it while I drive backwards into the sun.",
+    "callback": "Suddenly get quiet. One short line telling you exactly what I want to experience, paying off the opening detail: A world where the truth is just a bad texture map."
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "version": "0.16.1",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 17933,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 869,
+    "total_tokens": 1053,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "0db08d87d5375148c350d76a7bc1b370341376b3123b807c786ceda2c10c6f60",
+  "requestSha256": "29ba585ca825ea283aefca4973c558ca146481a7c2c27ae7ecbb62a827d0e76c",
+  "content": "{\n\"speech\": \"I just want to make a movie of my China trip, and Macau only.\",\n\"situation\": \"I accidentally catch a reflection of a neon sign on wet pavement.\",\n\"backseater1\": \"Find the angle where the light breaks.\",\n\"reaction\": \"Struggling to name the part, I see how my hand frames that tiny flash.\",\n\"heckler1\": \"It's just a puddle, not a scene.\",\n\"replyToHeckler1\": \"But it's the only place the neon fits the cut.\",\n\"turn\": \"Try it once on another bit where the camera stops dead.\",\n\"keyword\": \"neon\",\n\"more\": \"Ask my editor to hold the frame steady on that reflection.\",\n\"callback\": \"Pin down the exact moment the light bends to get the feeling I wanted.\"\n}",
+  "notice": "",
+  "text": "I was thinking, right? I just want to make a movie of my China trip, and Macau only.\n\nAnd I accidentally catch a reflection of a neon sign on wet pavement. Chat, “Find the angle where the light breaks.”\n\nStruggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash. My brain just went— My eyes stay right there. Like it left a little mark.\n\nSomebody in chat goes, “It's just a puddle, not a scene.” Dude, hold on! But it's the only place the neon fits the cut.\n\nTry it once on another bit where the camera stops dead.\n\nSomebody help out with that part, please. Ask my editor to hold the frame steady on that reflection.\n\nPin down the exact moment the light bends to get the feeling I wanted.",
+  "mark": {
+    "version": 3,
+    "score": 73.3,
+    "base": 73.3,
+    "ceiling": 100,
+    "weight": 93,
+    "total": 141,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 61.4,
+        "evidence": "直播 56，课程 66.8。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 90.1,
+        "evidence": "除去动员和观众引语，口头词 6 次，复读 4 单位，停顿或改口 4 次。",
+        "tip": ""
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 2 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 3 段） · 细节引出用法 15/30（第 5 段） · 用法带来后果 15/30（第 5 段） · 后果引发新选择或反转 0/20",
+        "tip": "让刚才的结果改变下一步或抖出包袱",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 3,
+            "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 15,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try it once on another bit where the camera stops dead",
+            "tip": "让前面那个具体东西触发决定"
+          },
+          {
+            "label": "用法带来后果",
+            "points": 15,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try it once on another bit where the camera stops dead",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 45,
+        "evidence": "可感知的细节 25/25（第 3 段） · 位置或感官配合 10/25（第 3 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 10/25（第 3 段）",
+        "tip": "说清在哪一刻发生了什么变化",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 3,
+            "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 10,
+            "max": 25,
+            "paragraph": 3,
+            "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash",
+            "tip": "交代声音与动作或观察位置的关系"
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 10,
+            "max": 25,
+            "paragraph": 3,
+            "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 40,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 5 段） · 前后句衔接 0/20 · 结尾回扣并可执行 0/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "I just want to make a movie of my China trip, and Macau only",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try it once on another bit where the camera stops dead",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Pin down the exact moment the light bends to get the feeling I wanted",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": null,
+        "evidence": "未发现动员。跳过此项。",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.36,
+          0.36,
+          0.24,
+          0.04
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 85.1
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.14285714285714285,
+          0.5714285714285714,
+          0.2857142857142857,
+          0
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 65.5
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 5.673758865248227,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.8
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 2.8368794326241136,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 58.1
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 0
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 2.127659574468085,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 59.1
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 7.142857142857143,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 75.4
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0,
+      "amount": 0,
+      "estimated": true,
+      "passages": [],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 67.7,
+    "words": 122,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.35,
+          0.3,
+          0.3,
+          0.05
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 82.7
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.16666666666666666,
+          0.5,
+          0.3333333333333333,
+          0
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 68.7
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 4.918032786885246,
+        "reference": 4.096385542168675,
+        "similarity": 90.9
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 3.278688524590164,
+        "reference": 5.943775100401607,
+        "similarity": 71.1
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0,
+        "reference": 1.285140562248996,
+        "similarity": 0
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 3.278688524590164,
+        "reference": 6.586345381526105,
+        "similarity": 66.5
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 8.333333333333334,
+        "reference": 7.4324324324324325,
+        "similarity": 94.3
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 87,
+    "words": 122,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 19,
+        "max": 25,
+        "reason": "口头词、短复读、重启",
+        "paragraph": 3,
+        "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash."
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 4,
+        "quote": "Dude, hold on! … But it's the only place the neon fits the cut."
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 18,
+        "max": 25,
+        "reason": "把自己演进去、回应观众",
+        "paragraph": 3,
+        "quote": "Struggling to name the part, I see how my— I mean, I see how my hand frames that tiny flash."
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 25,
+        "max": 25,
+        "reason": "隔句重提「neon」附近的内容，中间有起伏，回来时有转念或重音",
+        "paragraph": 4,
+        "quote": "And I accidentally catch a reflection of a neon sign on wet pavement. … But it's the only place the neon fits the cut."
+      }
+    ],
+    "note": ""
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "73.3",
+    "67.7",
+    "87"
+  ]
+}

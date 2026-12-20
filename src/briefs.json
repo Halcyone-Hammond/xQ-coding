@@ -1,0 +1,27 @@
+[
+  {
+    "name": "离线计时器",
+    "lang": "EN",
+    "text": "Build a focus timer that works offline. Use 25 minutes for work and 5 minutes for a break. Put Start, Pause and Reset under the countdown. Keep the current session after a refresh. No accounts, analytics or notifications."
+  },
+  {
+    "name": "街拍预告片",
+    "lang": "EN",
+    "text": "Cut a 45-second trailer from my rainy-day street footage. Open on the empty bus stop and hold it for 3 seconds. Match the doors closing to the snare hit. End on the same empty bench with only the sound of rain. No voice-over or extra footage."
+  },
+  {
+    "name": "流行歌编曲",
+    "lang": "EN",
+    "text": "Arrange a pop ballad in A minor at 88 BPM. Leave the first verse to piano and voice. Let the singer hold the last note of the bridge for two bars. Drop every instrument on the first beat of the final chorus. Keep the existing lyrics exactly as written."
+  },
+  {
+    "name": "咖啡店菜单",
+    "lang": "ZH",
+    "text": "设计一份 A4 双面的咖啡店菜单。正面只放六款咖啡，背面放三款甜品和过敏原说明。保留品牌名「桥下」和全部原价。用米白纸、深棕字，页脚留 12 毫米空白。不要照片，也不要二维码。"
+  },
+  {
+    "name": "购物车修复",
+    "lang": "ZH",
+    "text": "修复购物车在弱网下重复提交订单的问题。连续点击两次「结算」时只能生成一笔订单。付款失败后允许重试。保留现有 API 和数据库结构。补一个能稳定复现问题的回归测试，不要改登录流程。"
+  }
+]

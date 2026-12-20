@@ -1,0 +1,33 @@
+{
+  "recognition": {
+    "evidence": [
+      "wanted",
+      "city",
+      "stakes"
+    ],
+    "review": false
+  },
+  "amount": 140,
+  "total": 297,
+  "share": 0.4713804713804714,
+  "blocks": [
+    "We’re going cook mode. Swarm it. I want one team on the red traffic light, another team on the hourly wage deduction. Go, go, both of you, right now.",
+    "Get those two teams in the same room. I want the second crew reacting to what the first one actually made.",
+    "Wait. Who’s on a flickering neon sign on a deli? Nobody? Pull another squad in. I want a squad just for THAT. You’ve got people standing behind the people cooking? Put THEM on it. Mega swarm this thing.",
+    "You’re done already? Good. I’m moving your whole squad over to a flickering neon sign on a deli. Congratulations, you’re busy again.",
+    "Swarm was the warmup. Take that same crew, turn the effort up ten times. That’s what I mean by Zerg. Now get everybody back on it. Zerg it. MAX COOKING."
+  ],
+  "orders": [
+    "start",
+    "split",
+    "detail",
+    "finish",
+    "handoff",
+    "pressure",
+    "recall",
+    "raise"
+  ],
+  "credits": [
+    "11/06:47:20"
+  ]
+}

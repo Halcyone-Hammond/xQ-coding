@@ -1,0 +1,9 @@
+Okay, listen. Someone told me to try Meshy. Where does the mesh actually enter the game engine?
+
+So here’s what I mean. Let me separate two things here. How does a file export and import compare with plugin sync, if that’s even supported?
+
+Chat’s going, “It’s one click.”
+
+If I edit that mesh, which route lets me update the same asset? If that depends on the engine, ask me which one.
+
+Don’t install any plugins yet.

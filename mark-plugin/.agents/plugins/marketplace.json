@@ -1,0 +1,20 @@
+{
+  "name": "xqc-mark-local",
+  "interface": {
+    "displayName": "xQc-Mark"
+  },
+  "plugins": [
+    {
+      "name": "xqc-mark",
+      "source": {
+        "source": "local",
+        "path": "./xqc-mark"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

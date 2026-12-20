@@ -1,0 +1,7 @@
+# Preserve exact archived text, shell scripts and plugin hashes across systems.
+* -text
+*.png binary
+*.webp binary
+*.jpg binary
+*.zip binary
+*.exe binary

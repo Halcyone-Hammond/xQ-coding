@@ -1,0 +1,36 @@
+{
+  "version": "0.14",
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "seed": 933539,
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "started": "2026-12-17T19:37:08.089Z",
+  "elapsedMs": 12568,
+  "calls": 1,
+  "status": 200,
+  "requestSha256": "333ec62a35028865122f1535d00947b41c5ae20b70fb090c0de4bff12b60984a",
+  "references": [
+    "PG14 原意",
+    "28 接话",
+    "澳门 · wheel"
+  ],
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 642,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "content": "{\n\"speech\": \"I want to make a movie of my China trip, Macau only.\",\n\"situation\": \"A spinning coin glints under neon light while a slot machine whirs behind it.\",\n\"backseater1\": \"The coin spins like a slot lever.\",\n\"reaction\": \"What if the spin is the only rhythm in the edit?\",\n\"heckler1\": \"That's a bit cliché for a travel movie.\",\n\"replyToHeckler1\": \"Cliché is just a familiar feeling.\",\n\"turn\": \"Cut the spinning coin to silence right before the reel stops.\",\n\"keyword\": \"spin\",\n\"more\": \"Sound team must layer the slot machine whir under all cuts.\",\n\"callback\": \"Make the coin spin until it becomes the movie's heartbeat.\"\n}"
+}

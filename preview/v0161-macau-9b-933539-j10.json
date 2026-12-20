@@ -1,0 +1,471 @@
+{
+  "version": "0.16.1",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 10,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 20621,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 829,
+    "total_tokens": 1104,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "0db08d87d5375148c350d76a7bc1b370341376b3123b807c786ceda2c10c6f60",
+  "requestSha256": "abc563739d9221bddbeed5a8517ea3da241b5b147831d4395d47ba2a1a897977",
+  "content": "{\n\"speech\": \"I just want to make a movie of my China trip, strictly Macau only, and I'm not even sure if that's what I actually need yet.\",\n\"situation\": \"A handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the neon signs behind him.\",\n\"backseater1\": \"The steam distorts the light, making the neon look like it's underwater.\",\n\"reaction\": \"Maybe the distortion is the point, showing how the city feels when you're rushing and not really seeing anything?\",\n\"heckler1\": \"You're just describing a basic lens flare effect without any real story.\",\n\"replyToHeckler1\": \"It's not a lens flare, it's the humidity fighting with the LED lights to create a dream state.\",\n\"turn\": \"Cut directly from the blurred steam to a sharp close-up of your own hand holding chopsticks, making the transition feel like a sudden realization.\",\n\"keyword\": \"humidity\",\n\"more\": \"Ask a sound designer to layer a low rumble under the scene to match the feeling of humidity pressing against your skin.\",\n\"callback\": \"Change the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe.\"\n}",
+  "notice": "",
+  "text": "I just want to make a movie of my China trip, strictly Macau only, and I'm not even sure if that's what I actually need yet.\n\nA handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the neon signs behind him. One guy goes, “The steam distorts the light, making the neon look like it's underwater.”\n\nMaybe the distortion is the point, showing how the city feels when you're rushing and not really seeing anything?\n\nSomebody in chat goes, “You're just describing a basic lens flare effect without any real story.” CHAT, LET ME TALK! It's not a lens flare, it's the humidity fighting with the LED lights to create a dream state.\n\nCut directly from the blurred steam to a sharp close-up of your own hand holding chopsticks, making the transition feel like a sudden realization. Okay, so it’s like, Ka-chk! I blink and I miss it. I’M THE ONE WHO PICKED THE FRAME! Oh, this is— this is so dumb. I love it.\n\nPut a small crew on that for me. Ask a sound designer to layer a low rumble under the scene to match the feeling of humidity pressing against your skin.\n\nChange the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe.",
+  "mark": {
+    "version": 3,
+    "score": 80.5,
+    "base": 80.5,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 224,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 64.1,
+        "evidence": "直播 57.4，课程 70.7。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 77.4,
+        "evidence": "除去动员和观众引语，口头词 5 次，复读 2 单位，停顿或改口 3 次。",
+        "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 1 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 65,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 5 段） · 用法带来后果 30/30（第 7 段） · 后果引发新选择或反转 0/20",
+        "tip": "让刚才的结果改变下一步或抖出包袱",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "A handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the neon signs behind him",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 15,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Cut directly from the blurred steam to a sharp close-up of your own hand holding chopsticks, making the transition feel like a sudden reali…",
+            "tip": "让前面那个具体东西触发决定"
+          },
+          {
+            "label": "用法带来后果",
+            "points": 30,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Change the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe",
+            "tip": ""
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 65,
+        "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 15/25（第 7 段） · 人实际感受到的变化 0/25",
+        "tip": "让人听到、误会或发现某件事",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "A handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the neon signs behind him",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "A handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the neon signs behind him",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 15,
+            "max": 25,
+            "paragraph": 7,
+            "quote": "Change the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 83,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 5 段） · 前后句衔接 3/20（第 7 段） · 结尾回扣并可执行 30/30（第 7 段）",
+        "tip": "让相邻的实质内容共享对象或有明确因果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "I just want to make a movie of my China trip, strictly Macau only, and I'm not even sure if that's what I actually need yet",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 30,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Cut directly from the blurred steam to a sharp close-up of your own hand holding chopsticks, making the transition feel like a sudden reali…",
+            "tip": ""
+          },
+          {
+            "label": "前后句衔接",
+            "points": 3,
+            "max": 20,
+            "paragraph": 7,
+            "quote": "Change the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 30,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Change the color grade so the steam looks like smoke from a cigar to tie the humidity to the Macau vibe",
+            "tip": ""
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 8/224（3.6%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.3333333333333333,
+          0.3,
+          0.23333333333333334,
+          0.13333333333333333
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 84.3
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.125,
+          0.3125,
+          0.375,
+          0.1875
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 66.3
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 4.424778761061947,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 79.9
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 0.8849557522123894,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 22.9
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0.8849557522123894,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 57.1
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 2.6548672566371683,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 68.7
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 6.25,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 69.3
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.03571428571428571,
+      "amount": 8,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Put a small crew on that for me.",
+          "amount": 8
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 78.6,
+    "words": 187,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.375,
+          0.25,
+          0.20833333333333334,
+          0.16666666666666666
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 80.2
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.15384615384615385,
+          0.3076923076923077,
+          0.3076923076923077,
+          0.23076923076923078
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 70.5
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 3.7433155080213902,
+        "reference": 4.096385542168675,
+        "similarity": 95.5
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 1.0695187165775402,
+        "reference": 5.943775100401607,
+        "similarity": 30.5
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 1.0695187165775402,
+        "reference": 1.285140562248996,
+        "similarity": 90.8
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 4.81283422459893,
+        "reference": 6.586345381526105,
+        "similarity": 84.4
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 7.6923076923076925,
+        "reference": 7.4324324324324325,
+        "similarity": 98.3
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 99,
+    "words": 187,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 25,
+        "max": 25,
+        "reason": "口头词、短复读、重启、拟声",
+        "paragraph": 5,
+        "quote": "Okay, so it’s like, Ka-chk!"
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 4,
+        "quote": "Maybe the distortion is the point, showing how the city feels when you're rushing and not really seeing any… … CHAT, LET ME TALK!"
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 24,
+        "max": 25,
+        "reason": "把自己演进去、回应观众、自我转念",
+        "paragraph": 5,
+        "quote": "I blink and I miss it."
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 25,
+        "max": 25,
+        "reason": "隔句重提「steam」附近的内容，中间有起伏，回来时有转念或重音",
+        "paragraph": 5,
+        "quote": "A handheld shot of a street noodle vendor in Macau where steam rises from the pot, partially blurring the n… … Cut directly from the blurred steam to a sharp close-up of your own hand holding chopsticks, making the tra…"
+      }
+    ],
+    "note": ""
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "80.5",
+    "78.6",
+    "99"
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "cooked": {
+    "text": "Okay, listen, listen! I want to make a movie of my China trip, Macau only.\n\nA spinning coin glints under neon light while a slot machine whirs behind it. Chat’s going, “The coin spins like a slot lever.”\n\nWhat if the spin is the only rhythm in the edit?\n\nThis guy goes, “That's a bit cliché for a travel movie.” What do you mean?! Cliché is just a familiar feeling.\n\nCut the spinning coin to silence right before the reel stops.\n\nGet everybody on this if it helps. Sound team must layer the slot machine whir under all cuts.\n\nMake the coin spin until it becomes the movie's heartbeat.",
+    "notice": ""
+  },
+  "scored": {
+    "version": 2,
+    "score": 84.5,
+    "base": 84.5,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 109,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 55.9,
+        "evidence": "直播 51.2，课程 60.5。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 67,
+        "evidence": "除去动员，口头词 7 次，复读 1 单位，停顿或改口 1 次。",
+        "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 4/4 个主题词，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 100,
+        "evidence": "有情境 · 有动作 · 有变化 · 有转念或呼应 · 首个请求后 镜头、声音",
+        "tip": ""
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 100,
+        "evidence": "有感官线索 · 有视角或时序词",
+        "tip": ""
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 100,
+        "evidence": "先提构想 · 有展开 · 有转念 · 有收束",
+        "tip": ""
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 75,
+        "evidence": "含弹幕线索 1 段，约 1 处引语，0 段有接话。",
+        "tip": "让弹幕质疑刚说的细节，控制回话长度和打断次数。"
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 100,
+        "evidence": "估计 7/109（6.4%） · 有分工 · 有加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.35294117647058826,
+          0.23529411764705882,
+          0.35294117647058826,
+          0.058823529411764705
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 79.4
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.16666666666666666,
+          0.75,
+          0.08333333333333333,
+          0
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 59.6
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 5.504587155963303,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.9
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 0.9174311926605505,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 23.6
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0.9174311926605505,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 58.5
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 0,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 0
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 16.666666666666668,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 83.1
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.06422018348623854,
+      "amount": 7,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Get everybody on this if it helps.",
+          "amount": 7
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 58,
+    "words": 82,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.3333333333333333,
+          0.16666666666666666,
+          0.4166666666666667,
+          0.08333333333333333
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 67.7
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.2222222222222222,
+          0.6666666666666666,
+          0.1111111111111111,
+          0
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 65.8
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 4.878048780487805,
+        "reference": 4.096385542168675,
+        "similarity": 91.3
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 1.2195121951219512,
+        "reference": 5.943775100401607,
+        "similarity": 34
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 1.2195121951219512,
+        "reference": 1.285140562248996,
+        "similarity": 97.4
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 0,
+        "reference": 4.738955823293173,
+        "similarity": 0
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 22.22222222222222,
+        "reference": 7.4324324324324325,
+        "similarity": 50.1
+      }
+    ]
+  }
+}

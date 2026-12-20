@@ -1,0 +1,44 @@
+{
+  "version": "0.11",
+  "recipe": "MC3-10.1.10.10.10.10.10-EN-DUCK-TIBO-933539",
+  "brief": "Make GTA 7.",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "requests": 1,
+  "elapsedMs": 32238,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 471,
+    "prompt_tokens": 803,
+    "total_tokens": 1274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "settings": {
+    "max_tokens": 1536,
+    "seed": 933539,
+    "temperature": 0.78,
+    "top_p": 0.92,
+    "top_k": 40,
+    "repeat_penalty": 1.04,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "requestSha256": "4cdaa492b92965a28019b26df4d1b423e4a3f6ac0397a5b55ddab07ea0057c94",
+  "raw": {
+    "speech": "Start with a direct request including the exact title and number: Build a funny gameplay tradeoff in Grand Theft Auto VII where earning wanted stars makes a specific familiar city activity safer or cheaper, but only if you do it at the worst possible moment. Hold back the specific mechanic and the exact twist.",
+    "backseater1": "Don't just make stars cost more gas; make the stars themselves alter how the city treats your normal errands.",
+    "situation": "You are stuck in rush hour traffic behind a slow driver while a wanted level meter glows on your dashboard. The one rule is that every time you get a star, the city's automated systems prioritize your vehicle for a mundane, low-effort task, but only if you are currently stopped or crawling at a crawl.",
+    "heckler1": "It sounds like a penalty, not a feature. Why would anyone want to be flagged by the cops just to get better parking?",
+    "replyToHeckler1": "Because the city has decided that being chased is the most efficient way to process your daily commute now.",
+    "reaction": "If you tap your brakes hard enough to earn a star, the traffic lights immediately turn green for your lane while everyone else waits, but your car must remain completely stationary until the light changes again.",
+    "turn": "Alternatively, you could drift through an intersection at high speed to earn a star instantly, which grants you a temporary lane that bypasses all red lights, but forces your engine into a high-revving, noisy limping mode for ten seconds.",
+    "payoff": "The sound of your engine sputtering loudly while the traffic light stays green creates a jarring auditory loop that signals you are now trapped in a slow-moving vehicle despite having priority.",
+    "keyword": "stalled",
+    "focusA": "The glowing wanted star counter",
+    "focusB": "The synchronized green traffic lights",
+    "closeup": "The sputtering sound of the engine",
+    "callback": "Build this mechanic so that the penalty for gaining a star is always a loss of control over time, making the chase feel like a terrible commute rather than an action sequence."
+  }
+}

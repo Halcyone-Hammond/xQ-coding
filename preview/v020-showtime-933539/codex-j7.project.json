@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "lexiconVersion": 3,
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "mode": "tibo-reset",
+  "primalRage": true,
+  "language": "EN",
+  "seed": 933539,
+  "brief": {
+    "text": "I wanna make a movie of my China trip, Macau only.",
+    "fixed": ""
+  },
+  "format": "single-0.7",
+  "locks": {},
+  "draft": {
+    "kind": "model",
+    "edited": false,
+    "text": "Wait. I think I got it. I wanna make a movie of my China trip, Macau only.\n\nIf there's a clip of me eating an egg tart, watch my shirt. I see the preview. I’m like, we’re printing! I'm eating this tart clean. Half the tart lands on my shirt. That’s a zero. I’m refreshing the SAME clip! I see this in chat, “Cup your hand under the tart.”\n\nCut on the crunch— wait, right there, replay me checking my shirt. Wip—wip!\n\nThis guy goes, “A replay for one crumb?” Wait, wait! That crumb? Follow my finger. Watch where it goes.\n\nSo I pick it off my shirt and eat it. See, I didn't waste any.\n\nGet everybody on this if it helps.\n\nCut to the next street on the second crunch.",
+    "source": "[\"I wanna make a movie of my China trip, Macau only.\",\"\",\"EN\"]",
+    "tuning": "[[7,4,7,6,8,5,4],933539]",
+    "model": "Codex · max-cooking:xqcify",
+    "notice": "",
+    "cookedCode": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "max-cooking",
+  "version": "0.20.1",
+  "description": "Turn your brief into a single English or Chinese JUICERS prompt using the current session and an offline phrase bank.",
+  "author": {
+    "name": "MAX COOKING"
+  }
+}

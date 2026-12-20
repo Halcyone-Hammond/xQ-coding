@@ -1,0 +1,471 @@
+{
+  "version": "0.15",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 10,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 16477,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 694,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "d63ef0fc6a4b641f3f3afddf6191d06aca2e0ba9847b594804c40cfb6553e5f1",
+  "requestSha256": "1fb535cc577abe57053396fc43f7d3625deaf5a93b778a3367ce09e0832e7120",
+  "content": "{\n\"speech\": \"I want to make a movie of my China trip, Macau only.\",\n\"situation\": \"A spinning coin blurs on a dark casino floor as a machine hums.\",\n\"backseater1\": \"Make it feel like we're about to win big.\",\n\"reaction\": \"Wait, the coin is just a trick to slow down the cut.\",\n\"heckler1\": \"That's just a cheap way to hide the jump cut.\",\n\"replyToHeckler1\": \"No, it hides the fact that the edit is perfect.\",\n\"turn\": \"Try it on a spinning roulette wheel in the next shot.\",\n\"keyword\": \"coin\",\n\"more\": \"Cut the room black when the coin stops so the sound rings alone.\",\n\"callback\": \"Spin the whole movie so nothing ever lands the same way twice.\"\n}",
+  "notice": "",
+  "text": "Look. Look, look, look. I want to make a movie of my China trip, Macau only.\n\nA spinning coin blurs on a dark casino floor as a machine hums. Tktktktk… tk… tk. I’m leaning with it. WHAT AM I STEERING WITH MY NECK? Oh, this is— this is so dumb. I love it. Chat’s going, “Make it feel like we're about to win big.”\n\nWait, the coin is just a trick to slow down the cut.\n\nBro goes, “That's just a cheap way to hide the jump cut.” No, it hides the fact that the edit is perfect.\n\nTry it on a spinning roulette wheel in the next shot.\n\nGet everybody on this if it helps.\n\nSpin the whole movie so nothing ever lands the same way twice.",
+  "mark": {
+    "version": 3,
+    "score": 79.7,
+    "base": 79.7,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 128,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 72.1,
+        "evidence": "直播 72.1，课程 72.1。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 91.9,
+        "evidence": "除去动员和观众引语，口头词 5 次，复读 6 单位，停顿或改口 3 次。",
+        "tip": ""
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 7 段） · 用法带来后果 0/30（第 7 段） · 后果引发新选择或反转 0/20",
+        "tip": "再试一次，让后果落到具体动作上",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "A spinning coin blurs on a dark casino floor as a machine hums",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 30,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Spin the whole movie so nothing ever lands the same way twice",
+            "tip": ""
+          },
+          {
+            "label": "用法带来后果",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Spin the whole movie so nothing ever lands the same way twice",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 50,
+        "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 0/25",
+        "tip": "说清在哪一刻发生了什么变化",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "A spinning coin blurs on a dark casino floor as a machine hums",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "A spinning coin blurs on a dark casino floor as a machine hums",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 55,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 5 段） · 前后句衔接 5/20（第 7 段） · 结尾回扣并可执行 10/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "I want to make a movie of my China trip, Macau only",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try it on a spinning roulette wheel in the next shot",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 5,
+            "max": 20,
+            "paragraph": 7,
+            "quote": "Spin the whole movie so nothing ever lands the same way twice",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 10,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Spin the whole movie so nothing ever lands the same way twice",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，2 次接话。第 2 段有回应、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 100,
+        "evidence": "估计 7/128（5.5%） · 有分工 · 有加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.5555555555555556,
+          0.14814814814814814,
+          0.2962962962962963,
+          0
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 78.4
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.3888888888888889,
+          0.5555555555555556,
+          0.05555555555555555,
+          0
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 79
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 7.03125,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.7
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 4.6875,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 80.4
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 4.6875,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 69
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 1.5625,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 47.1
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 5.555555555555555,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 64.1
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.0546875,
+      "amount": 7,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Get everybody on this if it helps.",
+          "amount": 7
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 73.5,
+    "words": 98,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.5909090909090909,
+          0.13636363636363635,
+          0.2727272727272727,
+          0
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 77.1
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.4666666666666667,
+          0.4666666666666667,
+          0.06666666666666667,
+          0
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 82.3
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 6.122448979591836,
+        "reference": 4.096385542168675,
+        "similarity": 80.2
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 6.122448979591836,
+        "reference": 5.943775100401607,
+        "similarity": 98.5
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 6.122448979591836,
+        "reference": 1.285140562248996,
+        "similarity": 34.7
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 2.0408163265306123,
+        "reference": 6.586345381526105,
+        "similarity": 47.3
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 6.666666666666667,
+        "reference": 7.4324324324324325,
+        "similarity": 94.6
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 100,
+    "words": 98,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 25,
+        "max": 25,
+        "reason": "口头词、短复读、重启、拟声",
+        "paragraph": 2,
+        "quote": "Tktktktk… tk… tk."
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 1,
+        "quote": "Look, look, look. … I want to make a movie of my China trip, Macau only."
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 25,
+        "max": 25,
+        "reason": "把自己演进去、追问或惊讶、回应观众",
+        "paragraph": 2,
+        "quote": "WHAT AM I STEERING WITH MY NECK?"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 25,
+        "max": 25,
+        "reason": "隔句重提「spin」附近的内容，中间有起伏，回来时有转念或重音",
+        "paragraph": 7,
+        "quote": "A spinning coin blurs on a dark casino floor as a machine hums. … Spin the whole movie so nothing ever lands the same way twice."
+      }
+    ],
+    "note": ""
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "79.7",
+    "73.5",
+    "100"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "source": "https://github.com/ctlst/xqc-vibe-coding/tree/main/Transcripts",
+  "scope": "Four public machine transcripts, timestamps only. Mixed speakers, repeated captions and edits may overlap. English case-insensitive whole words per row, including s/ing/ed variants for cook, swarm and zerg. Speech not verified by audio.",
+  "recordings": [
+    {
+      "id": "2954257006",
+      "source": "https://www.twitch.tv/videos/2954257006",
+      "transcript": "https://github.com/ctlst/xqc-vibe-coding/blob/main/Transcripts/2954257006.md",
+      "rows": 1229,
+      "stats": {
+        "swarm": {
+          "occurrences": 18,
+          "first": "00:36:31"
+        },
+        "zerg": {
+          "occurrences": 1,
+          "first": "08:55:28"
+        },
+        "cook": {
+          "occurrences": 31,
+          "first": "00:20:44"
+        },
+        "look": {
+          "occurrences": 0,
+          "first": null
+        },
+        "lockIn": {
+          "occurrences": 5,
+          "first": "00:24:23"
+        },
+        "mega": {
+          "occurrences": 0,
+          "first": null
+        },
+        "makeNoMistakes": {
+          "occurrences": 1,
+          "first": "02:02:52"
+        },
+        "okayNow": {
+          "occurrences": 3,
+          "first": "01:29:36"
+        }
+      }
+    },
+    {
+      "id": "mFH5Zwon5JM",
+      "source": "https://www.youtube.com/watch?v=mFH5Zwon5JM",
+      "transcript": "https://github.com/ctlst/xqc-vibe-coding/blob/main/Transcripts/mFH5Zwon5JM.md",
+      "rows": 1455,
+      "stats": {
+        "swarm": {
+          "occurrences": 52,
+          "first": "00:02:44"
+        },
+        "zerg": {
+          "occurrences": 0,
+          "first": null
+        },
+        "cook": {
+          "occurrences": 53,
+          "first": "00:26:38"
+        },
+        "look": {
+          "occurrences": 0,
+          "first": null
+        },
+        "lockIn": {
+          "occurrences": 2,
+          "first": "04:19:50"
+        },
+        "mega": {
+          "occurrences": 0,
+          "first": null
+        },
+        "makeNoMistakes": {
+          "occurrences": 0,
+          "first": null
+        },
+        "okayNow": {
+          "occurrences": 9,
+          "first": "02:50:32"
+        }
+      }
+    },
+    {
+      "id": "2956082200",
+      "source": "https://www.youtube.com/watch?v=yLdvRbVcCLs",
+      "transcript": "https://github.com/ctlst/xqc-vibe-coding/blob/main/Transcripts/2956082200.md",
+      "rows": 9028,
+      "stats": {
+        "swarm": {
+          "occurrences": 118,
+          "first": "00:02:42"
+        },
+        "zerg": {
+          "occurrences": 0,
+          "first": null
+        },
+        "cook": {
+          "occurrences": 82,
+          "first": "00:01:19"
+        },
+        "look": {
+          "occurrences": 1,
+          "first": "00:16:48"
+        },
+        "lockIn": {
+          "occurrences": 13,
+          "first": "00:09:22"
+        },
+        "mega": {
+          "occurrences": 6,
+          "first": "00:37:22"
+        },
+        "makeNoMistakes": {
+          "occurrences": 1,
+          "first": "00:27:21"
+        },
+        "okayNow": {
+          "occurrences": 15,
+          "first": "00:02:42"
+        }
+      }
+    },
+    {
+      "id": "2957890644",
+      "source": "https://www.twitch.tv/videos/2957890644",
+      "transcript": "https://github.com/ctlst/xqc-vibe-coding/blob/main/Transcripts/2957890644.md",
+      "rows": 8458,
+      "stats": {
+        "swarm": {
+          "occurrences": 104,
+          "first": "00:13:26"
+        },
+        "zerg": {
+          "occurrences": 22,
+          "first": "00:13:16"
+        },
+        "cook": {
+          "occurrences": 67,
+          "first": "00:14:09"
+        },
+        "look": {
+          "occurrences": 2,
+          "first": "02:37:05"
+        },
+        "lockIn": {
+          "occurrences": 10,
+          "first": "01:45:04"
+        },
+        "mega": {
+          "occurrences": 3,
+          "first": "01:13:01"
+        },
+        "makeNoMistakes": {
+          "occurrences": 1,
+          "first": "00:19:56"
+        },
+        "okayNow": {
+          "occurrences": 14,
+          "first": "00:20:32"
+        }
+      }
+    }
+  ]
+}

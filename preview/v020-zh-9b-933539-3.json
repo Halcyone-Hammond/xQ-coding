@@ -1,0 +1,326 @@
+{
+  "version": "0.20",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-7.4.7.8.8.5.4-ZH-DUCK-TIBO-933539",
+  "brief": "我想把这趟中国之行剪成一部电影，只剪澳门这一段。",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 8,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 20459,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 405,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "84de02836b0756b7acec9531bb1e9614468cfc4c1894fc72a7e5d8925bd795f0",
+  "requestSha256": "d516cdcddc5e499f0e5f5b6df3d5d66baaeb0a45f8eb1054950079b522f15c27",
+  "content": "{\"speech\": \"我想把澳门那趟旅行的那段剪成电影。\", \"situation\": \"假如素材里有一个我假装淡定拍照的瞬间，\", \"reaction\": \"我希望剪辑师把周围的杂音直接切掉，只留快门声和快门前的风声。\", \"turn\": \"回看这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具。\", \"callback\": \"最后就按这个节奏剪，不许加特效或虚构景点。\", \"guess\": \"我猜观众会以为我在拍什么艺术片。\", \"reveal\": \"结果他们只看到我在找厕所。\", \"blurt\": \"反正这趟旅行我确实没空上厕所，算我的错。\", \"backseater1\": \"有人建议把背景里的葡京酒店叠化成慢动作，\", \"heckler1\": \"有人说我表情管理太像表情包了，\", \"replyToHeckler1\": \"那也是素材里最真实的部分，必须保留。\", \"keyword\": \"快门声\", \"more\": \"我们就从这一段开始剪吧。\"}",
+  "notice": "",
+  "text": "我想把澳门那趟旅行的那段剪成电影。\n\n假如素材里有一个我假装淡定拍照的瞬间，。我在拿手比一个框。我在拿一个框看另一个框。就这一下，太上头了。弹幕说“有人建议把背景里的葡京酒店叠化成慢动作，”\n\n那，我希望剪辑师把周围的杂音直接切掉，只留快门声和快门前的风声。\n\n这人说“有人说我表情管理太像表情包了，”什么意思？！那也是素材里最真实的部分，必须保留。\n\n我想说的吧……回看这个，呃，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具。\n\n这儿能不能专门给我一队？\n\n最后就按这个节奏剪，不许加特效或虚构景点。",
+  "mark": {
+    "version": 4,
+    "score": 67.8,
+    "base": 67.8,
+    "ceiling": 100,
+    "weight": 75,
+    "total": 211,
+    "english": false,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": null,
+        "evidence": "中文或混合稿，跳过英文基线。",
+        "tip": ""
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 50,
+        "evidence": "除去动员和观众引语，口头词 0 次，复读 11 单位，停顿或改口 1 次。",
+        "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 66.7,
+        "evidence": "归一化后保留 8/12 个主题词，缺 china、之、行、只，待核对限制 0 项。",
+        "tip": "核对对象、片名编号、地点范围、原文引语与不可改项。词面匹配可能遗漏同义改写。"
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 5 段） · 用法带来后果 15/30（第 5 段） · 后果引发新选择或反转 0/20",
+        "tip": "让刚才的结果改变下一步或抖出包袱",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "我在拿手比一个框",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 15,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "我想说的吧……回看这个，呃，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具",
+            "tip": "让前面那个具体东西触发决定"
+          },
+          {
+            "label": "用法带来后果",
+            "points": 15,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "我想说的吧……回看这个，呃，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 25,
+        "evidence": "可感知的细节 25/25（第 7 段） · 位置或感官配合 0/25（第 7 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 0/25",
+        "tip": "交代声音与动作或观察位置的关系",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 7,
+            "quote": "最后就按这个节奏剪，不许加特效或虚构景点",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 0,
+            "max": 25,
+            "paragraph": 7,
+            "quote": "最后就按这个节奏剪，不许加特效或虚构景点",
+            "tip": "交代声音与动作或观察位置的关系"
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 0,
+            "max": 25,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 44,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 5 段） · 前后句衔接 4/20（第 2 段） · 结尾回扣并可执行 0/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "我想把澳门那趟旅行的那段剪成电影",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "我想说的吧……回看这个，呃，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 4,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "我在拿一个框看另一个框",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "最后就按这个节奏剪，不许加特效或虚构景点",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 40/211（19%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [],
+    "flags": [],
+    "crew": {
+      "share": 0.1895734597156398,
+      "amount": 40,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 3,
+          "text": "那，我希望剪辑师把周围的杂音直接切掉，只留快门声和快门前的风声。",
+          "amount": 29
+        },
+        {
+          "paragraph": 6,
+          "text": "这儿能不能专门给我一队？",
+          "amount": 11
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": null,
+    "words": 0,
+    "detail": []
+  },
+  "entertainment": {
+    "score": 63,
+    "words": 132,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 13,
+        "max": 25,
+        "reason": "口头词、重启",
+        "paragraph": 5,
+        "quote": "我想说的吧……回看这个，呃，这个瞬间，我发现我嘴角一直咧到耳根，像个假笑面具。"
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 19,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句。表演集中，按分布折算",
+        "paragraph": 4,
+        "quote": "就这一下，太上头了。 … 什么意思？！"
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 21,
+        "max": 25,
+        "reason": "把自己演进去、追问或惊讶、回应观众。表演集中，按分布折算",
+        "paragraph": 4,
+        "quote": "什么意思？！"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 10,
+        "max": 25,
+        "reason": "隔句重提「素材里」附近的内容，只有词面重现",
+        "paragraph": 4,
+        "quote": "假如素材里有一个我假装淡定拍照的瞬间，。 … 那也是素材里最真实的部分，必须保留。"
+      }
+    ],
+    "coverage": {
+      "count": 2,
+      "counts": [
+        0,
+        1,
+        1
+      ],
+      "reason": "开头 0 · 中段 1 · 收尾 1，有效分布 2/3。"
+    },
+    "note": "开头 0 · 中段 1 · 收尾 1，有效分布 2/3。"
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "67.8",
+    "",
+    "63"
+  ]
+}

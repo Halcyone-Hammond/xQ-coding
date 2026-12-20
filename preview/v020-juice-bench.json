@@ -1,0 +1,122 @@
+{
+  "version": "0.20",
+  "listening": {
+    "original": "ab283cfb08305ab05d7db6fccce1ebf02f155c600d7bf271ea57407736431cf2",
+    "current": {
+      "881801.txt": "f46a6192e59c8928e39d2043287cfbd5e3c94a9b2244677957e43de4e8ee8ea2",
+      "881802.txt": "532db73aaf6b68f325f8b2f2d04e92ff39d6728e017cbcc5ff3bf5e5dfaa4d09",
+      "881803.txt": "79c8a392c78f9e7e86dac904dd399ac69486653801af4661b40adaf7cf65e9d8",
+      "dash.txt": "924c6531409947044407fd42d4cb273e8c19b7ca751c2f34010f3104e2512d97",
+      "mesh-low.txt": "09f7c89fada07effc4f953fb27872ce977d3746d2adf4b2bb036c6d7d7a45235",
+      "mesh-high.txt": "8a007c4394551d1adf6f426daa6480cbbd312bc6a5c3662052df1628d22c0892",
+      "chair.txt": "64d3bdafb24242114fc06dc14ed9b40dd251e6d84684c2bafe84c62e7457432b",
+      "bakery.txt": "9d95b4376af5b213e0175e0fcc2a5a27b7340a6d5dc2433a4887d2b5201b52ba",
+      "rare.txt": "c938cd2cbea263370731f50caa3293998c91735a820f434dc5961e8188fffeeb",
+      "v012-933539.txt": "6295dde8f9d62067c70080dd82f9a6abd2c5dc419f36776b775c0f3191e19c0d",
+      "v012-button.txt": "da657c584fba95c88c06f9394b1a5fc7702fc857f128e4c4d866de2bea66db03",
+      "v012-save.txt": "a912cb28b24066306d923937101e4215f473cd03e13cc4cfcee80a15484f6d1f",
+      "v012-report.txt": "d3deff6b3bada281590d99e312a99adc2df31389e0fd7bd6d932daf68e555b0a",
+      "resume.txt": "92feefc3ccad8b5b74f49c14cf2179b637a72d8b612a3a85b6b9ed37a416768a"
+    }
+  },
+  "cadence": {
+    "check": {
+      "3": {
+        "n": 120,
+        "score": 67.92014966998781,
+        "repetition": 2.3961310178061113
+      },
+      "6": {
+        "n": 120,
+        "score": 91.61298456072953,
+        "repetition": 7.203558097053451
+      },
+      "7": {
+        "n": 120,
+        "score": 93.272687993373,
+        "repetition": 8.2594017429536
+      },
+      "8": {
+        "n": 120,
+        "score": 92.63904171338854,
+        "repetition": 8.16792690611216
+      },
+      "9": {
+        "n": 120,
+        "score": 93.57743499135009,
+        "repetition": 8.447776705515551
+      },
+      "10": {
+        "n": 120,
+        "score": 92.7290216291325,
+        "repetition": 8.523464326592903
+      }
+    },
+    "extra": {
+      "3": {
+        "n": 144,
+        "score": 65.20934897223505,
+        "repetition": 1.2438283327003419
+      },
+      "6": {
+        "n": 144,
+        "score": 90.84912596134804,
+        "repetition": 6.058359727744457
+      },
+      "7": {
+        "n": 144,
+        "score": 92.20109212664394,
+        "repetition": 7.320441988950276
+      },
+      "8": {
+        "n": 144,
+        "score": 91.41664535362096,
+        "repetition": 7.089821933109929
+      },
+      "9": {
+        "n": 144,
+        "score": 92.2200465730861,
+        "repetition": 7.47924116613128
+      },
+      "10": {
+        "n": 144,
+        "score": 90.44336746428883,
+        "repetition": 8.730708661417323
+      }
+    },
+    "all": {
+      "3": {
+        "n": 360,
+        "score": 66.86169022892408,
+        "repetition": 1.9574615251599516
+      },
+      "6": {
+        "n": 360,
+        "score": 91.20352806661818,
+        "repetition": 6.447473114139781
+      },
+      "7": {
+        "n": 360,
+        "score": 92.33082377402495,
+        "repetition": 7.505992178629999
+      },
+      "8": {
+        "n": 360,
+        "score": 92.32313536329563,
+        "repetition": 7.921092564491654
+      },
+      "9": {
+        "n": 360,
+        "score": 92.55095306228874,
+        "repetition": 8.20808143563765
+      },
+      "10": {
+        "n": 360,
+        "score": 90.60702433421451,
+        "repetition": 8.414760041293544
+      }
+    }
+  },
+  "replayDigest": "4aceeae1ab34ac92b0d207edf17387a0a3e4d34864c279358caf12b05d949b16",
+  "comparisonDigest": "c2a6db97c76773c178b85f0fdce7031d9d864bd217e35516680bf592fc9afd04"
+}

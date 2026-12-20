@@ -1,0 +1,12 @@
+{
+  "base": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+  "repo": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
+  "version": "e3a9111856b987a3863334d521f1d7472e6ec3b1",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "bytes": 6642546848,
+  "sha256": "fed0dd98a51917ffc46c0fa6c4999843d9b6a3c1719ff48928eb931e41dbf0dc",
+  "alias": "deepseek-v4-pro-qwen35-9b-heretic",
+  "port": 18086,
+  "webPort": 18087,
+  "context": 8192
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "lexiconVersion": 3,
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "mode": "tibo-reset",
+  "primalRage": true,
+  "language": "EN",
+  "seed": 933539,
+  "brief": {
+    "text": "I wanna make a movie of my China trip, Macau only.",
+    "fixed": ""
+  },
+  "format": "single-0.7",
+  "locks": {},
+  "draft": {
+    "kind": "model",
+    "edited": false,
+    "text": "You know what I wanna do? I wanna make a movie of my China trip, Macau only.\n\nSo I tap the camera lens, like, the camera lens but the screen goes black from my finger. I hover over play. Free win, right? I think my reflection is the problem. the wide-angle lens distorts my nose instead. My own clip just took my points. Like, that right there? Showstopping. I see this in chat, “stop holding the camera that way.”\n\ncut to black right when the nose gets huge. Right there. Wait, I said “there” too late.\n\nChat, “that was actually a bad angle.” What do you mean?! I know, I just liked the joke.\n\nI’m saying, like… I try to hide the lens but it blurs the street sign.\n\nYou guys, pair up on this part.\n\nfix the nose distortion by cutting on the blur.",
+    "source": "[\"I wanna make a movie of my China trip, Macau only.\",\"\",\"EN\"]",
+    "tuning": "[[7,4,7,6,8,5,4],933539]",
+    "model": "deepseek-v4-pro-qwen35-9b-heretic",
+    "notice": "",
+    "cookedCode": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539"
+  }
+}

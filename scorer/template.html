@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>xQc-Mark 5 · 离线评分台</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 56 42" aria-hidden="true"><path d="M4 19v4m8-14v24M20 14v14M28 4v34M36 11v20M44 16v10M52 19v4"/></svg><h1>xQc<span>-Mark</span></h1><small>05</small></div>
+  <div class="info"><span class="led"></span> 离线评分台 <em>LOCAL ONLY</em></div>
+</header>
+<main>
+  <section class="panel edit">
+    <div class="heading"><h2>待评正文</h2><div><button id="open" class="small">导入文件</button><input type="file" id="file" hidden accept=".txt,.json,text/plain,application/json"><button id="clear" class="text">清空</button></div></div>
+    <label class="sr" for="body">Prompt 正文</label>
+    <textarea id="body" spellcheck="false" maxlength="160000" placeholder="把写好的 Prompt 粘到这里。&#10;&#10;保留原来的标点、大小写和分段，便于判断节奏和改口。"></textarea>
+    <div class="meta"><span id="count">0 字符</span><span>TXT / 项目 JSON</span></div>
+    <label for="brief">原始需求 <small>选填 · 核对原意和术语</small></label>
+    <textarea id="brief" rows="2" placeholder="最初让它做什么？"></textarea>
+    <div class="settings"><label for="recipe">JUICERS <small>选填</small></label><div><button class="preset" id="daily">日常 J7</button><button class="preset" id="max">同配方 J10</button></div></div>
+    <textarea rows="1" id="recipe" spellcheck="false" placeholder="粘贴 MC3 短码或 7 项数值"></textarea>
+    <div id="readout" class="meta">留空按 J7 评估语气，跳过 U。</div>
+    <details class="fixed"><summary>不可改项 <small>选填</small></summary><label class="sr" for="fixed">不可改项</label><textarea id="fixed" rows="2" placeholder="必须原样保留的一段文字"></textarea></details>
+    <button class="primary" id="score">开始评分 <span>↵</span></button>
+    <p id="msg" role="status">Ctrl / ⌘ + Enter 快速评分</p>
+  </section>
+  <section class="panel results" aria-label="评分结果">
+    <div class="meters">
+      <div class="mainMeter"><div class="eyebrow">xQc-Mark <small>/ 100</small></div><div class="read"><b id="total">—</b><div class="signal" aria-hidden="true" id="signal"></div></div><div id="weight">等待正文</div></div>
+      <div class="aux"><div><span>Entertainment</span><strong id="fun">—</strong></div><div><span>日常开麦</span><strong id="stream">—</strong></div><small>独立参考 · 均不计入总分</small></div>
+    </div>
+    <div id="empty">
+      <div class="eyebrow">SCORING GUIDE</div>
+      <h2>这段话，像在直播间里说的吗？</h2>
+      <p>贴上成稿就能评分。补上原始需求和配方，可以进一步核对用词深浅、话题范围和展开程度。</p>
+      <div class="guides"><div><b>U</b><span>口吻与理解</span><p>说得够不够明白？术语是原本就有，还是临时加的？</p></div><div><b>I</b><span>联想与展开</span><p>一个发现能不能引出做法、后果和下一次选择？</p></div><div><b>C</b><span>场面与感受</span><p>变化发生在哪一刻？谁听到、看见或误会了什么？</p></div><div><b>E</b><span>构想到收束</span><p>从大意讲到具体要求，最后一句还能接回前文吗？</p></div></div>
+    </div>
+    <div id="report" hidden>
+      <nav aria-label="切换评分明细"><button data-tab="main" aria-pressed="true">总分明细</button><button data-tab="fun" aria-pressed="false">节目效果</button><button data-tab="daily" aria-pressed="false">日常开麦</button></nav>
+      <div id="notice"></div><div id="rows"></div>
+      <div class="actions"><button class="small" id="copy">复制分数</button><button class="small" id="download">保存 JSON</button><button class="text" id="expand">全部展开</button></div>
+    </div>
+  </section>
+</main>
+<footer><span>MARK 05　/　ENTERTAINMENT 02</span><span>本地规则估分 · 不上传，不保存输入 · 句意和反讽可能漏判</span></footer>
+<noscript>请在启用 JavaScript 的浏览器中打开。</noscript>
+<script>/*PROGRAM*/</script>
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "max-cooking-local",
+  "owner": {
+    "name": "MAX COOKING"
+  },
+  "plugins": [
+    {
+      "name": "max-cooking",
+      "source": "./max-cooking",
+      "description": "Turn your brief into a single English or Chinese JUICERS prompt using the current session and an offline phrase bank."
+    }
+  ],
+  "description": "Local catalog for the MAX COOKING bilingual JUICERS skill."
+}

@@ -1,0 +1,37 @@
+{
+  "version": "0.14",
+  "recipe": "MC3-6.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "seed": 933539,
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 6,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "started": "2026-12-17T19:36:49.021Z",
+  "elapsedMs": 19018,
+  "calls": 1,
+  "status": 200,
+  "requestSha256": "c7b8970784da34165aa2d226e075b65f40ac84ca163dc1205b2a1f45e23c3f95",
+  "references": [
+    "PG14 原意",
+    "28 接话",
+    "澳门 · wheel",
+    "PG23 日常开麦"
+  ],
+  "finish": "stop",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 674,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "content": "{\n\"speech\": \"I just want to make a personal travel movie using only my footage from Macau.\",\n\"situation\": \"A shaky handheld shot of a spinning lucky draw ball caught in slow motion on a street corner.\",\n\"backseater1\": \"Spin the ball, spin the wheel, it's all the same.\",\n\"reaction\": \"Can I cut right on the blur to hide the fact I dropped the camera?\",\n\"heckler1\": \"You're just trying to make the bad angle look intentional.\",\n\"replyToHeckler1\": \"It is if you listen to the audio carefully.\",\n\"turn\": \"The sound of the ball hitting the plastic wall sounds exactly like a slot machine reel spinning.\",\n\"more\": \"Give the editor a command to stretch that one second of silence into ten seconds of tension.\",\n\"callback\": \"Spin it again, spin the whole thing, and tell me you're ready to roll.\"\n}"
+}

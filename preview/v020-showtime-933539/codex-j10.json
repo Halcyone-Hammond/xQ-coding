@@ -1,0 +1,477 @@
+{
+  "version": "0.20",
+  "source": "Codex · max-cooking:xqcify · installed skill, host-supplied proposal",
+  "recipe": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 10,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "Codex (current session)",
+  "pluginVersion": "0.20.0",
+  "mixerSha256": "4cbb2430590c731ff1df0c006026e47032319a66e3884b41e9298e63a49bbb59",
+  "fields": [
+    "speech",
+    "situation",
+    "guess",
+    "reveal",
+    "blurt",
+    "backseater1",
+    "reaction",
+    "heckler1",
+    "replyToHeckler1",
+    "turn",
+    "keyword",
+    "more",
+    "callback"
+  ],
+  "proposalCount": 1,
+  "content": "{\"speech\":\"I wanna make a movie of my China trip, Macau only.\",\"situation\":\"If I'm filming Macau at night, look where my thumb goes when I turn.\",\"guess\":\"I got my thumb out this time.\",\"reveal\":\"My thumb covers half of Macau.\",\"blurt\":\"I was blocking the wind!\",\"backseater1\":\"Move your thumb down a little.\",\"reaction\":\"Cut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb!\",\"heckler1\":\"Your thumb gets a transition?\",\"replyToHeckler1\":\"MY THUMB GOES LEFT, WE'RE SOMEWHERE ELSE!\",\"turn\":\"I'm trying to get my thumb OUT and now I need it BACK!\",\"keyword\":\"thumb\",\"more\":\"Get an editor to match the direction my thumb moves!\",\"callback\":\"When my thumb clears, put me across Macau. Do it!\"}",
+  "notice": "",
+  "text": "Okay, okay, I know EXACTLY what I want! I wanna make a movie of my China trip, Macau only.\n\nIf I'm filming Macau at night, look where my thumb goes when I turn. I’m calling it before I click. I got my thumb out this time. I go, look, LOOK— My thumb covers half of Macau. I WAS BLOCKING THE WIND! Dude, I want a refund in channel points. Chat, “Move your thumb down a little.”\n\nCut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb! And then it’s— Chik—pah!\n\nWait, chat, “Your thumb gets a transition?” BRO, GIVE ME TWO SECONDS! MY THUMB GOES LEFT, WE'RE SOMEWHERE ELSE!\n\nI'm trying to get my thumb OUT and now I need it— I need it BACK!\n\nPut a small crew on that for me. Get an editor to match the direction my thumb moves!\n\nBro, I said “THUMB” and now I can’t UNSEE IT! When my thumb clears, put me across Macau. Do it!",
+  "mark": {
+    "version": 4,
+    "score": 79.9,
+    "base": 79.9,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 168,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 74.7,
+        "evidence": "直播 73.1，课程 76.4。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 85.1,
+        "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 5 次。J10 强语气覆盖 3/3 段。",
+        "tip": ""
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 2 段） · 用法带来后果 0/30（第 2 段） · 后果引发新选择或反转 0/20",
+        "tip": "再试一次，让后果落到具体动作上",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 30,
+            "max": 30,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": ""
+          },
+          {
+            "label": "用法带来后果",
+            "points": 0,
+            "max": 30,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 75,
+        "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 15/25（第 2 段） · 人实际感受到的变化 10/25（第 2 段）",
+        "tip": "让人听到、误会或发现某件事",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 15,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": "说清在哪一刻发生了什么变化"
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 10,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 49,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 2 段） · 前后句衔接 9/20（第 2 段） · 结尾回扣并可执行 0/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "Okay, okay, I know EXACTLY what I want",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 2,
+            "quote": "Dude, I want a refund in channel points",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 9,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 0,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Do it",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 18/168（10.7%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.4634146341463415,
+          0.3902439024390244,
+          0.14634146341463414,
+          0
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 90.4
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.2,
+          0.65,
+          0.15,
+          0
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 69.6
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 7.738095238095238,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.8
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 2.9761904761904763,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 60.1
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 2.9761904761904763,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 74
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 3.5714285714285716,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 82.6
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 5,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 59.6
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.10714285714285714,
+      "amount": 18,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Put a small crew on that for me. Get an editor to match the direction my thumb moves!",
+          "amount": 18
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 66.2,
+    "words": 136,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.47058823529411764,
+          0.4117647058823529,
+          0.11764705882352941,
+          0
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 92.8
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.25,
+          0.5625,
+          0.1875,
+          0
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 76.2
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 7.352941176470588,
+        "reference": 4.096385542168675,
+        "similarity": 71.6
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 3.676470588235294,
+        "reference": 5.943775100401607,
+        "similarity": 76.4
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 3.676470588235294,
+        "reference": 1.285140562248996,
+        "similarity": 51.8
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 7.352941176470588,
+        "reference": 6.586345381526105,
+        "similarity": 94.5
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 0,
+        "reference": 7.4324324324324325,
+        "similarity": 0
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 84,
+    "words": 136,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 25,
+        "max": 25,
+        "reason": "口头词、短复读、重启、拟声",
+        "paragraph": 3,
+        "quote": "And then it’s— Chik—pah!"
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 2,
+        "quote": "I go, look, LOOK— My thumb covers half of Macau. … I WAS BLOCKING THE WIND!"
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 18,
+        "max": 25,
+        "reason": "把自己演进去、回应观众",
+        "paragraph": 2,
+        "quote": "I go, look, LOOK— My thumb covers half of Macau."
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 16,
+        "max": 25,
+        "reason": "隔句重提「thumb」附近的内容，回来时有转念、呼应或重音",
+        "paragraph": 2,
+        "quote": "If I'm filming Macau at night, look where my thumb goes when I turn. … I got my thumb out this time."
+      }
+    ],
+    "coverage": {
+      "count": 3,
+      "counts": [
+        1,
+        5,
+        4
+      ],
+      "reason": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+    },
+    "note": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+  },
+  "offlineIdentical": false
+}

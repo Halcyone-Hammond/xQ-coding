@@ -1,0 +1,484 @@
+{
+  "version": "0.15",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 23495,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 734,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "d63ef0fc6a4b641f3f3afddf6191d06aca2e0ba9847b594804c40cfb6553e5f1",
+  "requestSha256": "839b6a46167eb4e3e1ce71ad55ced42f5f2c9291e12b6e436140729fd47b1298",
+  "content": "{\n\"speech\": \"I just want to make a movie of my China trip, focusing entirely on Macau.\",\n\"situation\": \"You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus.\",\n\"backseater1\": \"Cut to that spinning object right before the bus arrives.\",\n\"reaction\": \"That spinning thing is perfect because it makes me feel like I'm about to win something big.\",\n\"heckler1\": \"It's just a coin, not a jackpot machine.\",\n\"replyToHeckler1\": \"But the anticipation feels exactly the same.\",\n\"turn\": \"Try cutting away from the spinning object right as it stops on its edge.\",\n\"keyword\": \"spin\",\n\"more\": \"Give the sound mixer the goal of making the audio sell the slot-machine anticipation before revealing what the spinning object actually is.\",\n\"callback\": \"Make me feel the thrill of a Macau slot machine using only the visual of a spinning coin.\"\n}",
+  "notice": "请核对澳门范围。",
+  "text": "So I’m like, dude. I just want to make a movie of my China trip, focusing entirely on Macau.\n\nYou're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus. The— the spin. I’m leaning with it. What am I steering with my neck? Chat, “Cut to that spinning object right before the bus arrives.”\n\nThat spinning thing is perfect because it makes me feel like I'm about to win something big.\n\nWait, chat, “It's just a coin, not a jackpot machine.” What do you mean?! But the anticipation feels exactly the same.\n\nTry cutting away from the spinning object right as it stops on its edge.\n\nPut the team on this one.\n\nMake me feel the thrill of a Macau slot machine using only the visual of a spinning coin.",
+  "mark": {
+    "version": 3,
+    "score": 72.8,
+    "base": 72.8,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 145,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 72.5,
+        "evidence": "直播 68.3，课程 76.7。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 66.4,
+        "evidence": "除去动员和观众引语，口头词 6 次，复读 1 单位，停顿或改口 1 次。",
+        "tip": "在一个具体动作上卡住或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 50,
+        "evidence": "归一化后保留 4/4 个主题词，待核对限制 1 项。",
+        "tip": "核对对象、片名编号、地点范围、原文引语与不可改项。词面匹配可能遗漏同义改写。"
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 5 段） · 用法带来后果 0/30（第 5 段） · 后果引发新选择或反转 0/20",
+        "tip": "再试一次，让后果落到具体动作上",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 30,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try cutting away from the spinning object right as it stops on its edge",
+            "tip": ""
+          },
+          {
+            "label": "用法带来后果",
+            "points": 0,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try cutting away from the spinning object right as it stops on its edge",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 85,
+        "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 25/25（第 5 段） · 人实际感受到的变化 10/25（第 2 段）",
+        "tip": "",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 25,
+            "max": 25,
+            "paragraph": 5,
+            "quote": "Try cutting away from the spinning object right as it stops on its edge",
+            "tip": ""
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 10,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 42,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 0/30（第 5 段） · 前后句衔接 12/20（第 2 段） · 结尾回扣并可执行 10/30（第 7 段）",
+        "tip": "让具体观察带出下一步要求",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "I just want to make a movie of my China trip, focusing entirely on Macau",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 0,
+            "max": 30,
+            "paragraph": 5,
+            "quote": "Try cutting away from the spinning object right as it stops on its edge",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 12,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "The— the spin",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 10,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "Make me feel the thrill of a Macau slot machine using only the visual of a spinning coin",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 6/145（4.1%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.3181818181818182,
+          0.36363636363636365,
+          0.13636363636363635,
+          0.18181818181818182
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 81.9
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.2857142857142857,
+          0.35714285714285715,
+          0.2857142857142857,
+          0.07142857142857142
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 83.8
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 6.206896551724138,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.7
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 2.0689655172413794,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 46.1
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0.6896551724137931,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 47.9
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 2.7586206896551726,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 70.4
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 14.285714285714286,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 90.6
+      }
+    ],
+    "flags": [
+      {
+        "label": "核对原文限制",
+        "paragraph": 1,
+        "quote": "So I’m like, dude. I just want to make a movie of my China trip, focusing entirely on Macau.",
+        "tip": "待核对 Macau only"
+      },
+      {
+        "label": "开场后缺少电影线索",
+        "paragraph": 2,
+        "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands as they wait for the bus. The— the sp",
+        "tip": "检查后面是在讲拍法、剪法和观众体验，还是转成了旅行安排。"
+      }
+    ],
+    "crew": {
+      "share": 0.041379310344827586,
+      "amount": 6,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "Put the team on this one.",
+          "amount": 6
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 69.1,
+    "words": 118,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.26666666666666666,
+          0.3333333333333333,
+          0.13333333333333333,
+          0.26666666666666666
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 75.9
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.36363636363636365,
+          0.18181818181818182,
+          0.36363636363636365,
+          0.09090909090909091
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 78.9
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 4.237288135593221,
+        "reference": 4.096385542168675,
+        "similarity": 98.3
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 0.847457627118644,
+        "reference": 5.943775100401607,
+        "similarity": 25
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0.847457627118644,
+        "reference": 1.285140562248996,
+        "similarity": 79.5
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 3.389830508474576,
+        "reference": 6.586345381526105,
+        "similarity": 68
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 18.181818181818183,
+        "reference": 7.4324324324324325,
+        "similarity": 58
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 85,
+    "words": 118,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 19,
+        "max": 25,
+        "reason": "口头词、短复读、重启",
+        "paragraph": 2,
+        "quote": "The— the spin."
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 2,
+        "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands… … The— the spin."
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 25,
+        "max": 25,
+        "reason": "把自己演进去、追问或惊讶、回应观众",
+        "paragraph": 2,
+        "quote": "What am I steering with my neck?"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 16,
+        "max": 25,
+        "reason": "隔句重提「object」附近的内容",
+        "paragraph": 5,
+        "quote": "You're walking through a crowded street and notice the way people spin a small, round object in their hands… … Try cutting away from the spinning object right as it stops on its edge."
+      }
+    ],
+    "note": ""
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "72.8",
+    "69.1",
+    "85"
+  ]
+}

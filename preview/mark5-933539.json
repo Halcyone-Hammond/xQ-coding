@@ -1,0 +1,4611 @@
+{
+  "title": "xQc-Mark 5 · 四稿重评",
+  "records": [
+    {
+      "id": "codex-j7",
+      "name": "Codex J7",
+      "sha256": "f4452369617168c141576ac0ec8791dd9198219f72b33bdb15501fcaa664b7a1",
+      "brief": "I wanna make a movie of my China trip, Macau only.",
+      "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+      "levels": {
+        "J": 7,
+        "U": 4,
+        "I": 7,
+        "C": 6,
+        "E": 8,
+        "R": 5,
+        "S": 4
+      },
+      "text": "Wait. I think I got it. I wanna make a movie of my China trip, Macau only.\n\nIf there's a clip of me eating an egg tart, watch my shirt. I see the preview. I’m like, we’re printing! I'm eating this tart clean. Half the tart lands on my shirt. That’s a zero. I’m refreshing the SAME clip! I see this in chat, “Cup your hand under the tart.”\n\nCut on the crunch— wait, right there, replay me checking my shirt. Wip—wip!\n\nThis guy goes, “A replay for one crumb?” Wait, wait! That crumb? Follow my finger. Watch where it goes.\n\nSo I pick it off my shirt and eat it. See, I didn't waste any.\n\nGet everybody on this if it helps.\n\nCut to the next street on the second crunch.",
+      "before": {
+        "mark": {
+          "version": 4,
+          "score": 81.2,
+          "base": 81.2,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 133,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 71.4,
+              "evidence": "直播 63.5，课程 79.3。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 83.6,
+              "evidence": "除去动员和观众引语，口头词 6 次，复读 2 单位，停顿或改口 2 次。",
+              "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 表达深度",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 0 类术语，未见比较或检验词。",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 50,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 7 段） · 用法带来后果 15/30（第 7 段） · 后果引发新选择或反转 0/20",
+              "tip": "让刚才的结果改变下一步或抖出包袱",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "If there's a clip of me eating an egg tart, watch my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "Cut to the next street on the second crunch",
+                  "tip": "让前面那个具体东西触发决定"
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "Cut to the next street on the second crunch",
+                  "tip": "再试一次，让后果落到具体动作上"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 45,
+              "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 10/25（第 2 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 10/25（第 2 段）",
+              "tip": "说清在哪一刻发生了什么变化",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "I see the preview",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 10,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "I see the preview",
+                  "tip": "交代声音与动作或观察位置的关系"
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 0,
+                  "max": 25,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "说清在哪一刻发生了什么变化"
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 10,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "I see the preview",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 85,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 3 段） · 前后句衔接 5/20（第 2 段） · 结尾回扣并可执行 30/30（第 7 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "Cut on the crunch— wait, right there, replay me checking my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 5,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "Half the tart lands on my shirt",
+                  "tip": "让相邻的实质内容共享对象或有明确因果"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "Cut to the next street on the second crunch",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 100,
+              "evidence": "估计 7/133（5.3%） · 有分工 · 有加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.48484848484848486,
+                0.3939393939393939,
+                0.12121212121212122,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 88.6
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.5909090909090909,
+                0.36363636363636365,
+                0.045454545454545456,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 80.7
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.2631578947368425,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.9
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 1.5037593984962405,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 35.9
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.5037593984962405,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 74.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 1.5037593984962405,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 45.7
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 9.090909090909092,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 87
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.05263157894736842,
+            "amount": 7,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "Get everybody on this if it helps.",
+                "amount": 7
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 75.1,
+          "words": 107,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.5357142857142857,
+                0.32142857142857145,
+                0.14285714285714285,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 94.8
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.6842105263157895,
+                0.2631578947368421,
+                0.05263157894736842,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 74.8
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.607476635514018,
+              "reference": 4.096385542168675,
+              "similarity": 84.4
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 1.8691588785046729,
+              "reference": 5.943775100401607,
+              "similarity": 47.8
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.8691588785046729,
+              "reference": 1.285140562248996,
+              "similarity": 81.5
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 2.803738317757009,
+              "reference": 6.586345381526105,
+              "similarity": 59.7
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 5.2631578947368425,
+              "reference": 7.4324324324324325,
+              "similarity": 82.9
+            }
+          ]
+        },
+        "entertainment": {
+          "score": 82,
+          "words": 107,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 19,
+              "max": 25,
+              "reason": "口头词、短复读、重启",
+              "paragraph": 3,
+              "quote": "Cut on the crunch— wait, right there, replay me checking my shirt."
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+              "paragraph": 3,
+              "quote": "I’m refreshing the SAME clip! … Cut on the crunch— wait, right there, replay me checking my shirt."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 13,
+              "max": 25,
+              "reason": "回应观众、自我转念",
+              "paragraph": 2,
+              "quote": "I’m refreshing the SAME clip!"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 25,
+              "max": 25,
+              "reason": "隔句重提「clip」附近的内容，回来时有转念、呼应或重音",
+              "paragraph": 2,
+              "quote": "If there's a clip of me eating an egg tart, watch my shirt. … I’m refreshing the SAME clip!"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              4,
+              1
+            ],
+            "reason": "开头 1 · 中段 4 · 收尾 1，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 4 · 收尾 1，有效分布 3/3。"
+        }
+      },
+      "after": {
+        "mark": {
+          "version": 5,
+          "score": 89.9,
+          "base": 89.9,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 133,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 71.4,
+              "evidence": "直播 63.5，课程 79.3。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 83.6,
+              "evidence": "除去动员和观众引语，口头词 6 次，复读 2 单位，停顿或改口 2 次。",
+              "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 口吻与理解",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 有具体行动 · 同句交代条件或目的",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 100,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 3 段） · 用法带来后果 30/30（第 5 段） · 后果引发新选择或反转 20/20（第 5 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "Half the tart lands on my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "Cut on the crunch— wait, right there, replay me checking my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 5,
+                  "quote": "So I pick it off my shirt and eat it",
+                  "tip": ""
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 5,
+                  "quote": "See, I didn't waste any",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 83,
+              "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 3 段） · 变化的时点与结果 25/25（第 3 段） · 人实际感受到的变化 8/25（第 2 段）",
+              "tip": "让人听到、误会或发现某件事",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "If there's a clip of me eating an egg tart, watch my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "Cut on the crunch— wait, right there, replay me checking my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "Cut on the crunch— wait, right there, replay me checking my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 8,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "I'm eating this tart clean",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 97,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 3 段） · 前后句衔接 17/20（第 2 段） · 结尾回扣并可执行 30/30（第 7 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "Cut on the crunch— wait, right there, replay me checking my shirt",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 17,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "I'm eating this tart clean",
+                  "tip": "保留主线，明确新话题和前文的联系"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "Cut to the next street on the second crunch",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 100,
+              "evidence": "估计 7/133（5.3%） · 有分工 · 有加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.48484848484848486,
+                0.3939393939393939,
+                0.12121212121212122,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 88.6
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.5909090909090909,
+                0.36363636363636365,
+                0.045454545454545456,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 80.7
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.2631578947368425,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.9
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 1.5037593984962405,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 35.9
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.5037593984962405,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 74.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 1.5037593984962405,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 45.7
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 9.090909090909092,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 87
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.05263157894736842,
+            "amount": 7,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "Get everybody on this if it helps.",
+                "amount": 7
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 75.1,
+          "words": 107,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.5357142857142857,
+                0.32142857142857145,
+                0.14285714285714285,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 94.8
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.6842105263157895,
+                0.2631578947368421,
+                0.05263157894736842,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 74.8
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.607476635514018,
+              "reference": 4.096385542168675,
+              "similarity": 84.4
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 1.8691588785046729,
+              "reference": 5.943775100401607,
+              "similarity": 47.8
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.8691588785046729,
+              "reference": 1.285140562248996,
+              "similarity": 81.5
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 2.803738317757009,
+              "reference": 6.586345381526105,
+              "similarity": 59.7
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 5.2631578947368425,
+              "reference": 7.4324324324324325,
+              "similarity": 82.9
+            }
+          ]
+        },
+        "entertainment": {
+          "version": 2,
+          "score": 88,
+          "words": 107,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 25,
+              "max": 25,
+              "reason": "口头词、短复读、重启、拟声",
+              "paragraph": 3,
+              "quote": "Wip—wip!"
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 19,
+              "max": 25,
+              "reason": "出现重音或中断、局部长短句切换、两句内回稳",
+              "paragraph": 3,
+              "quote": "I’m refreshing the SAME clip! … Cut on the crunch— wait, right there, replay me checking my shirt."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 19,
+              "max": 25,
+              "reason": "亲自比划或模仿、接住观众的具体说法、改口或转念",
+              "paragraph": 5,
+              "quote": "See, I didn't waste any."
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 25,
+              "max": 25,
+              "reason": "隔句重提「crunch」，把旧细节用到新的动作",
+              "paragraph": 7,
+              "quote": "Cut on the crunch— wait, right there, replay me checking my shirt. … Cut to the next street on the second crunch."
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              2,
+              4,
+              1
+            ],
+            "reason": "开头 2 · 中段 4 · 收尾 1，有效分布 3/3。"
+          },
+          "note": "开头 2 · 中段 4 · 收尾 1，有效分布 3/3。"
+        }
+      }
+    },
+    {
+      "id": "9b-j7",
+      "name": "9B J7",
+      "sha256": "db70455a2d27196b89b89085c8bb91e7a68234b60ca6688541e1867e108ef1dc",
+      "brief": "I wanna make a movie of my China trip, Macau only.",
+      "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+      "levels": {
+        "J": 7,
+        "U": 4,
+        "I": 7,
+        "C": 6,
+        "E": 8,
+        "R": 5,
+        "S": 4
+      },
+      "text": "You know what I wanna do? I wanna make a movie of my China trip, Macau only.\n\nSo I tap the camera lens, like, the camera lens but the screen goes black from my finger. I hover over play. Free win, right? I think my reflection is the problem. the wide-angle lens distorts my nose instead. My own clip just took my points. Like, that right there? Showstopping. I see this in chat, “stop holding the camera that way.”\n\ncut to black right when the nose gets huge. Right there. Wait, I said “there” too late.\n\nChat, “that was actually a bad angle.” What do you mean?! I know, I just liked the joke.\n\nI’m saying, like… I try to hide the lens but it blurs the street sign.\n\nYou guys, pair up on this part.\n\nfix the nose distortion by cutting on the blur.",
+      "before": {
+        "mark": {
+          "version": 4,
+          "score": 78.1,
+          "base": 78.1,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 145,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 64.2,
+              "evidence": "直播 63.2，课程 65.3。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 81.7,
+              "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 1 次。",
+              "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 表达深度",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 0 类术语，未见比较或检验词。",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 50,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 3 段） · 用法带来后果 15/30（第 3 段） · 后果引发新选择或反转 0/20",
+              "tip": "让刚才的结果改变下一步或抖出包袱",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": "让前面那个具体东西触发决定"
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": "再试一次，让后果落到具体动作上"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 85,
+              "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 3 段） · 变化的时点与结果 25/25（第 3 段） · 人实际感受到的变化 10/25（第 2 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": ""
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 10,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 53,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 3 段） · 前后句衔接 3/20（第 7 段） · 结尾回扣并可执行 10/30（第 7 段）",
+              "tip": "收尾给出能照做的动作、条件或结果",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "You know what I wanna do",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 20,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": "让具体观察带出下一步要求"
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 3,
+                  "max": 20,
+                  "paragraph": 7,
+                  "quote": "fix the nose distortion by cutting on the blur",
+                  "tip": "让相邻的实质内容共享对象或有明确因果"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 10,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "fix the nose distortion by cutting on the blur",
+                  "tip": "收尾给出能照做的动作、条件或结果"
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 7/145（4.8%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4375,
+                0.375,
+                0.1875,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 89.7
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.3333333333333333,
+                0.6190476190476191,
+                0.047619047619047616,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 72.7
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 8.219178082191782,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.9
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.4246575342465753,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 66.1
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 0,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 0
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 2.0547945205479454,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 57.6
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 19.047619047619047,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 76.7
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.04827586206896552,
+            "amount": 7,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "You guys, pair up on this part.",
+                "amount": 7
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 62.7,
+          "words": 121,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.46153846153846156,
+                0.3076923076923077,
+                0.23076923076923078,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 92.1
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.3888888888888889,
+                0.5555555555555556,
+                0.05555555555555555,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 76.9
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.43801652892562,
+              "reference": 4.096385542168675,
+              "similarity": 71
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 4.132231404958677,
+              "reference": 5.943775100401607,
+              "similarity": 82
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 0,
+              "reference": 1.285140562248996,
+              "similarity": 0
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.3057851239669422,
+              "reference": 6.586345381526105,
+              "similarity": 66.8
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 22.22222222222222,
+              "reference": 7.4324324324324325,
+              "similarity": 50.1
+            }
+          ]
+        },
+        "entertainment": {
+          "score": 92,
+          "words": 121,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 19,
+              "max": 25,
+              "reason": "口头词、短复读、重启",
+              "paragraph": 2,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger."
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+              "paragraph": 2,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I hover over play."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 23,
+              "max": 25,
+              "reason": "追问或惊讶、回应观众、自我转念",
+              "paragraph": 4,
+              "quote": "What do you mean?!"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 25,
+              "max": 25,
+              "reason": "隔句重提「len」附近的内容，回来时有转念、呼应或重音",
+              "paragraph": 5,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I’m saying, like… I try to hide the lens but it blurs the street sign."
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "reason": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+        }
+      },
+      "after": {
+        "mark": {
+          "version": 5,
+          "score": 82.1,
+          "base": 82.1,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 145,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 64.2,
+              "evidence": "直播 63.2，课程 65.3。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 81.7,
+              "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 1 次。",
+              "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 口吻与理解",
+              "weight": 6,
+              "score": 88,
+              "evidence": "U4 · 有具体行动 · 同句交代条件或目的 · 额外用语 wide-angle、distortion · 口吻偏差 −12",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 65,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 3 段） · 用法带来后果 15/30（第 3 段） · 后果引发新选择或反转 0/20",
+              "tip": "让刚才的结果改变下一步或抖出包袱",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "the wide-angle lens distorts my nose instead",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": ""
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": "让人看到执行之后的变化"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 80,
+              "evidence": "可感知的细节 25/25（第 7 段） · 位置或感官配合 15/25（第 7 段） · 变化的时点与结果 25/25（第 3 段） · 人实际感受到的变化 15/25（第 5 段）",
+              "tip": "交代空间关系或声音与动作的配合",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "fix the nose distortion by cutting on the blur",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 15,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "fix the nose distortion by cutting on the blur",
+                  "tip": "交代空间关系或声音与动作的配合"
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": ""
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 15,
+                  "max": 25,
+                  "paragraph": 5,
+                  "quote": "I’m saying, like… I try to hide the lens but it blurs the street sign",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 93,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 3 段） · 前后句衔接 13/20（第 2 段） · 结尾回扣并可执行 30/30（第 7 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "cut to black right when the nose gets huge",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 13,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "the wide-angle lens distorts my nose instead",
+                  "tip": "保留主线，明确新话题和前文的联系"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "fix the nose distortion by cutting on the blur",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 7/145（4.8%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4375,
+                0.375,
+                0.1875,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 89.7
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.3333333333333333,
+                0.6190476190476191,
+                0.047619047619047616,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 72.7
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 8.219178082191782,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.9
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.4246575342465753,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 66.1
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 0,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 0
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 2.0547945205479454,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 57.6
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 19.047619047619047,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 76.7
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.04827586206896552,
+            "amount": 7,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "You guys, pair up on this part.",
+                "amount": 7
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 62.7,
+          "words": 121,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.46153846153846156,
+                0.3076923076923077,
+                0.23076923076923078,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 92.1
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.3888888888888889,
+                0.5555555555555556,
+                0.05555555555555555,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 76.9
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.43801652892562,
+              "reference": 4.096385542168675,
+              "similarity": 71
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 4.132231404958677,
+              "reference": 5.943775100401607,
+              "similarity": 82
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 0,
+              "reference": 1.285140562248996,
+              "similarity": 0
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.3057851239669422,
+              "reference": 6.586345381526105,
+              "similarity": 66.8
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 22.22222222222222,
+              "reference": 7.4324324324324325,
+              "similarity": 50.1
+            }
+          ]
+        },
+        "entertainment": {
+          "version": 2,
+          "score": 66,
+          "words": 121,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 19,
+              "max": 25,
+              "reason": "口头词、短复读、重启",
+              "paragraph": 2,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger."
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 19,
+              "max": 25,
+              "reason": "出现重音或中断、局部长短句切换、两句内回稳",
+              "paragraph": 2,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I hover over play."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 15,
+              "max": 25,
+              "reason": "亲自比划或模仿、追问或惊讶、有接话",
+              "paragraph": 4,
+              "quote": "What do you mean?!"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 13,
+              "max": 25,
+              "reason": "隔句重提「lens」，出现不同后果",
+              "paragraph": 5,
+              "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I’m saying, like… I try to hide the lens but it blurs the street sign."
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "reason": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+        }
+      }
+    },
+    {
+      "id": "codex-j10",
+      "name": "Codex J10",
+      "sha256": "4db98c0593595a6f78c0383af56793405154bbb89817748aeec0bb6a64d12cad",
+      "brief": "I wanna make a movie of my China trip, Macau only.",
+      "recipe": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+      "levels": {
+        "J": 10,
+        "U": 4,
+        "I": 7,
+        "C": 6,
+        "E": 8,
+        "R": 5,
+        "S": 4
+      },
+      "text": "Okay, okay, I know EXACTLY what I want! I wanna make a movie of my China trip, Macau only.\n\nIf I'm filming Macau at night, look where my thumb goes when I turn. I’m calling it before I click. I got my thumb out this time. I go, look, LOOK— My thumb covers half of Macau. I WAS BLOCKING THE WIND! Dude, I want a refund in channel points. Chat, “Move your thumb down a little.”\n\nCut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb! And then it’s— Chik—pah!\n\nWait, chat, “Your thumb gets a transition?” BRO, GIVE ME TWO SECONDS! MY THUMB GOES LEFT, WE'RE SOMEWHERE ELSE!\n\nI'm trying to get my thumb OUT and now I need it— I need it BACK!\n\nPut a small crew on that for me. Get an editor to match the direction my thumb moves!\n\nBro, I said “THUMB” and now I can’t UNSEE IT! When my thumb clears, put me across Macau. Do it!",
+      "before": {
+        "mark": {
+          "version": 4,
+          "score": 79.9,
+          "base": 79.9,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 168,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 74.7,
+              "evidence": "直播 73.1，课程 76.4。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 85.1,
+              "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 5 次。J10 强语气覆盖 3/3 段。",
+              "tip": ""
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 表达深度",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 0 类术语，未见比较或检验词。",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 50,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 2 段） · 用法带来后果 0/30（第 2 段） · 后果引发新选择或反转 0/20",
+              "tip": "再试一次，让后果落到具体动作上",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": ""
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 0,
+                  "max": 30,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": "再试一次，让后果落到具体动作上"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 75,
+              "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 15/25（第 2 段） · 人实际感受到的变化 10/25（第 2 段）",
+              "tip": "让人听到、误会或发现某件事",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 15,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": "说清在哪一刻发生了什么变化"
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 10,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 49,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 2 段） · 前后句衔接 9/20（第 2 段） · 结尾回扣并可执行 0/30（第 7 段）",
+              "tip": "收尾给出能照做的动作、条件或结果",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "Okay, okay, I know EXACTLY what I want",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 20,
+                  "max": 30,
+                  "paragraph": 2,
+                  "quote": "Dude, I want a refund in channel points",
+                  "tip": "让具体观察带出下一步要求"
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 9,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "If I'm filming Macau at night, look where my thumb goes when I turn",
+                  "tip": "让相邻的实质内容共享对象或有明确因果"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 0,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "Do it",
+                  "tip": "收尾给出能照做的动作、条件或结果"
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 18/168（10.7%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4634146341463415,
+                0.3902439024390244,
+                0.14634146341463414,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 90.4
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.2,
+                0.65,
+                0.15,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 69.6
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.738095238095238,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.8
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 2.9761904761904763,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 60.1
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 2.9761904761904763,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 74
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.5714285714285716,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 82.6
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 5,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 59.6
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.10714285714285714,
+            "amount": 18,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "Put a small crew on that for me. Get an editor to match the direction my thumb moves!",
+                "amount": 18
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 66.2,
+          "words": 136,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.47058823529411764,
+                0.4117647058823529,
+                0.11764705882352941,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 92.8
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.25,
+                0.5625,
+                0.1875,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 76.2
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.352941176470588,
+              "reference": 4.096385542168675,
+              "similarity": 71.6
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.676470588235294,
+              "reference": 5.943775100401607,
+              "similarity": 76.4
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 3.676470588235294,
+              "reference": 1.285140562248996,
+              "similarity": 51.8
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 7.352941176470588,
+              "reference": 6.586345381526105,
+              "similarity": 94.5
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 0,
+              "reference": 7.4324324324324325,
+              "similarity": 0
+            }
+          ]
+        },
+        "entertainment": {
+          "score": 84,
+          "words": 136,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 25,
+              "max": 25,
+              "reason": "口头词、短复读、重启、拟声",
+              "paragraph": 3,
+              "quote": "And then it’s— Chik—pah!"
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+              "paragraph": 2,
+              "quote": "I go, look, LOOK— My thumb covers half of Macau. … I WAS BLOCKING THE WIND!"
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 18,
+              "max": 25,
+              "reason": "把自己演进去、回应观众",
+              "paragraph": 2,
+              "quote": "I go, look, LOOK— My thumb covers half of Macau."
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 16,
+              "max": 25,
+              "reason": "隔句重提「thumb」附近的内容，回来时有转念、呼应或重音",
+              "paragraph": 2,
+              "quote": "If I'm filming Macau at night, look where my thumb goes when I turn. … I got my thumb out this time."
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              5,
+              4
+            ],
+            "reason": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+        }
+      },
+      "after": {
+        "mark": {
+          "version": 5,
+          "score": 90.7,
+          "base": 90.7,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 168,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 74.7,
+              "evidence": "直播 73.1，课程 76.4。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 85.1,
+              "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 5 次。J10 强语气覆盖 3/3 段。",
+              "tip": ""
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 口吻与理解",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 有具体行动 · 同句交代条件或目的",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 100,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 30/30（第 3 段） · 用法带来后果 30/30（第 4 段） · 后果引发新选择或反转 20/20（第 5 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "I go, look, LOOK— My thumb covers half of Macau",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "Cut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb",
+                  "tip": ""
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 4,
+                  "quote": "MY THUMB GOES LEFT, WE'RE SOMEWHERE ELSE",
+                  "tip": ""
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 5,
+                  "quote": "I'm trying to get my thumb OUT and now I need it— I need it BACK",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 100,
+              "evidence": "可感知的细节 25/25（第 7 段） · 位置或感官配合 25/25（第 7 段） · 变化的时点与结果 25/25（第 7 段） · 人实际感受到的变化 25/25（第 7 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "When my thumb clears, put me across Macau",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "When my thumb clears, put me across Macau",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "When my thumb clears, put me across Macau",
+                  "tip": ""
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 7,
+                  "quote": "Bro, I said “THUMB” and now I can’t UNSEE IT",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 93,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 3 段） · 前后句衔接 13/20（第 2 段） · 结尾回扣并可执行 30/30（第 7 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 3,
+                  "quote": "Cut my thumb out— WAIT, RIGHT THERE, cut to another street UNDER my thumb",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 13,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "I go, look, LOOK— My thumb covers half of Macau",
+                  "tip": "保留主线，明确新话题和前文的联系"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 7,
+                  "quote": "When my thumb clears, put me across Macau",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 18/168（10.7%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4634146341463415,
+                0.3902439024390244,
+                0.14634146341463414,
+                0
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 90.4
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.2,
+                0.65,
+                0.15,
+                0
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 69.6
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.738095238095238,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.8
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 2.9761904761904763,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 60.1
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 2.9761904761904763,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 74
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.5714285714285716,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 82.6
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 5,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 59.6
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.10714285714285714,
+            "amount": 18,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 6,
+                "text": "Put a small crew on that for me. Get an editor to match the direction my thumb moves!",
+                "amount": 18
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 66.2,
+          "words": 136,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.47058823529411764,
+                0.4117647058823529,
+                0.11764705882352941,
+                0
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 92.8
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.25,
+                0.5625,
+                0.1875,
+                0
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 76.2
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 7.352941176470588,
+              "reference": 4.096385542168675,
+              "similarity": 71.6
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.676470588235294,
+              "reference": 5.943775100401607,
+              "similarity": 76.4
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 3.676470588235294,
+              "reference": 1.285140562248996,
+              "similarity": 51.8
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 7.352941176470588,
+              "reference": 6.586345381526105,
+              "similarity": 94.5
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 0,
+              "reference": 7.4324324324324325,
+              "similarity": 0
+            }
+          ]
+        },
+        "entertainment": {
+          "version": 2,
+          "score": 94,
+          "words": 136,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 25,
+              "max": 25,
+              "reason": "口头词、短复读、重启、拟声",
+              "paragraph": 3,
+              "quote": "And then it’s— Chik—pah!"
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "出现重音或中断、局部长短句切换、两句内回稳、另一处再次变速",
+              "paragraph": 2,
+              "quote": "I go, look, LOOK— My thumb covers half of Macau. … I WAS BLOCKING THE WIND!"
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 19,
+              "max": 25,
+              "reason": "亲自比划或模仿、接住观众的具体说法、改口或转念",
+              "paragraph": 5,
+              "quote": "I'm trying to get my thumb OUT and now I need it— I need it BACK!"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 25,
+              "max": 25,
+              "reason": "隔句重提「thumb」，改变了主意或态度",
+              "paragraph": 5,
+              "quote": "If I'm filming Macau at night, look where my thumb goes when I turn. … I'm trying to get my thumb OUT and now I need it— I need it BACK!"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              5,
+              4
+            ],
+            "reason": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 5 · 收尾 4，有效分布 3/3。"
+        }
+      }
+    },
+    {
+      "id": "9b-j10",
+      "name": "9B J10",
+      "sha256": "36fee51ee5f892085ff895bd4e6f9d1b308bebfaa538c7beb24766e1e64ef82a",
+      "brief": "I wanna make a movie of my China trip, Macau only.",
+      "recipe": "MC3-10.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+      "levels": {
+        "J": 10,
+        "U": 4,
+        "I": 7,
+        "C": 6,
+        "E": 8,
+        "R": 5,
+        "S": 4
+      },
+      "text": "HOLY— okay, okay! I wanna make a movie of my China trip, Macau only.\n\nBut I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the camera jerks because I'm still holding the tripod with both hands.\n\nI’m watching this like it’s the bonus. I think I can nail the smooth transition right on the first take. I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint. That was just a slight atmospheric drift caused by the wind. I got baited by the thumbnail! THAT BIT? OUTRAGEOUS! I see this in chat, “Don't hold the tripod with both hands when you need to move it.”\n\nCut right on the blur, then replay the clean pan starting from the sign itself. Was it like that the first time? That’s gonna bother me all day.\n\nThis guy goes, “If the sign is that blurry, was it even real or a hologram?” BRO, GIVE ME TWO SECONDS! The sign was real but my grip was too tight for the quick move.\n\nI’m talking too fast. DUDE. I try to— I try to cover the mistake by zooming in on a random shoe, but the zoom ring squeaks loudly.\n\nSomebody help out with that part, please. Ask a sound designer to suggest a frequency that masks the squeak on the zoom.\n\nBut hold on. THIS part! Add a subtle low hum under the zoom cut to hide the squeak.",
+      "before": {
+        "mark": {
+          "version": 4,
+          "score": 84,
+          "base": 84,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 256,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 82.6,
+              "evidence": "直播 77.4，课程 87.8。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 88.8,
+              "evidence": "除去动员和观众引语，口头词 12 次，复读 10 单位，停顿或改口 4 次。J10 强语气覆盖 3/3 段。",
+              "tip": ""
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 表达深度",
+              "weight": 6,
+              "score": 100,
+              "evidence": "U4 · 0 类术语，未见比较或检验词。",
+              "tip": ""
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 50,
+              "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 8 段） · 用法带来后果 15/30（第 8 段） · 后果引发新选择或反转 0/20",
+              "tip": "让刚才的结果改变下一步或抖出包袱",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 2,
+                  "quote": "But I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the camera jerks because I'm still hold…",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 8,
+                  "quote": "Add a subtle low hum under the zoom cut to hide the squeak",
+                  "tip": "让前面那个具体东西触发决定"
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 8,
+                  "quote": "Add a subtle low hum under the zoom cut to hide the squeak",
+                  "tip": "再试一次，让后果落到具体动作上"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 60,
+              "evidence": "可感知的细节 25/25（第 3 段） · 位置或感官配合 25/25（第 6 段） · 变化的时点与结果 0/25 · 人实际感受到的变化 10/25（第 5 段）",
+              "tip": "说清在哪一刻发生了什么变化",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 6,
+                  "quote": "I try to— I try to cover the mistake by zooming in on a random shoe, but the zoom ring squeaks loudly",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 0,
+                  "max": 25,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "说清在哪一刻发生了什么变化"
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 10,
+                  "max": 25,
+                  "paragraph": 5,
+                  "quote": "The sign was real but my grip was too tight for the quick move",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 80,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 4 段） · 前后句衔接 0/20 · 结尾回扣并可执行 30/30（第 8 段）",
+              "tip": "让相邻的实质内容共享对象或有明确因果",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 4,
+                  "quote": "Cut right on the blur, then replay the clean pan starting from the sign itself",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让相邻的实质内容共享对象或有明确因果"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 8,
+                  "quote": "Add a subtle low hum under the zoom cut to hide the squeak",
+                  "tip": ""
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 3 段只读、第 5 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 22/256（8.6%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4146341463414634,
+                0.2926829268292683,
+                0.1951219512195122,
+                0.0975609756097561
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 91.1
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.32,
+                0.28,
+                0.36,
+                0.04
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 80.5
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.078125,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.4
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.90625,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 71.9
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.953125,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 73.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.515625,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 81.8
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 12,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 92.8
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.0859375,
+            "amount": 22,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 7,
+                "text": "Somebody help out with that part, please. Ask a sound designer to suggest a frequency that masks the squeak on the zoom.",
+                "amount": 22
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 84,
+          "words": 200,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.45454545454545453,
+                0.24242424242424243,
+                0.21212121212121213,
+                0.09090909090909091
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 87.4
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.38095238095238093,
+                0.2857142857142857,
+                0.2857142857142857,
+                0.047619047619047616
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 91
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 6,
+              "reference": 4.096385542168675,
+              "similarity": 81.1
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 5,
+              "reference": 5.943775100401607,
+              "similarity": 91.4
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 2.5,
+              "reference": 1.285140562248996,
+              "similarity": 67.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 4.5,
+              "reference": 6.586345381526105,
+              "similarity": 81.2
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 9.523809523809524,
+              "reference": 7.4324324324324325,
+              "similarity": 87.7
+            }
+          ]
+        },
+        "entertainment": {
+          "score": 73,
+          "words": 200,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 19,
+              "max": 25,
+              "reason": "口头词、短复读、重启",
+              "paragraph": 1,
+              "quote": "HOLY— okay, okay!"
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+              "paragraph": 1,
+              "quote": "HOLY— okay, okay! … I wanna make a movie of my China trip, Macau only."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 13,
+              "max": 25,
+              "reason": "回应观众、自我转念",
+              "paragraph": 2,
+              "quote": "But I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the cam…"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 16,
+              "max": 25,
+              "reason": "隔句重提「street」附近的内容，回来时有转念、呼应或重音",
+              "paragraph": 3,
+              "quote": "But I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the cam… … I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and bl…"
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              4,
+              5
+            ],
+            "reason": "开头 1 · 中段 4 · 收尾 5，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 4 · 收尾 5，有效分布 3/3。"
+        }
+      },
+      "after": {
+        "mark": {
+          "version": 5,
+          "score": 86.5,
+          "base": 86.5,
+          "ceiling": 100,
+          "weight": 100,
+          "total": 256,
+          "english": true,
+          "short": false,
+          "rows": [
+            {
+              "id": "cadence",
+              "label": "直播语流",
+              "weight": 25,
+              "score": 82.6,
+              "evidence": "直播 77.4，课程 87.8。两组等权。",
+              "tip": "优先看相似度最低的两项，保留自然断句。"
+            },
+            {
+              "id": "voice",
+              "label": "J · 开麦与改口",
+              "weight": 9,
+              "score": 88.8,
+              "evidence": "除去动员和观众引语，口头词 12 次，复读 10 单位，停顿或改口 4 次。J10 强语气覆盖 3/3 段。",
+              "tip": ""
+            },
+            {
+              "id": "first",
+              "label": "首轮提需求",
+              "weight": 11,
+              "score": 100,
+              "evidence": "开场有请求 · 第一人称",
+              "tip": ""
+            },
+            {
+              "id": "intent",
+              "label": "原意与限制",
+              "weight": 10,
+              "score": 100,
+              "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+              "tip": ""
+            },
+            {
+              "id": "expertise",
+              "label": "U · 口吻与理解",
+              "weight": 6,
+              "score": 73,
+              "evidence": "U4 · 有具体行动 · 同句交代条件或目的 · 额外用语 zoom ring、atmospheric、frequency · 口吻偏差 −27",
+              "tip": "保留必需术语，用日常动作解释新概念。"
+            },
+            {
+              "id": "idea",
+              "label": "I · 联想与展开",
+              "weight": 10,
+              "score": 65,
+              "evidence": "新细节 20/20（第 3 段） · 细节引出用法 30/30（第 4 段） · 用法带来后果 15/30（第 4 段） · 后果引发新选择或反转 0/20",
+              "tip": "让刚才的结果改变下一步或抖出包袱",
+              "checks": [
+                {
+                  "label": "新细节",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 3,
+                  "quote": "I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint",
+                  "tip": ""
+                },
+                {
+                  "label": "细节引出用法",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 4,
+                  "quote": "Cut right on the blur, then replay the clean pan starting from the sign itself",
+                  "tip": ""
+                },
+                {
+                  "label": "用法带来后果",
+                  "points": 15,
+                  "max": 30,
+                  "paragraph": 4,
+                  "quote": "Cut right on the blur, then replay the clean pan starting from the sign itself",
+                  "tip": "让人看到执行之后的变化"
+                },
+                {
+                  "label": "后果引发新选择或反转",
+                  "points": 0,
+                  "max": 20,
+                  "paragraph": null,
+                  "quote": "",
+                  "tip": "让刚才的结果改变下一步或抖出包袱"
+                }
+              ]
+            },
+            {
+              "id": "frame",
+              "label": "C · 场面与感受",
+              "weight": 7,
+              "score": 90,
+              "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 2 段） · 变化的时点与结果 25/25（第 4 段） · 人实际感受到的变化 15/25（第 3 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "可感知的细节",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "But I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the camera jerks because I'm still hold…",
+                  "tip": ""
+                },
+                {
+                  "label": "位置或感官配合",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 2,
+                  "quote": "But I try to quickly pan from the Eiffel Tower replica to a street sign but the camera jerks, okay, the camera jerks because I'm still hold…",
+                  "tip": ""
+                },
+                {
+                  "label": "变化的时点与结果",
+                  "points": 25,
+                  "max": 25,
+                  "paragraph": 4,
+                  "quote": "Cut right on the blur, then replay the clean pan starting from the sign itself",
+                  "tip": ""
+                },
+                {
+                  "label": "人实际感受到的变化",
+                  "points": 15,
+                  "max": 25,
+                  "paragraph": 3,
+                  "quote": "I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint",
+                  "tip": "让人听到、误会或发现某件事"
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "label": "E · 构想到收束",
+              "weight": 9,
+              "score": 86,
+              "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 30/30（第 4 段） · 前后句衔接 16/20（第 3 段） · 结尾回扣并可执行 20/30（第 8 段）",
+              "tip": "",
+              "checks": [
+                {
+                  "label": "先说整体要求",
+                  "points": 20,
+                  "max": 20,
+                  "paragraph": 1,
+                  "quote": "I wanna make a movie of my China trip, Macau only",
+                  "tip": ""
+                },
+                {
+                  "label": "细节推进到决定",
+                  "points": 30,
+                  "max": 30,
+                  "paragraph": 4,
+                  "quote": "Cut right on the blur, then replay the clean pan starting from the sign itself",
+                  "tip": ""
+                },
+                {
+                  "label": "前后句衔接",
+                  "points": 16,
+                  "max": 20,
+                  "paragraph": 3,
+                  "quote": "I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and blue paint",
+                  "tip": "保留主线，明确新话题和前文的联系"
+                },
+                {
+                  "label": "结尾回扣并可执行",
+                  "points": 20,
+                  "max": 30,
+                  "paragraph": 8,
+                  "quote": "Add a subtle low hum under the zoom cut to hide the squeak",
+                  "tip": "收尾给出和前文相关的动作、条件或结果"
+                }
+              ]
+            },
+            {
+              "id": "radio",
+              "label": "R · 弹幕与接话",
+              "weight": 6,
+              "score": 100,
+              "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 3 段只读、第 5 段有回应",
+              "tip": ""
+            },
+            {
+              "id": "swarm",
+              "label": "S · 动员与加码",
+              "weight": 7,
+              "score": 85,
+              "evidence": "估计 22/256（8.6%） · 有分工 · 未见加码",
+              "tip": ""
+            }
+          ],
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.4146341463414634,
+                0.2926829268292683,
+                0.1951219512195122,
+                0.0975609756097561
+              ],
+              "stream": [
+                0.4792746113989637,
+                0.25,
+                0.15414507772020725,
+                0.11658031088082901
+              ],
+              "course": [
+                0.46153846153846156,
+                0.3395604395604396,
+                0.17582417582417584,
+                0.023076923076923078
+              ],
+              "similarity": 91.1
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.32,
+                0.28,
+                0.36,
+                0.04
+              ],
+              "stream": [
+                0.4396039603960396,
+                0.3069306930693069,
+                0.16633663366336635,
+                0.08712871287128712
+              ],
+              "course": [
+                0.41312741312741313,
+                0.3841698841698842,
+                0.16602316602316602,
+                0.03667953667953668
+              ],
+              "similarity": 80.5
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 5.078125,
+              "stream": 8.754280821917808,
+              "course": 5.131793795194775,
+              "similarity": 86.4
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 3.90625,
+              "stream": 9.075342465753424,
+              "course": 5.435036155819921,
+              "similarity": 71.9
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 1.953125,
+              "stream": 4.045376712328767,
+              "course": 1.3762537905295078,
+              "similarity": 73.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 3.515625,
+              "stream": 5.565068493150685,
+              "course": 4.641940751108001,
+              "similarity": 81.8
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 12,
+              "stream": 13.663366336633663,
+              "course": 10.231660231660232,
+              "similarity": 92.8
+            }
+          ],
+          "flags": [],
+          "crew": {
+            "share": 0.0859375,
+            "amount": 22,
+            "estimated": true,
+            "passages": [
+              {
+                "paragraph": 7,
+                "text": "Somebody help out with that part, please. Ask a sound designer to suggest a frequency that masks the squeak on the zoom.",
+                "amount": 22
+              }
+            ],
+            "detached": [],
+            "zerg": false,
+            "explained": false
+          },
+          "references": {
+            "streamWords": 4672,
+            "windows": 7,
+            "clips": 40,
+            "courseWords": 4287,
+            "rally": {
+              "swarm": 292,
+              "zerg": 23,
+              "cook": 233
+            }
+          }
+        },
+        "daily": {
+          "score": 84,
+          "words": 200,
+          "samples": 12,
+          "referenceWords": 1245,
+          "detail": [
+            {
+              "key": "beat",
+              "label": "停顿长度",
+              "value": [
+                0.45454545454545453,
+                0.24242424242424243,
+                0.21212121212121213,
+                0.09090909090909091
+              ],
+              "reference": [
+                0.4833948339483395,
+                0.33948339483394835,
+                0.15129151291512916,
+                0.025830258302583026
+              ],
+              "similarity": 87.4
+            },
+            {
+              "key": "sentence",
+              "label": "句长分布",
+              "value": [
+                0.38095238095238093,
+                0.2857142857142857,
+                0.2857142857142857,
+                0.047619047619047616
+              ],
+              "reference": [
+                0.43243243243243246,
+                0.32432432432432434,
+                0.19594594594594594,
+                0.0472972972972973
+              ],
+              "similarity": 91
+            },
+            {
+              "key": "fillers",
+              "label": "口头禅",
+              "value": 6,
+              "reference": 4.096385542168675,
+              "similarity": 81.1
+            },
+            {
+              "key": "repetition",
+              "label": "短距复读",
+              "value": 5,
+              "reference": 5.943775100401607,
+              "similarity": 91.4
+            },
+            {
+              "key": "adjacent",
+              "label": "紧邻复读",
+              "value": 2.5,
+              "reference": 1.285140562248996,
+              "similarity": 67.9
+            },
+            {
+              "key": "links",
+              "label": "连词",
+              "value": 4.5,
+              "reference": 6.586345381526105,
+              "similarity": 81.2
+            },
+            {
+              "key": "questions",
+              "label": "问句",
+              "value": 9.523809523809524,
+              "reference": 7.4324324324324325,
+              "similarity": 87.7
+            }
+          ]
+        },
+        "entertainment": {
+          "version": 2,
+          "score": 70,
+          "words": 200,
+          "detail": [
+            {
+              "id": "variety",
+              "label": "碎嘴变化",
+              "points": 19,
+              "max": 25,
+              "reason": "口头词、短复读、重启",
+              "paragraph": 1,
+              "quote": "HOLY— okay, okay!"
+            },
+            {
+              "id": "timing",
+              "label": "节奏落差",
+              "points": 25,
+              "max": 25,
+              "reason": "出现重音或中断、局部长短句切换、两句内回稳、另一处再次变速",
+              "paragraph": 1,
+              "quote": "HOLY— okay, okay! … I wanna make a movie of my China trip, Macau only."
+            },
+            {
+              "id": "response",
+              "label": "临场反应",
+              "points": 13,
+              "max": 25,
+              "reason": "亲自比划或模仿、接住观众的具体说法",
+              "paragraph": 3,
+              "quote": "I go, look, LOOK— The camera jerks instead and the street sign blurs into an unreadable smear of red and bl…"
+            },
+            {
+              "id": "return",
+              "label": "前后回扣",
+              "points": 13,
+              "max": 25,
+              "reason": "隔句重提「squeak」，出现不同后果",
+              "paragraph": 8,
+              "quote": "I try to— I try to cover the mistake by zooming in on a random shoe, but the zoom ring squeaks loudly. … Add a subtle low hum under the zoom cut to hide the squeak."
+            }
+          ],
+          "coverage": {
+            "count": 3,
+            "counts": [
+              1,
+              4,
+              5
+            ],
+            "reason": "开头 1 · 中段 4 · 收尾 5，有效分布 3/3。"
+          },
+          "note": "开头 1 · 中段 4 · 收尾 5，有效分布 3/3。"
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "group": "总览",
+      "label": "xQc-Mark",
+      "max": 100,
+      "values": [
+        [
+          81.2,
+          89.9
+        ],
+        [
+          78.1,
+          82.1
+        ],
+        [
+          79.9,
+          90.7
+        ],
+        [
+          84,
+          86.5
+        ]
+      ]
+    },
+    {
+      "group": "总览",
+      "label": "Entertainment",
+      "max": 100,
+      "values": [
+        [
+          82,
+          88
+        ],
+        [
+          92,
+          66
+        ],
+        [
+          84,
+          94
+        ],
+        [
+          73,
+          70
+        ]
+      ]
+    },
+    {
+      "group": "总览",
+      "label": "日常开麦",
+      "max": 100,
+      "values": [
+        [
+          75.1,
+          75.1
+        ],
+        [
+          62.7,
+          62.7
+        ],
+        [
+          66.2,
+          66.2
+        ],
+        [
+          84,
+          84
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "直播语流 · 25%",
+      "max": 100,
+      "values": [
+        [
+          71.4,
+          71.4
+        ],
+        [
+          64.2,
+          64.2
+        ],
+        [
+          74.7,
+          74.7
+        ],
+        [
+          82.6,
+          82.6
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "J · 开麦与改口 · 9%",
+      "max": 100,
+      "values": [
+        [
+          83.6,
+          83.6
+        ],
+        [
+          81.7,
+          81.7
+        ],
+        [
+          85.1,
+          85.1
+        ],
+        [
+          88.8,
+          88.8
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "首轮提需求 · 11%",
+      "max": 100,
+      "values": [
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "原意与限制 · 10%",
+      "max": 100,
+      "values": [
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "U · 口吻与理解 · 6%",
+      "max": 100,
+      "values": [
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          88
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          73
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "I · 联想与展开 · 10%",
+      "max": 100,
+      "values": [
+        [
+          50,
+          100
+        ],
+        [
+          50,
+          65
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          50,
+          65
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "C · 场面与感受 · 7%",
+      "max": 100,
+      "values": [
+        [
+          45,
+          83
+        ],
+        [
+          85,
+          80
+        ],
+        [
+          75,
+          100
+        ],
+        [
+          60,
+          90
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "E · 构想到收束 · 9%",
+      "max": 100,
+      "values": [
+        [
+          85,
+          97
+        ],
+        [
+          53,
+          93
+        ],
+        [
+          49,
+          93
+        ],
+        [
+          80,
+          86
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "R · 弹幕与接话 · 6%",
+      "max": 100,
+      "values": [
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "group": "xQc-Mark · 权重保留",
+      "label": "S · 动员与加码 · 7%",
+      "max": 100,
+      "values": [
+        [
+          100,
+          100
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          85,
+          85
+        ]
+      ]
+    },
+    {
+      "group": "Entertainment · 独立",
+      "label": "碎嘴变化",
+      "max": 25,
+      "values": [
+        [
+          19,
+          25
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          19,
+          19
+        ]
+      ]
+    },
+    {
+      "group": "Entertainment · 独立",
+      "label": "节奏落差",
+      "max": 25,
+      "values": [
+        [
+          25,
+          19
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "group": "Entertainment · 独立",
+      "label": "临场反应",
+      "max": 25,
+      "values": [
+        [
+          13,
+          19
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    {
+      "group": "Entertainment · 独立",
+      "label": "前后回扣",
+      "max": 25,
+      "values": [
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          16,
+          13
+        ]
+      ]
+    },
+    {
+      "group": "Entertainment · 独立",
+      "label": "有效分布",
+      "max": 3,
+      "values": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "group": "I · 联想与展开",
+      "label": "新细节",
+      "max": 20,
+      "values": [
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "group": "I · 联想与展开",
+      "label": "细节引出用法",
+      "max": 30,
+      "values": [
+        [
+          15,
+          30
+        ],
+        [
+          15,
+          30
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          15,
+          30
+        ]
+      ]
+    },
+    {
+      "group": "I · 联想与展开",
+      "label": "用法带来后果",
+      "max": 30,
+      "values": [
+        [
+          15,
+          30
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "group": "I · 联想与展开",
+      "label": "后果引发新选择或反转",
+      "max": 20,
+      "values": [
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "group": "C · 场面与感受",
+      "label": "可感知的细节",
+      "max": 25,
+      "values": [
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "group": "C · 场面与感受",
+      "label": "位置或感官配合",
+      "max": 25,
+      "values": [
+        [
+          10,
+          25
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "group": "C · 场面与感受",
+      "label": "变化的时点与结果",
+      "max": 25,
+      "values": [
+        [
+          0,
+          25
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          15,
+          25
+        ],
+        [
+          0,
+          25
+        ]
+      ]
+    },
+    {
+      "group": "C · 场面与感受",
+      "label": "人实际感受到的变化",
+      "max": 25,
+      "values": [
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "group": "E · 构想到收束",
+      "label": "先说整体要求",
+      "max": 20,
+      "values": [
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "group": "E · 构想到收束",
+      "label": "细节推进到决定",
+      "max": 30,
+      "values": [
+        [
+          30,
+          30
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          30,
+          30
+        ]
+      ]
+    },
+    {
+      "group": "E · 构想到收束",
+      "label": "前后句衔接",
+      "max": 20,
+      "values": [
+        [
+          5,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "group": "E · 构想到收束",
+      "label": "结尾回扣并可执行",
+      "max": 30,
+      "values": [
+        [
+          30,
+          30
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          30,
+          20
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "停顿长度",
+      "max": 100,
+      "values": [
+        [
+          88.6,
+          88.6
+        ],
+        [
+          89.7,
+          89.7
+        ],
+        [
+          90.4,
+          90.4
+        ],
+        [
+          91.1,
+          91.1
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "句长分布",
+      "max": 100,
+      "values": [
+        [
+          80.7,
+          80.7
+        ],
+        [
+          72.7,
+          72.7
+        ],
+        [
+          69.6,
+          69.6
+        ],
+        [
+          80.5,
+          80.5
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "口头禅",
+      "max": 100,
+      "values": [
+        [
+          86.9,
+          86.9
+        ],
+        [
+          86.9,
+          86.9
+        ],
+        [
+          86.8,
+          86.8
+        ],
+        [
+          86.4,
+          86.4
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "短距复读",
+      "max": 100,
+      "values": [
+        [
+          35.9,
+          35.9
+        ],
+        [
+          66.1,
+          66.1
+        ],
+        [
+          60.1,
+          60.1
+        ],
+        [
+          71.9,
+          71.9
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "紧邻复读",
+      "max": 100,
+      "values": [
+        [
+          74.9,
+          74.9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          73.9,
+          73.9
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "连词",
+      "max": 100,
+      "values": [
+        [
+          45.7,
+          45.7
+        ],
+        [
+          57.6,
+          57.6
+        ],
+        [
+          82.6,
+          82.6
+        ],
+        [
+          81.8,
+          81.8
+        ]
+      ]
+    },
+    {
+      "group": "直播语流 · 相似度",
+      "label": "问句",
+      "max": 100,
+      "values": [
+        [
+          87,
+          87
+        ],
+        [
+          76.7,
+          76.7
+        ],
+        [
+          59.6,
+          59.6
+        ],
+        [
+          92.8,
+          92.8
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "停顿长度",
+      "max": 100,
+      "values": [
+        [
+          94.8,
+          94.8
+        ],
+        [
+          92.1,
+          92.1
+        ],
+        [
+          92.8,
+          92.8
+        ],
+        [
+          87.4,
+          87.4
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "句长分布",
+      "max": 100,
+      "values": [
+        [
+          74.8,
+          74.8
+        ],
+        [
+          76.9,
+          76.9
+        ],
+        [
+          76.2,
+          76.2
+        ],
+        [
+          91,
+          91
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "口头禅",
+      "max": 100,
+      "values": [
+        [
+          84.4,
+          84.4
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          71.6,
+          71.6
+        ],
+        [
+          81.1,
+          81.1
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "短距复读",
+      "max": 100,
+      "values": [
+        [
+          47.8,
+          47.8
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          76.4,
+          76.4
+        ],
+        [
+          91.4,
+          91.4
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "紧邻复读",
+      "max": 100,
+      "values": [
+        [
+          81.5,
+          81.5
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          51.8,
+          51.8
+        ],
+        [
+          67.9,
+          67.9
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "连词",
+      "max": 100,
+      "values": [
+        [
+          59.7,
+          59.7
+        ],
+        [
+          66.8,
+          66.8
+        ],
+        [
+          94.5,
+          94.5
+        ],
+        [
+          81.2,
+          81.2
+        ]
+      ]
+    },
+    {
+      "group": "日常开麦 · 相似度",
+      "label": "问句",
+      "max": 100,
+      "values": [
+        [
+          82.9,
+          82.9
+        ],
+        [
+          50.1,
+          50.1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          87.7,
+          87.7
+        ]
+      ]
+    }
+  ]
+}

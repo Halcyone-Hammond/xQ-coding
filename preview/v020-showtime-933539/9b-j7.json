@@ -1,0 +1,480 @@
+{
+  "version": "0.20",
+  "source": "LocalModel · llama.cpp · web COOK",
+  "recipe": "MC3-7.4.7.6.8.5.4-EN-DUCK-TIBO-933539",
+  "brief": "I wanna make a movie of my China trip, Macau only.",
+  "levels": {
+    "J": 7,
+    "U": 4,
+    "I": 7,
+    "C": 6,
+    "E": 8,
+    "R": 5,
+    "S": 4
+  },
+  "seed": 933539,
+  "model": "deepseek-v4-pro-qwen35-9b-heretic",
+  "file": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.i1-Q5_K_M.gguf",
+  "elapsedMs": 19593,
+  "status": 200,
+  "calls": 1,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 1058,
+    "total_tokens": 1275,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "indexSha256": "8e6cc0834dde71c968e30ad494cfb48e1de148f8fa4240885c25ae09ef00b438",
+  "requestSha256": "fdb715f0e168f00a597d887932bd267a05850b712e5cf7fb6dec22eec4eca8fb",
+  "content": "{\n  \"speech\": \"I wanna make a movie of my China trip, Macau only.\",\n  \"situation\": \"I tap the camera lens but the screen goes black from my finger.\",\n  \"guess\": \"I think my reflection is the problem.\",\n  \"reveal\": \"the wide-angle lens distorts my nose instead.\",\n  \"blurt\": \"it's just a weird optical effect.\",\n  \"backseater1\": \"stop holding the camera that way.\",\n  \"reaction\": \"cut to black right when the nose gets huge.\",\n  \"heckler1\": \"that was actually a bad angle.\",\n  \"replyToHeckler1\": \"I know, I just liked the joke.\",\n  \"turn\": \"I try to hide the lens but it blurs the street sign.\",\n  \"keyword\": \"nose\",\n  \"more\": \"ask a rigging guy for a soft cloth.\",\n  \"callback\": \"fix the nose distortion by cutting on the blur.\"\n}",
+  "notice": "",
+  "text": "You know what I wanna do? I wanna make a movie of my China trip, Macau only.\n\nSo I tap the camera lens, like, the camera lens but the screen goes black from my finger. I hover over play. Free win, right? I think my reflection is the problem. the wide-angle lens distorts my nose instead. My own clip just took my points. Like, that right there? Showstopping. I see this in chat, “stop holding the camera that way.”\n\ncut to black right when the nose gets huge. Right there. Wait, I said “there” too late.\n\nChat, “that was actually a bad angle.” What do you mean?! I know, I just liked the joke.\n\nI’m saying, like… I try to hide the lens but it blurs the street sign.\n\nYou guys, pair up on this part.\n\nfix the nose distortion by cutting on the blur.",
+  "mark": {
+    "version": 4,
+    "score": 78.1,
+    "base": 78.1,
+    "ceiling": 100,
+    "weight": 100,
+    "total": 145,
+    "english": true,
+    "short": false,
+    "rows": [
+      {
+        "id": "cadence",
+        "label": "直播语流",
+        "weight": 25,
+        "score": 64.2,
+        "evidence": "直播 63.2，课程 65.3。两组等权。",
+        "tip": "优先看相似度最低的两项，保留自然断句。"
+      },
+      {
+        "id": "voice",
+        "label": "J · 开麦与改口",
+        "weight": 9,
+        "score": 81.7,
+        "evidence": "除去动员和观众引语，口头词 10 次，复读 5 单位，停顿或改口 1 次。",
+        "tip": "在不同动作上自然抢话或改口，减少整句复述。"
+      },
+      {
+        "id": "first",
+        "label": "首轮提需求",
+        "weight": 11,
+        "score": 100,
+        "evidence": "开场有请求 · 第一人称",
+        "tip": ""
+      },
+      {
+        "id": "intent",
+        "label": "原意与限制",
+        "weight": 10,
+        "score": 100,
+        "evidence": "归一化后保留 3/3 个主题词，仅澳门已保留，China 为行程背景，待核对限制 0 项。",
+        "tip": ""
+      },
+      {
+        "id": "expertise",
+        "label": "U · 表达深度",
+        "weight": 6,
+        "score": 100,
+        "evidence": "U4 · 0 类术语，未见比较或检验词。",
+        "tip": ""
+      },
+      {
+        "id": "idea",
+        "label": "I · 联想与展开",
+        "weight": 10,
+        "score": 50,
+        "evidence": "新细节 20/20（第 2 段） · 细节引出用法 15/30（第 3 段） · 用法带来后果 15/30（第 3 段） · 后果引发新选择或反转 0/20",
+        "tip": "让刚才的结果改变下一步或抖出包袱",
+        "checks": [
+          {
+            "label": "新细节",
+            "points": 20,
+            "max": 20,
+            "paragraph": 2,
+            "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+            "tip": ""
+          },
+          {
+            "label": "细节引出用法",
+            "points": 15,
+            "max": 30,
+            "paragraph": 3,
+            "quote": "cut to black right when the nose gets huge",
+            "tip": "让前面那个具体东西触发决定"
+          },
+          {
+            "label": "用法带来后果",
+            "points": 15,
+            "max": 30,
+            "paragraph": 3,
+            "quote": "cut to black right when the nose gets huge",
+            "tip": "再试一次，让后果落到具体动作上"
+          },
+          {
+            "label": "后果引发新选择或反转",
+            "points": 0,
+            "max": 20,
+            "paragraph": null,
+            "quote": "",
+            "tip": "让刚才的结果改变下一步或抖出包袱"
+          }
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "C · 场面与感受",
+        "weight": 7,
+        "score": 85,
+        "evidence": "可感知的细节 25/25（第 2 段） · 位置或感官配合 25/25（第 3 段） · 变化的时点与结果 25/25（第 3 段） · 人实际感受到的变化 10/25（第 2 段）",
+        "tip": "",
+        "checks": [
+          {
+            "label": "可感知的细节",
+            "points": 25,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+            "tip": ""
+          },
+          {
+            "label": "位置或感官配合",
+            "points": 25,
+            "max": 25,
+            "paragraph": 3,
+            "quote": "cut to black right when the nose gets huge",
+            "tip": ""
+          },
+          {
+            "label": "变化的时点与结果",
+            "points": 25,
+            "max": 25,
+            "paragraph": 3,
+            "quote": "cut to black right when the nose gets huge",
+            "tip": ""
+          },
+          {
+            "label": "人实际感受到的变化",
+            "points": 10,
+            "max": 25,
+            "paragraph": 2,
+            "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger",
+            "tip": "让人听到、误会或发现某件事"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "E · 构想到收束",
+        "weight": 9,
+        "score": 53,
+        "evidence": "先说整体要求 20/20（第 1 段） · 细节推进到决定 20/30（第 3 段） · 前后句衔接 3/20（第 7 段） · 结尾回扣并可执行 10/30（第 7 段）",
+        "tip": "收尾给出能照做的动作、条件或结果",
+        "checks": [
+          {
+            "label": "先说整体要求",
+            "points": 20,
+            "max": 20,
+            "paragraph": 1,
+            "quote": "You know what I wanna do",
+            "tip": ""
+          },
+          {
+            "label": "细节推进到决定",
+            "points": 20,
+            "max": 30,
+            "paragraph": 3,
+            "quote": "cut to black right when the nose gets huge",
+            "tip": "让具体观察带出下一步要求"
+          },
+          {
+            "label": "前后句衔接",
+            "points": 3,
+            "max": 20,
+            "paragraph": 7,
+            "quote": "fix the nose distortion by cutting on the blur",
+            "tip": "让相邻的实质内容共享对象或有明确因果"
+          },
+          {
+            "label": "结尾回扣并可执行",
+            "points": 10,
+            "max": 30,
+            "paragraph": 7,
+            "quote": "fix the nose distortion by cutting on the blur",
+            "tip": "收尾给出能照做的动作、条件或结果"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "label": "R · 弹幕与接话",
+        "weight": 6,
+        "score": 100,
+        "evidence": "含弹幕线索 2 段，2 处引语，1 次接话。第 2 段只读、第 4 段有回应",
+        "tip": ""
+      },
+      {
+        "id": "swarm",
+        "label": "S · 动员与加码",
+        "weight": 7,
+        "score": 85,
+        "evidence": "估计 7/145（4.8%） · 有分工 · 未见加码",
+        "tip": ""
+      }
+    ],
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.4375,
+          0.375,
+          0.1875,
+          0
+        ],
+        "stream": [
+          0.4792746113989637,
+          0.25,
+          0.15414507772020725,
+          0.11658031088082901
+        ],
+        "course": [
+          0.46153846153846156,
+          0.3395604395604396,
+          0.17582417582417584,
+          0.023076923076923078
+        ],
+        "similarity": 89.7
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.3333333333333333,
+          0.6190476190476191,
+          0.047619047619047616,
+          0
+        ],
+        "stream": [
+          0.4396039603960396,
+          0.3069306930693069,
+          0.16633663366336635,
+          0.08712871287128712
+        ],
+        "course": [
+          0.41312741312741313,
+          0.3841698841698842,
+          0.16602316602316602,
+          0.03667953667953668
+        ],
+        "similarity": 72.7
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 8.219178082191782,
+        "stream": 8.754280821917808,
+        "course": 5.131793795194775,
+        "similarity": 86.9
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 3.4246575342465753,
+        "stream": 9.075342465753424,
+        "course": 5.435036155819921,
+        "similarity": 66.1
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0,
+        "stream": 4.045376712328767,
+        "course": 1.3762537905295078,
+        "similarity": 0
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 2.0547945205479454,
+        "stream": 5.565068493150685,
+        "course": 4.641940751108001,
+        "similarity": 57.6
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 19.047619047619047,
+        "stream": 13.663366336633663,
+        "course": 10.231660231660232,
+        "similarity": 76.7
+      }
+    ],
+    "flags": [],
+    "crew": {
+      "share": 0.04827586206896552,
+      "amount": 7,
+      "estimated": true,
+      "passages": [
+        {
+          "paragraph": 6,
+          "text": "You guys, pair up on this part.",
+          "amount": 7
+        }
+      ],
+      "detached": [],
+      "zerg": false,
+      "explained": false
+    },
+    "references": {
+      "streamWords": 4672,
+      "windows": 7,
+      "clips": 40,
+      "courseWords": 4287,
+      "rally": {
+        "swarm": 292,
+        "zerg": 23,
+        "cook": 233
+      }
+    }
+  },
+  "daily": {
+    "score": 62.7,
+    "words": 121,
+    "samples": 12,
+    "referenceWords": 1245,
+    "detail": [
+      {
+        "key": "beat",
+        "label": "停顿长度",
+        "value": [
+          0.46153846153846156,
+          0.3076923076923077,
+          0.23076923076923078,
+          0
+        ],
+        "reference": [
+          0.4833948339483395,
+          0.33948339483394835,
+          0.15129151291512916,
+          0.025830258302583026
+        ],
+        "similarity": 92.1
+      },
+      {
+        "key": "sentence",
+        "label": "句长分布",
+        "value": [
+          0.3888888888888889,
+          0.5555555555555556,
+          0.05555555555555555,
+          0
+        ],
+        "reference": [
+          0.43243243243243246,
+          0.32432432432432434,
+          0.19594594594594594,
+          0.0472972972972973
+        ],
+        "similarity": 76.9
+      },
+      {
+        "key": "fillers",
+        "label": "口头禅",
+        "value": 7.43801652892562,
+        "reference": 4.096385542168675,
+        "similarity": 71
+      },
+      {
+        "key": "repetition",
+        "label": "短距复读",
+        "value": 4.132231404958677,
+        "reference": 5.943775100401607,
+        "similarity": 82
+      },
+      {
+        "key": "adjacent",
+        "label": "紧邻复读",
+        "value": 0,
+        "reference": 1.285140562248996,
+        "similarity": 0
+      },
+      {
+        "key": "links",
+        "label": "连词",
+        "value": 3.3057851239669422,
+        "reference": 6.586345381526105,
+        "similarity": 66.8
+      },
+      {
+        "key": "questions",
+        "label": "问句",
+        "value": 22.22222222222222,
+        "reference": 7.4324324324324325,
+        "similarity": 50.1
+      }
+    ]
+  },
+  "entertainment": {
+    "score": 92,
+    "words": 121,
+    "detail": [
+      {
+        "id": "variety",
+        "label": "碎嘴变化",
+        "points": 19,
+        "max": 25,
+        "reason": "口头词、短复读、重启",
+        "paragraph": 2,
+        "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger."
+      },
+      {
+        "id": "timing",
+        "label": "节奏落差",
+        "points": 25,
+        "max": 25,
+        "reason": "突然加重或停顿、相邻长短句切换、重新说完整句",
+        "paragraph": 2,
+        "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I hover over play."
+      },
+      {
+        "id": "response",
+        "label": "临场反应",
+        "points": 23,
+        "max": 25,
+        "reason": "追问或惊讶、回应观众、自我转念",
+        "paragraph": 4,
+        "quote": "What do you mean?!"
+      },
+      {
+        "id": "return",
+        "label": "前后回扣",
+        "points": 25,
+        "max": 25,
+        "reason": "隔句重提「len」附近的内容，回来时有转念、呼应或重音",
+        "paragraph": 5,
+        "quote": "So I tap the camera lens, like, the camera lens but the screen goes black from my finger. … I’m saying, like… I try to hide the lens but it blurs the street sign."
+      }
+    ],
+    "coverage": {
+      "count": 3,
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "reason": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+    },
+    "note": "开头 1 · 中段 2 · 收尾 3，有效分布 3/3。"
+  },
+  "offlineIdentical": false,
+  "badge": "deepseek-v4-pro-qwen35-9b-heretic",
+  "uiScores": [
+    "78.1",
+    "62.7",
+    "92"
+  ]
+}

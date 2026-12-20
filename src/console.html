@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'self' https://opencode.ai http://127.0.0.1:11434 http://127.0.0.1:1234 http://127.0.0.1:18086; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>MAX COOKING · xQc 神谕 · J.U.I.C.E.R.S. v0.20.1</title>
+  <style>/* console.css */</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprites" aria-hidden="true">
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h10a6 6 0 0 1 6 6v2"/></symbol>
+  <symbol id="shuffle" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M7.4 7.4h.2m8.8 0h.2m-9.2 9.2h.2m8.8 0h.2M12 12h.1"/></symbol>
+  <symbol id="recipe" viewBox="0 0 24 24"><path d="M3 6h3m4 0h11M3 12h11m4 0h3M3 18h5m4 0h9"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+  <symbol id="edit" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5L9 20l-6 1ZM14 5l5 5"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol>
+</svg>
+
+<main class="console">
+  <h1 class="sr">MAX COOKING · xQc 风味 Prompt 翻译器</h1>
+  <section class="video" aria-label="JUICERS 人格电视">
+    <div class="live">
+      <img id="portrait" class="art" alt="">
+      <button id="openPersonas" aria-haspopup="dialog" aria-controls="personaDialog">
+        <span><small>人格图鉴 ›</small><b id="personaCurrent"></b></span>
+      </button>
+      <div class="screen-id"><span id="trigger"></span><span id="static" hidden> · ● STATIC</span></div>
+      <div class="caption">
+        <div id="affixes"></div>
+        <h2 id="title" aria-live="polite"></h2>
+        <div id="quip"></div>
+      </div>
+    </div>
+    <div class="channels" id="channels"></div>
+    <div class="ticker">
+      <label for="prompt">INPUT &gt;</label>
+      <textarea rows="1" maxlength="12000" id="prompt" spellcheck="false" placeholder="在这里输入你的想法…" aria-label="原始简报，中英文均可"></textarea>
+      <button id="openBrief" title="展开简报，设置不可改项"><svg><use href="#edit"/></svg> 简报</button>
+    </div>
+  </section>
+  <section class="deck" aria-label="J.U.I.C.E.R.S. 控制台">
+    <div id="strips"></div>
+    <div class="switches">
+      <button id="cook" title="生成一条 prompt（Ctrl + Enter）" aria-label="COOK 生成"><strong>COOK</strong></button>
+      <button id="rage" aria-pressed="true" aria-keyshortcuts="Q" title="Q · 脏口过滤。CLEAN 去掉粗口语气，PRIMAL RAGE 用 DUCKING 代替强粗口。">
+        <span class="guard" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="rage-glasses">
+            <g class="tidy" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round">
+              <path d="M4 26h23l-2 15-4 3H11l-4-4Zm33 0h23l-3 14-4 4H43l-4-3ZM27 30q5-4 10 0M5 26l6-12h6m42 12-6-12h-6"/>
+              <path stroke-width="2.4" d="m12 35 5-5m27 5 5-5"/>
+            </g>
+            <g class="crushed" fill="none" stroke="currentColor" stroke-linejoin="round">
+              <path stroke-width="4.5" d="M5 18 17 8l5 3m35 19L48 8h-6M24 35l6-9 5 14 4-4"/>
+              <path stroke-width="5.5" d="M4 17 27 26 20 41l-6 1-9-7Zm31 18 24-6-1 16-5 5-11-1Z"/>
+              <path class="fractures" d="m14 22 3 7-6 1 4 9m34-6-3 6 7 1-6 8M7 45l-3 4m18 0-2 7m17-3 3 5"/>
+              <path class="spark" d="M39 4 24 19l7 1-6 13 18-18-8 1Z"/>
+            </g>
+          </svg>
+        </span>
+        <span class="rage-readout"><span><kbd>Q</kbd><small>脏口过滤</small><i class="lamp"></i></span><b id="rageName"></b></span>
+      </button>
+    </div>
+  </section>
+  <button id="openAI" aria-label="切换模型与生成设置">
+    <i></i><b id="routeName">OFFLINE</b><span id="routeModel">离线词库</span>
+    <small id="routeCost"></small><strong>切换模型 <svg><use href="#recipe"/></svg></strong>
+  </button>
+  <section class="utility" aria-label="配方设置">
+    <div class="cluster modes">
+      <div class="group" id="mode">
+        <button data-mode="tibo-reset" title="七项自由调节，最高 70 点">Tibo Reset</button>
+        <button data-mode="civilian" title="自选挑战，总和最多 40 点">Seedance Mode</button>
+      </div>
+      <b id="points"></b>
+    </div>
+    <div class="cluster">
+      <span class="field-label">输出</span>
+      <div id="language" class="group">
+        <button data-language="EN" title="英文输出">EN</button>
+        <button data-language="ZH" title="中文输出">中文</button>
+      </div>
+    </div>
+    <div class="cluster seed">
+      <button id="seedMode" aria-label="固定种子" aria-pressed="false">随机</button>
+      <input id="seed" inputmode="numeric" maxlength="9" aria-label="种子">
+      <button class="icon" data-act="random" title="抽一个新种子并固定" aria-label="换种子"><svg><use href="#shuffle"/></svg></button>
+    </div>
+    <div class="cluster shortcuts">
+      <button data-act="undo" title="撤销"><svg><use href="#undo"/></svg><span>撤销</span></button>
+      <button id="openRecipe"><svg><use href="#recipe"/></svg> 配方</button>
+      <button id="help" aria-label="操作指南" title="操作指南">?</button>
+    </div>
+  </section>
+  <button id="lastDraft" hidden>查看上次输出</button>
+  <div id="limit" hidden role="alert"></div>
+</main>
+
+<dialog id="personaDialog" aria-labelledby="personaHeading">
+  <header>
+    <h2 id="personaHeading">人格图鉴</h2><span id="personaNumber"></span>
+    <button class="icon" data-close aria-label="关闭人格图鉴"><svg><use href="#close"/></svg></button>
+  </header>
+  <div class="body">
+    <section id="personaCard" aria-labelledby="personaName">
+      <div class="personaScreen"><img id="personaImage" alt=""></div>
+      <div class="personaHeading" aria-live="polite" aria-atomic="true">
+        <small id="personaBand"></small>
+        <h3 id="personaName"></h3>
+        <b id="personaTitle" lang="en"></b>
+      </div>
+      <p id="personaDescription"></p>
+      <p id="personaLine" lang="en"></p>
+      <div id="personaLevels" aria-label="代表配方" role="group"></div>
+    </section>
+    <div id="personaPicker">
+      <div id="personaBands" role="group" aria-label="选择能量档"></div>
+      <div id="personaChoices" role="radiogroup" aria-label="预览人格" aria-describedby="personaHelp"></div>
+      <p id="personaHelp"><span>●</span> 当前匹配　点头像或用方向键预览</p>
+    </div>
+  </div>
+  <footer>
+    <button id="personaShuffle" title="随机预览，不会改变种子"><svg><use href="#shuffle"/></svg> 换一张</button>
+    <span id="personaNote" role="status"></span>
+    <button id="personaApply" class="primary" aria-describedby="personaNote">套用七项</button>
+  </footer>
+</dialog>
+<dialog id="aiDialog">
+  <header><h2>生成设置</h2><button id="openDebug">调试台</button><button class="icon" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <p class="note" id="connection"></p>
+    <p class="note" id="llamaHelp" hidden>双击本体目录的 LocalModel.cmd，或把 GGUF 拖到它上面。也可以双击 OpenCode.cmd，再从网页选择模型文件。<a id="localPage" target="_blank" rel="noopener noreferrer">打开已启动的本机页 ↗</a></p>
+    <button id="stopModel" hidden>停止本机服务并释放内存</button>
+    <div id="aiForm" class="stack">
+      <label>服务<select id="provider"><option value="models">OpenCode</option><option value="go">OpenCode Go · 编程任务</option><option value="llama">本机 llama.cpp · GGUF</option><option value="ollama">本机 Ollama · 11434</option><option value="studio">本机 LM Studio · 1234</option></select></label>
+      <label id="ggufRow" hidden>本机文件 · models<select id="gguf"></select></label>
+      <div id="credentials">
+        <div class="row">
+          <label class="stretch">API Key<input type="password" id="apiKey" maxlength="4096" spellcheck="false" autocomplete="off" placeholder="输入密钥"></label>
+          <button id="saveKey" disabled>保存密钥</button>
+          <button id="forgetKey" disabled>清空</button>
+        </div>
+        <p id="keyInfo" class="note" role="status"></p>
+      </div>
+      <div class="row">
+        <label class="stretch">模型 ID<input type="text" spellcheck="false" id="modelId" list="catalog" value="kimi-k3" maxlength="160" autocomplete="off"></label>
+        <datalist id="catalog"></datalist>
+        <button id="listModels">读取模型</button>
+      </div>
+      <label id="goBudgetRow" hidden>单次输出上限（含推理）<select id="goBudget"><option value="4800">4,800 · 默认</option><option value="8192">8,192 · 用量可能增加</option><option value="12288">12,288 · 用量可能增加</option></select></label>
+      <label>风格参考（可选）<textarea id="styleNotes" rows="2" maxlength="2400" placeholder="贴一小段你喜欢的对话，或写下断句、改口和动员的偏好。"></textarea></label>
+      <p class="note" id="cost"></p>
+    </div>
+    <p id="aiStatus" role="status"></p>
+  </div>
+  <footer>
+    <button id="offline">切换到离线</button>
+    <button id="cancelAI" hidden>取消请求</button>
+    <button id="applyModel">使用此模型</button>
+    <button id="analyze" class="primary">COOK</button>
+  </footer>
+</dialog>
+<dialog id="debugDialog" aria-labelledby="debugTitle">
+  <header><h2 id="debugTitle">调试台</h2><button id="openMark">xQc-Mark</button><button class="icon" data-close aria-label="关闭调试台"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <p id="debugStatus"></p>
+    <p id="replyStats" class="note" hidden></p>
+    <div id="outbound">
+      <b>当前配方</b><p id="toModel"></p>
+      <pre id="aiBrief"></pre>
+      <details><summary>查看完整请求正文</summary><pre id="wire"></pre></details>
+    </div>
+  </div>
+</dialog>
+<dialog id="markDialog" aria-labelledby="markTitle">
+  <header><h2 id="markTitle">xQc-Mark</h2><span>LOCAL / 05</span><button class="icon" data-close aria-label="关闭评分"><svg><use href="#close"/></svg></button></header>
+  <div class="body" id="markBody">
+    <details id="markInput">
+      <summary>待评正文与原始简报</summary>
+      <label>原始简报（可选）<textarea id="markBrief" rows="2" placeholder="填写后可检查原意与限制"></textarea></label>
+      <label>Prompt<textarea id="markText" rows="6" maxlength="160000" placeholder="在此粘贴任意 Prompt，或载入已有成稿"></textarea></label>
+      <label class="markOptions"><input type="checkbox" id="markRecipe">参考当前配方及不可改项 <span id="markLevels"></span></label>
+      <div class="row"><button id="loadMark">载入当前成稿</button><button id="clearMark">清空待评内容</button></div>
+    </details>
+    <p role="status" id="markStatus"></p>
+    <div id="markReport" hidden>
+      <section id="markHero"><div><strong id="markScore"></strong><small> / 100</small></div><div><b>Prompting 符合度</b><p id="markBasis"></p><span id="markContext"></span></div></section>
+      <details id="markDaily" hidden>
+        <summary><strong id="dailyScore"></strong> 日常开麦 · 主讲语流 <small id="dailyWords"></small></summary>
+        <p id="dailyAbout"></p><div id="dailyTable"></div>
+      </details>
+      <details id="markFun" hidden>
+        <summary><strong id="funScore"></strong> Entertainment 2 · 节目效果 <small>不计入总分</small></summary>
+        <p id="funAbout"></p>
+        <div id="funRows"></div>
+      </details>
+      <div id="markIssues"></div>
+      <div id="markRows"></div>
+      <details id="markOrders"><summary>哪些句子计入了 Swarm</summary><div id="markPassages"></div></details>
+      <details id="markStats"><summary>七项语流指标与参考值</summary><div id="markTable"></div></details>
+      <details id="markInfo"><summary>计分方法与语料边界</summary>
+        <p>本机计算。直播 7 段共 4,672 词，课程 40 段共 4,287 词。每个语流指标分别对照两组字幕，再取平均。其他项按正文中的语言线索和创作规则估算。权重在分项中显示，跳过的项目不进入分母。</p>
+        <p>出现大量重复、接单方回答、原意丢失或疑似验收时，分别限制在 39、45、65、75 分以内。上限与权重是本项目的设计选择。外部文本的动员占比与插话次数为估计值。</p>
+        <p>作品名和续作编号先对照别名。所有稿件按相同的分队、派工、接续和加码线索估算 Swarm。可展开查看计入的原句。Zerg 需要说清是什么意思。</p>
+        <p>U 对照简报和目标档位，区分主动堆术语和按要求使用。I、C、E 只看主讲的提案。每项有四条依据，可展开查看得分和对应原句。相邻句的对象和因果由词面推断，隐含关联可能漏算。日常开麦只衡量主讲语流。Entertainment 独立观察表演手法，不参与十项加权。</p>
+        <p>遮住标题还能认出题材吗？刚才看见的细节能引出这个点子吗？弹幕的反驳接住那句话了吗？这些仍要自己判断。</p>
+      </details>
+    </div>
+  </div>
+  <footer><span>离线 · 不调用模型</span><button id="runMark" class="primary">评分</button></footer>
+</dialog>
+<dialog id="briefDialog">
+  <header><h2>创作简报</h2><span>BRIEF</span><button class="icon" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <label>原始想法<textarea id="longText" maxlength="12000" rows="5" placeholder="写下目标、细节，或你想让 AI 回答的问题…" autofocus></textarea></label>
+    <div class="row examples"><span>试用示例</span><button data-example="0">走廊里的影子</button><button data-example="1">只换灯光</button><button data-example="2">Debug</button><button data-example="3">词汇生成器</button><button data-example="4">Meshy</button><button data-example="5">可颂</button><button data-example="6">稀有宝箱</button><button data-example="7">续播</button><button data-example="8">冲刺手感</button><button data-example="9">澳门旅行片</button><button data-example="10">单键赛车</button><button data-example="11">洗衣房惊魂</button><button data-example="12">名贵茶杯</button><button data-example="13">天气应用</button><button data-example="14">健忘录音机</button></div>
+    <div class="row examples" id="richBriefs"><span>完整示例 · 试试纯 xQcify</span></div>
+    <label>不可改项<textarea id="fixed" maxlength="2000" rows="2" placeholder="例如 保留原有构图，不增加角色"></textarea></label>
+    <p class="note" id="changeNote"></p>
+  </div>
+  <footer><button data-close>取消</button><button class="primary" id="applyBrief">应用简报</button></footer>
+</dialog>
+
+<dialog id="recipeDialog">
+  <header><h2>调音配方</h2><span>J.U.I.C.E.R.S.</span><button class="icon" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <button id="dailyPreset" type="button"><b>日常 xQc</b><span id="dailyLevels"></span><small>J7 · 边比划边想，偶尔连自己都吐槽。41 点，选用时切到 Tibo Reset。保留种子和当前模型。</small></button>
+    <button id="voicePreset" type="button"><b>纯 xQcify</b><span id="voiceLevels"></span><small>U1 凭感觉说，S7 一起上。词库加口气和动员，模型参与 0%。想单人说就调 S1。</small></button>
+    <div class="row" id="presets">
+      <button data-preset="default"><svg><use href="#reset"/></svg> 默认参数</button>
+      <button data-preset="king">Team Captain</button>
+      <button data-preset="rush">881801 · v0.13</button>
+      <button data-preset="report" title="三骰全中 · 特殊事件">★ 反向举报</button>
+      <button data-preset="demo">走廊配方</button>
+      <button data-preset="max">全 10</button>
+    </div>
+    <div id="current"></div>
+    <div class="row"><button id="copyCode"><svg><use href="#copy"/></svg> 复制短码</button><button id="saveProject"><svg><use href="#save"/></svg> 导出完整项目</button></div>
+    <p class="note">短码只含参数。「复制设置」另附生成时的模型名，导入时保留当前模型。完整项目还包含简报、不可改项、正文与锁段。项目仅保存在你下载的文件中。</p>
+    <hr>
+    <label>导入短码或 JSON<textarea id="importText" rows="3" placeholder="MC3-7.4.5.6.6.5.4-EN-DUCK-TIBO-508"></textarea></label>
+    <div class="row"><button id="browse">选择项目文件</button><input type="file" hidden id="projectFile" accept=".json,application/json"><button id="preview">预览导入</button></div>
+    <div id="previewData" role="status"></div>
+  </div>
+  <footer><button data-close>返回</button><button id="import" class="primary" disabled>确认导入</button></footer>
+</dialog>
+
+<dialog id="cooking" aria-labelledby="phase">
+  <canvas id="steam" aria-hidden="true"></canvas>
+  <div class="heatScreen">
+    <div class="meters" aria-hidden="true"></div>
+    <h2 id="phase" role="status">COOKING</h2>
+  <div id="ovenModel"></div>
+    <div class="serial"><span id="elapsed"></span><button id="abortCook">取消生成</button></div>
+  </div>
+</dialog>
+<dialog id="result" aria-labelledby="resultHeading">
+  <div class="heavens" aria-hidden="true"><i></i></div>
+  <div class="decree">
+    <div class="cherub left" aria-hidden="true"></div><div class="cherub right" aria-hidden="true"></div>
+    <i class="rod north" aria-hidden="true"></i>
+    <section class="vellum">
+    <div class="divine" aria-hidden="true"><span>✦</span> MAX COOKING <span>✦</span></div>
+  <header><h2 id="resultHeading">OUTPUT</h2><span id="resultBadge"></span><button class="icon" data-close aria-label="返回控制台"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <textarea id="output" aria-label="可编辑的提示词正文" maxlength="160000" spellcheck="false"></textarea>
+    <p class="note" id="outputNotice" role="status"></p>
+    <div class="row" id="editTools">
+      <button id="lockPara" aria-pressed="false"><svg><use href="#lock"/></svg><span>锁定本段</span></button>
+      <div id="locked" class="row"></div>
+      <button data-act="undo" title="撤销" aria-label="撤销"><svg><use href="#undo"/></svg></button>
+      <button data-act="random"><svg><use href="#shuffle"/></svg> 重抽</button>
+      <button id="remix" hidden title="保留这次内容，只换碎嘴，不再请求模型">换碎嘴</button>
+      <button id="qResult" title="脏口过滤 · CLEAN 去掉粗口语气，PRIMAL RAGE 使用 DUCKING"></button>
+      <button id="resultMark" aria-label="用 xQc-Mark 评分">xQc-Mark</button>
+      <button id="useDemo" hidden>载入示例</button>
+    </div>
+  </div>
+  <footer>
+    <button id="regenerate">重新生成</button>
+    <button id="copySettings" title="复制生成这份神谕时的七项推子、语言、Q、模式、种子和模型名，可在配方中导入"><svg><use href="#recipe"/></svg> 复制设置</button>
+    <button id="saveText"><svg><use href="#save"/></svg> 下载 TXT</button>
+    <button class="primary" id="copyText"><svg><use href="#copy"/></svg> 复制正文</button>
+  </footer>
+    </section>
+    <i class="rod south" aria-hidden="true"></i>
+  </div>
+</dialog>
+
+<dialog id="guide">
+  <header><h2>操作指南</h2><span>MAX COOKING</span><button class="icon" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack">
+    <p>在 INPUT 输入想法，点「简报」补充不可改项或选一条例子。按 COOK 或 Ctrl + Enter 出一条稿。留空可试用走廊示例。</p>
+    <p>主电视显示当前推子匹配的人格。点小电视可切换配方，打开「人格图鉴」可预览 32 种人格和原创示例台词。点「套用七项」只调推子，保留原稿、种子和模型。按 COOK 后生成。</p>
+    <p>「配方 → 纯 xQcify」默认 U1、S7。R1 且 S1–7 时，I1 只用本地词库加口气和动员。S1 关闭动员。I2–4 可让模型只挑重音。I5 起可以构思，打开弹幕或 S8–10 转为常规生成。</p>
+    <div id="guideList"></div>
+    <p>点推子标题看说明，上下拖动、点刻度或用方向键调节。按 Q 切换脏口过滤。CLEAN 去掉粗口语气，PRIMAL RAGE 用 DUCKING 代替强粗口。Tibo Reset 可调至 70 点，Seedance Mode 最多 40 点。</p>
+    <p>EN 和中文切换输出语言。词库能译的整句按语境表达，没把握的原句会保留并提示。人名、数字、代码和指定引语优先保留。动员只写进提示词，额外插话为虚构。</p>
+    <p>正文可直接编辑，空行分段。把光标放到要保留的段落再锁定，重抽时只替换未锁段落。按「配方」导出项目后，下次可导入继续编辑。</p>
+    <p>在「切换模型」中选择离线、本机或云端。COOK、Ctrl + Enter 和重新生成都会直接使用显示的模型，云端可能收费。按 Esc 可取消等待。调试台显示请求、骰点、返回状态、推理用量和正文长度。点成稿工具栏或调试台里的 xQc-Mark 可以离线评分。</p>
+    <p>种子默认「随机」，每次 COOK 或重新生成都会换一个，出稿后显示实际用的数字。点「随机」可固定，点「固定」恢复随机。手填数字、点骰子或导入配方会固定。换碎嘴沿用本稿，不请求模型。</p>
+    <p>每次插话先选 Heckler，再选 Backseater，最后是 Viewer。通常只读一条，第二条要再过一关。每种身份每稿最多读一次。R 越高，插话、回嘴和特殊事件越常见。两人命中有机会触发事件，三人同时命中有 60% 机会。R1 和短句保持独白。相同配方和种子能复现弹幕骰点，模型每次写出的内容可能不同。</p>
+    <p class="note">灵感来自 xQc · 非官方创作工具 · v0.20.1</p>
+  </div>
+  <footer><button class="primary" data-close>明白了</button></footer>
+</dialog>
+<dialog id="manual">
+  <header><h2>手动复制</h2><button class="icon" data-close aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+  <div class="body stack"><p>浏览器未开放剪贴板。选中文字后按 Ctrl + C 或长按复制。</p><textarea rows="8" readonly></textarea></div>
+</dialog>
+<div id="toast" role="status" popover="manual"></div>
+<noscript>请在启用 JavaScript 的浏览器打开。</noscript>
+<script>/* local scripts */</script>
+</body>
+</html>

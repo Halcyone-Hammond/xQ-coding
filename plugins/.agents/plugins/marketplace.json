@@ -1,0 +1,20 @@
+{
+  "name": "max-cooking-local",
+  "interface": {
+    "displayName": "MAX COOKING"
+  },
+  "plugins": [
+    {
+      "name": "max-cooking",
+      "source": {
+        "source": "local",
+        "path": "./max-cooking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
