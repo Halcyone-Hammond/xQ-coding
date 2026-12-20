@@ -90,6 +90,29 @@ const LiveShow = (() => {
     }
     return rounds
   }
+  // R9 and R10 reserve three separate exchanges in a sufficiently long
+  // creative take. Retain the seeded casting and any earned R10 follow-up.
+  // The roll is still the source of the original bid diagnostics.
+  function fullConversation(seed,R,J,rolls) {
+    const existing=rolls.flatMap(r=>r.hits)
+    const remaining=roles.map((_,i)=>i).filter(i=>!existing.some(h=>h.index===i))
+    return [0,1,2].map(turn=>{
+      const prior=rolls.find(r=>r.turn===turn)
+      const die=name=>Math.floor(random(seed,'chatter/'+turn+'/'+name)*100)+1
+      const base=prior || {R,J,turn,gate:die('air'),values:[null,null,null],answers:[null,null,null],
+        bids:[],pair:null,chance:0,bonus:null,event:null,compact:false,position:0,interrupt:die('interrupt')<=profile(R,J).cut}
+      const previous=existing[turn]
+      const index=previous?.index??remaining.shift()
+      const role=roles[index]
+      const temper=previous?.temper??die(role+'/temper')
+      // Keep the model fields stable across J7–10. The delivery layer
+      // supplies the intensity for the same words.
+      const heated=J>=6 && (R===10 && turn===1 || temper<=profile(R,10).heat)
+      const hit={...previous,id:'ABC'[index]+'1',role,index,occurrence:0,reply:true,capped:false,temper,
+        mode:heated?'heated':'short',exchange:true}
+      return {...base,hits:[hit],exchange:true,interrupt:base.interrupt && (R===10 || turn>0)}
+    })
+  }
   const chant=/\b(?:(?:mega |mass )?swarm(?:ing)? (?:it|this|all|hard)|mega swarm(?:ing)?|super swarm|zerg (?:it|this)|max cooking)\b|全力冲|全员出动|大动员/i
   const assignment=/\b(?:one team|another team|grab one more person|put the team|get (?:the team|everyone|everybody|another team|a squad)|bring in (?:more|another))\b|(?:一队|另一队|再叫|加派|叫上大伙|全体出动|再拉一队)/i
   // Quiet delivery keeps the two neutral S4 calls from earlier releases.
@@ -104,14 +127,15 @@ const LiveShow = (() => {
     const pick=(name,items)=>items[Math.floor(random(p.seed,name)*items.length)]
     const cue=name=>pick(name,bank.juice[name])[index]
     const one=E===1 || /只(?:要|用|写|说)一句|one sentence/i.test(boundaries)
+    const subject=p.replayVersion==='0.20'?source:source.replace(/^I (?:want to|wanna|need to) (?=(?:make|build|create|design) )/i,'')
     const tiny=info.scene==='open' && !info.situation && info.act==='create' && !info.observation && !info.reported.length &&
       !info.literal.length && !info.locked.length && !/[。！？,，;；\n]|[.!?]\s+\S/.test(source.slice(0,-1)) &&
-      (/\p{Script=Han}/u.test(source)?source.length<=14:source.split(/\s+/).length<=5)
+      (/\p{Script=Han}/u.test(source)?source.length<=14:subject.split(/\s+/).length<=5)
     const count=one || E<3?0:E<7?1:E<9?2:3
     const silent=/不要弹幕|不加弹幕|禁止插话|不要插话|no (?:chat|audience|interruptions)/i.test(boundaries)
     const earlierAdvice=info.reported.some(r=>/backseater|指挥哥|指挥老哥/i.test(r.text))
     const openings=!count?0:E<5?1:E<8?2:3
-    const rounds=roll(p.seed,silent || info.limitsOnly?1:R,openings,undefined,earlierAdvice,J)
+    let rounds=roll(p.seed,silent || info.limitsOnly?1:R,openings,undefined,earlierAdvice,J)
     if(info.hold || info.literal.length || info.locked.length || Object.keys(p.locks||{}).length || I===1 || info.act!=='create')
       for(const r of rounds)for(const h of r.hits)delete h.volley
     // I9 and I10 ask for a second choice. A short game title can carry a
@@ -121,6 +145,12 @@ const LiveShow = (() => {
     const topic=(info.target||source).replace(/[“”"「」]/g,'').trim().split(/[,，。！？.!?\n]/)[0].split(/\s+/).slice(0,7).join(' ').slice(0,50) || (english?'that part':'刚才那句')
     const guarded=info.hold || info.limitsOnly || !!info.reported.length || !!info.literal.length ||
       /\x60|https?:|[a-z]:\\/i.test(boundaries) || I===1
+    // A scope such as “Macau only” still permits discussion. Locked
+    // paragraphs, quoted material and explicit audience limits take priority.
+    if(p.replayVersion!=='0.20' && R>=9 && openings===3 && I>=5 && !silent && !guarded && info.act==='create' &&
+       !Object.keys(p.locks||{}).length && !p.brief.fixed?.trim() && !delivery.fixed.test(boundaries) &&
+       !delivery.structured.test(boundaries) && !info.evidence.some(x=>x.dismissed))
+      rounds=fullConversation(p.seed,R,J,rounds)
     const peak=J===10 && !guarded && count && E>=4 && source.length<650 &&
       ['create','edit'].includes(info.act) && !Object.keys(p.locks||{}).length
     const sceneBurst=peak && Object.hasOwn(bank.bursts,key)
@@ -256,6 +286,12 @@ const LiveShow = (() => {
     const rates=profile(script.rounds[0].R,script.level)
     const rows=[]
     for(const r of script.rounds){
+      if(r.exchange){
+        const h=r.hits[0]
+        rows.push('第 '+(r.turn+1)+' 处 · 长稿三段接话 · '+h.role+' · '+modes[h.mode]+(h.volley?' · 追问 '+h.volley+' 回合':''))
+        if(r.event)rows.push('现场事件 · '+r.event[1])
+        continue
+      }
       rows.push('第 '+(r.turn+1)+' 处 · '+(!r.hits.length?'无人抢话':r.interrupt?'打断':'句间读')+
         (r.turn?'  入场 '+r.gate+'/'+rates.open[r.turn]:''))
       for(const i of priority){

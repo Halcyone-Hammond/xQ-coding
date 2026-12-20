@@ -338,12 +338,14 @@ function createTranslator(lexicon) {
     const script=show.plan({...p,brief},info,languageOf(p,brief))
     if(script){
       const subject=brief.text+' '+(brief.fixed||'')
-      script.mix={...p.levels,
+      // Opt-in replay of the published v0.20 listening samples. New
+      // drafts and ordinary MC3 recipes always use the current delivery.
+      script.mix={...p.levels,archived:p.replayVersion==='0.20',
         guard:info.hold || info.limitsOnly || !!info.reported.length || !!brief.fixed?.trim() ||
           delivery.fixed.test(subject) || delivery.structured.test(subject) || info.evidence.some(x=>x.dismissed) ||
           !['create','edit','open'].includes(info.act),
         color:/\b(?:great|good|awesome|spectacular|epic|cinematic|amazing|cool)\b|精彩|厉害|震撼|史诗|电影感|酷炫/i.test(info.effective)}
-      if(p.levels.J<=4)script.mic=''
+      if(p.levels.J<=(script.mix.archived?4:5))script.mic=''
     }
     if(script && info.domain==='film' && p.levels.C>=7 && p.levels.I>=5 && p.levels.E>=5 &&
       !script.one && !script.protected && info.scene==='open' && !info.situation && info.act==='create' &&

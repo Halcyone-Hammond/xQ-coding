@@ -45,7 +45,7 @@ const runs=ids.map(id=>JSON.parse(fs.readFileSync(path.join(samples,id+'.json'),
   }
   await page.goto(app)
   const buildTitle=await page.title()
-  assert.match(buildTitle,/0\.20(?:\.1)?$/)
+  assert.match(buildTitle,release ? /v0\.(?:20(?:\.1)?|21\.0)$/ : /v0\.21\.0$/)
   const archived=Boolean(release)&&buildTitle.endsWith('v0.20')
   await page.setViewportSize({width:1440,height:950})
   for(const [i,id] of ids.entries()){

@@ -19,7 +19,7 @@ const js = [
   'const DAILY_REFERENCE = '+JSON.stringify(JSON.parse(read('src/daily-reference.json')).spoken),
   'const MARK_REFERENCE = '+JSON.stringify(JSON.parse(read('src/mark-reference.json'))),
   'const personaArt = index => personaImages[index], personaImages = '+JSON.stringify(portraits),
-  ...['lines','juice-lines','everyday','macau','chat','scenes','asides','juice','cadence','mobilize','metrics','reading','dispatch','host','evidence','register','development','entertainment','mark','mark-ui','live-take','diction','local-speech','delivery','show','names','pitch','style','voice','engine','take','opencode','project','key-store','ai-ui','cooking','personas','persona-ui','app'].map(name => read('src/' + name + '.js'))
+  ...['lines','juice-lines','everyday','macau','chat','scenes','asides','juice','cadence','mobilize','metrics','reading','dispatch','host','evidence','register','development','entertainment','mark','mark-ui','live-take','diction','local-speech','quiet-lines','delivery','show','names','pitch','style','voice','engine','take','opencode','project','key-store','ai-ui','cooking','personas','persona-ui','app'].map(name => read('src/' + name + '.js'))
 ].join('\n;\n')
 new vm.Script(js)
 const file = read('src/console.html')

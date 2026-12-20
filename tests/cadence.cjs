@@ -105,12 +105,12 @@ const additional=[
   'Fix the crash when closing the settings panel.',
   'Make an inventory screen for my game.'
 ]
-function generate(heldOut=false,level=10,version=root){
+function generate(heldOut=false,level=10,version=root,replayVersion){
   const j=require(path.join(version,'JUICERS.json')), engine=require(path.join(version,'src/engine'))(j)
   const texts=[]
   const cases=heldOut==='extra'?additional.map((text,i)=>({text,i:60+i})):heldOut==='all'?[...testCases(false),...testCases(true)]:testCases(heldOut)
   for(const {text,i} of cases)for(let k=0;k<12;k++){
-    const p={...engine.makeRecipe(),levels:{J:level,U:4,I:8,C:7,E:8,R:8,S:8},seed:1000+100*i+k,brief:{text,fixed:''},locks:{}}
+    const p={...engine.makeRecipe(),replayVersion,levels:{J:level,U:4,I:8,C:7,E:8,R:8,S:8},seed:1000+100*i+k,brief:{text,fixed:''},locks:{}}
     texts.push(engine.compile(p).text)
   }
   return texts

@@ -4,6 +4,7 @@
 const VoiceMix=(()=>{
   const bank=typeof StageWords==='undefined'?require('./diction'):StageWords
   const vocabulary=typeof LiveLines==='undefined'?require('./lines'):LiveLines
+  const quiet=typeof QuietLines==='undefined'?require('./quiet-lines'):QuietLines
   const preset=Object.freeze({J:7,U:1,I:1,C:6,E:7,R:1,S:7})
   const preserve=({I,R,S})=>I<=4 && R===1 && S>=1 && S<=7
   const pure=levels=>levels.I===1 && preserve(levels)
@@ -90,10 +91,12 @@ const VoiceMix=(()=>{
     const pick=(key,rows)=>rows[(Math.floor(slot(key)*rows.length)+variation)%rows.length]
     const say=(key,rows)=>pick(key,rows)[chinese?1:0]
     const lazy=J<=4,hot=J>=9
-    const open=()=>say('start',energy[J])
-    const close=()=>say('end',tired[J])
+    const soft=!levels.archived && quiet.levels[J]
+    const open=()=>say('start',soft?energy[J].concat(soft.open):energy[J])
+    const close=()=>say('end',soft?(tired[J]||[]).concat(soft.close):tired[J])
     const why=()=>say('doubt',doubt)
-    const fill=k=>say('pause'+k,pause)
+    const wrap=(beat,line)=>quiet.fill(say('quiet/'+beat,soft[beat]),line)
+    const fill=k=>soft?wrap(k%2?'pause':'turn','').trim():say('pause'+k,pause)
     function highlight(allowName){
       const word=say('color',color[C])
       // A familiar comparison does not give the speaker technical knowledge.
@@ -123,7 +126,7 @@ const VoiceMix=(()=>{
       const headline=label[0].toUpperCase()+label.slice(1)
       return hot?'THAT BIT? '+label+'!':pick('tone',['That bit? '+headline+'.','That’s '+label+', dude.', 'Like, that right there? '+headline+'.'])
     }
-    return {pick,say,open,close,why,fill,highlight}
+    return {pick,say,open,close,why,fill,highlight,wrap}
   }
 
   // Split only at sentence boundaries outside quotes. No reconstruction
@@ -196,10 +199,12 @@ const VoiceMix=(()=>{
       const inserts=[]
       if(selected.length){
         for(let i=0;i<selected.length;i++){
-          if(J<=4)inserts.push(i===0?v.highlight(allowName):i===1?(cn?'嗯……':'Mhm…'):v.close())
+          if(J<=5)inserts.push(i===0?v.fill(1):i===1?v.fill(0):v.close())
           else inserts.push(i===0?v.highlight(allowName):i===1?null:v.fill(i))
         }
-      }else if(J<=4){
+      }else if(J<=5){
+        if(E>=6 && cuts.length)inserts.push(v.fill(1))
+        if(E>=8 && cuts.length>1)inserts.push(v.fill(0))
         if(E>=5)inserts.push(v.close())
       }else{
         if(E>=4)inserts.push(v.highlight(allowName))
@@ -208,14 +213,17 @@ const VoiceMix=(()=>{
         if(E>=8)inserts.push(v.fill(1))
         if(E>=9)inserts.push(v.say('spin',surge))
       }
-      if(E===10)inserts.push(J<=4?
+      if(E===10)inserts.push(J<=5?
         (cn?'就这一点，怎么还没说完啊……算了，算了，就这样吧。':'Still on that one thing. Still talking. Why am I still talking…'):
         (cn?'就这一个点，我讲了又讲、又讲，我还在讲。':'That one part. I keep saying it, I keep saying it, I’m STILL saying it.'))
       const points=cuts.concat(source.length)
       let start=0
       const at=new Map()
       for(const [i,line] of inserts.entries()){
-        const pos=points[selected[i]??(J<=4 || E===10 && i===inserts.length-1?points.length-1:Math.min(points.length-1,Math.floor((i+1)*points.length/(inserts.length+1))))]
+        const last=i===inserts.length-1
+        const natural=J<=5?i:Math.floor((i+1)*points.length/(inserts.length+1))
+        const slot=last && (J<=5 || E===10)?points.length-1:natural
+        const pos=points[Math.min(points.length-1,selected[i]??slot)]
         const nearby=source.slice(points[points.indexOf(pos)-1]||0,pos)
         const word=line?null:emphasis(nearby,cn)
         const speech=line || (word?echo(word,!cn,J>=9,v):v.fill(2))
@@ -251,20 +259,29 @@ const VoiceMix=(()=>{
     const sep=cn?'':' '
     const append=(i,line)=>{parts[i]+=sep+line}
     const first=parts[0]
-    if(J<=4){
+    const quietTake=J<=(s.mix.archived?4:5)
+    if(quietTake){
       if(s.one){
-        const lead=J===1?['Ugh… ','唉……']:J===2?['Mhm… ','嗯……']:J===3?['Sure, uh… ','好吧，呃……']:['Okay, ','好，']
+        const lead=J===1?['Ugh… ','唉……']:J===2?['Mhm… ','嗯……']:J===3?['Sure, uh… ','好吧，呃……']:J===4?['Okay, ','好，']:['So, ','那么，']
         parts[0]=lead[cn?1:0]+first
         return
       }
       const reflect=J===1 && I>=7 && E>=3
-      parts[0]=v.open()+sep+first
+      if(J<5)parts[0]=v.open()+sep+first
       if(reflect){
         const noun=s.original.match(/\bonly (?:button|way|thing|rule|control) (?:is |to )?(?:the )?([a-z]+)/i)?.[1] || emphasis(s.original,cn)
         const topic=noun?(cn?noun+'？':'The '+noun+'? '):''
         append(0,topic+v.why())
       }
-      if(E>=3)append(parts.length>1?Math.max(1,parts.length-2):0,v.close())
+      // Leave the requested callback last. Only wrap an entire spoken beat;
+      // never fill the middle of an identifier, locked sentence or direct quote.
+      if(!s.mix.archived && E>=6 && parts.length>=3 && !s.protected){
+        const at=parts.length>=4 && E>=7?2:1
+        const beat=at===2?'turn':'pause'
+        if(!/[“”"`]|https?:/i.test(parts[at]))parts[at]=v.wrap(beat,parts[at])
+        if(E>=9 && at===2 && !/[“”"`]|https?:/i.test(parts[1]))parts[1]=v.wrap('pause',parts[1])
+      }
+      if(E>=3 && E<10)append(Math.max(0,parts.length-2),v.close())
     }
     if(s.one || E<4)return
     const i=parts.length>2?1:0
@@ -275,9 +292,9 @@ const VoiceMix=(()=>{
     if(E===10){
       const at=Math.max(0,parts.length-2)
       const noun=emphasis(s.original,cn)
-      const line=J<=4?(cn?'说好只讲一句的，怎么还在讲……':'I was gonna say one thing. How am I still talking…'):
+      const line=quietTake?(cn?'说好只讲一句的，怎么还在讲……':'I was gonna say one thing. How am I still talking…'):
         noun?echo(noun,!cn,J>=8):v.say('overrun',surge)
-      const burst=J<=4?line:line+sep+v.say('spill',surge.filter(row=>!row.includes(line)))
+      const burst=quietTake?line:line+sep+v.say('spill',surge.filter(row=>!row.includes(line)))
       append(at,J<=6?burst.replace(/\b[A-Z]{3,}\b/g,t=>t.toLowerCase()).replace(/[!！]/g,cn?'。':'.'):burst)
     }
   }

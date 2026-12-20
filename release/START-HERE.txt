@@ -1,4 +1,4 @@
-MAX COOKING   /   SHOWTIME   /   v0.20.1
+MAX COOKING   /   SHOWTIME   /   v0.21.0
 =========================================
 
 01   开始使用
@@ -7,6 +7,10 @@ MAX COOKING   /   SHOWTIME   /   v0.20.1
 程序需要 .NET Framework 和 Microsoft Edge WebView2。没有模型也能使用离线词库。
 在「配方」里选「纯 xQcify」可保留同语种原句，只添加口气和动员。
 其他系统用浏览器打开 index.html。双语词库和造词示例见 Words.html。
+
+试试 J1 到 J5 的轻声口吻，100 组中英词句见 J1-J5-EN-ZH.csv。
+想看三轮弹幕，用允许展开的创作需求，设 I 5 以上、E 8 以上、R 9 或 10。
+固定原句、锁段或明确要求不插话时，程序不会强行安排三轮。
 
 02   给现有成稿打分
 

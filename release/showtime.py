@@ -1,12 +1,12 @@
 """Run after the desktop and web builds. Create offline packages without reading user settings."""
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
-import hashlib, json, re, sys, subprocess, os, tempfile
-from io import BytesIO
+import csv, hashlib, json, re, sys, subprocess, os, tempfile
+from io import BytesIO, StringIO
 
 base = Path(__file__).resolve().parents[1]
 os.chdir(base)
-version = '0.20.1'
+version = '0.21.0'
 app = 'MAX-COOKING-v'+version
 source = Path('preview/v020-showtime-933539')
 sha = lambda data: hashlib.sha256(data).hexdigest()
@@ -49,6 +49,17 @@ docs={'START-HERE.txt':text(read('release/START-HERE.txt').decode()),
       'models/README.txt':text(note),'MAX COOKING.exe':read('MAX COOKING.exe'),
       'index.html':read('index.html'),'Words.html':read('preview/v020-words.html'),
       'xQc-Mark.html':read('xQc-Mark.html')}
+# Generate the searchable sheet directly from the same offline bank as the app.
+bank=json.loads(subprocess.check_output(['node','-e',"process.stdout.write(JSON.stringify(require('./src/quiet-lines').levels))"]))
+sheet=StringIO(newline='')
+writer=csv.writer(sheet,quoting=csv.QUOTE_ALL)
+writer.writerow(['Juice','Slot','English','简体中文'])
+for level in range(1,6):
+    for slot in ('open','pause','turn','close'):
+        pairs=bank[level][slot]
+        assert len(pairs)==5 and all(len(pair)==2 and all(pair) for pair in pairs)
+        writer.writerows([f'J{level}',slot,en,zh] for en,zh in pairs)
+docs['J1-J5-EN-ZH.csv']=sheet.getvalue().encode('utf-8-sig')
 assert docs['MAX COOKING.exe'][:2]==b'MZ'
 assert ('v'+version+'</title>').encode() in docs['index.html']
 assert b'LOCAL / 05' in docs['index.html']

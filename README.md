@@ -1,10 +1,17 @@
 # MAX COOKING · Showtime
 
-[**下载 Showtime v0.20.1**](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.20.1/MAX-COOKING-v0.20.1-Showtime.zip) · [独立 xQc-Mark](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.20.1/xQc-Mark-v5.zip) · [会话插件](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.20.1/MAX-COOKING-plugins-v0.20.1.zip) · [版本说明与校验值](https://github.com/Halcyone-Hammond/xQ-coding/releases/tag/v0.20.1)
+[**下载 Showtime v0.21.0**](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.21.0/MAX-COOKING-v0.21.0-Showtime.zip) · [独立 xQc-Mark](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.21.0/xQc-Mark-v5.zip) · [会话插件](https://github.com/Halcyone-Hammond/xQ-coding/releases/download/v0.21.0/MAX-COOKING-plugins-v0.21.0.zip) · [版本说明与校验值](https://github.com/Halcyone-Hammond/xQ-coding/releases/tag/v0.21.0)
 
 把一句想法变成一条有直播语气、会改口、能跟弹幕吵架的中英文 Prompt。自己控制要不要发散、怎么表达、派多少人干活。已有成稿可以直接交给 xQc-Mark 评分。
 
 ![MAX COOKING 控制台，32 种人格、七个滑杆和 COOK 按钮](docs/console.png)
+
+## v0.21.0 的两组对比
+
+用同一条需求，先固定种子和构思，再一次动一个滑杆。
+
+- **想保留原句，只改说话方式？** 把 J 从 1 调到 5。现在有 100 组中英词句可用于开场、停顿、改口和收尾。比如 `Actually… {line}` 和「其实……{line}」会把那句话放回原处。完整包里的 `J1-J5-EN-ZH.csv` 可直接查阅。
+- **想让观众跟主播多聊几轮？** 用支持发散的创作需求，设 I ≥ 5、E ≥ 8，再把 R 调到 9 或 10。三位观众可以在三个不同段落各插一句，主播分别回应。短稿、锁定段落、固定原句和明确要求不插话的稿子不会强制补足三轮。
 
 ## 第一次用
 
@@ -23,7 +30,7 @@
 
 | 控制 | 影响 |
 |---|---|
-| J · Juice | 语气、停顿、复读和改口。J7 是日常档，J10 是持续亢奋。 |
+| J · Juice | 语气、停顿、复读和改口。J1 至 J5 用低强度词库，J7 是日常档，J10 是持续亢奋。 |
 | U · Understanding | 对题材的了解程度，以及解释和专业用词的深浅。 |
 | I · Imagination | 允许围绕原意增加多少想法。想保留已有要求可选「纯 xQcify」。 |
 | C · Cinematics | 动作、声音、形容词和电影感。 |
@@ -54,13 +61,15 @@
 node build.cjs
 node build-plugin.cjs
 node build-mark.cjs
-node --test tests/mark5.test.cjs
+node --test tests/mark5.test.cjs tests/quiet-radio.test.cjs
 node tests/mark5-rescore.cjs
 ```
 
 三个构建命令分别生成主页面、生成插件库、评分页面及评分插件库。重评脚本校验四份 TXT 的 SHA-256、旧版归档和新版结果，不调用模型。[Windows 桌面构建](desktop/README.md)还需要 llama.cpp、WebView2 SDK 和 .NET Framework。桌面构建完成后，运行 `python release/showtime.py` 可制作完整包、插件包、评分包和校验清单。
 
 ## English
+
+Version 0.21.0 adds 100 English–Chinese phrase pairs for quieter J1–J5 delivery. R9 and R10 support three separate chat replies in eligible long-form creative prompts.
 
 Download the [Showtime ZIP](https://github.com/Halcyone-Hammond/xQ-coding/releases/latest) and extract it. Launch `MAX COOKING.exe` on Windows x64, or open `index.html` on any desktop browser for offline use. Open `xQc-Mark.html` to score existing prompts. The app supports English and Chinese output. Optional GGUF model weights are distributed separately.
 

@@ -1,4 +1,4 @@
-# MAX COOKING v0.20.1 桌面版
+# MAX COOKING v0.21.0 桌面版
 
 面向 64 位 Windows。用户双击项目根目录的 **MAX COOKING.exe**。运行环境是 Windows 自带或已安装的 .NET Framework 和 Microsoft Edge WebView2 Runtime。本机已验证。桌面程序没有安装向导、命令窗口或外部浏览器标签页。
 

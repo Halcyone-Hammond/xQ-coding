@@ -1,6 +1,6 @@
 {
   "name": "max-cooking",
-  "version": "0.20.1",
+  "version": "0.21.0",
   "description": "Turn your brief into a single English or Chinese JUICERS prompt using the current session and an offline phrase bank.",
   "skills": "./skills/",
   "interface": {

@@ -11,7 +11,7 @@ function listening(save=false){
   const samples=[...read('PROMPTS.md').matchAll(/## \[.+?\]\(([\w-]+\.txt)\)\r?\n\r?\n(.+?)\r?\n\r?\n\x60(MC3-.*?)\x60/g)]
   const archive=crypto.createHash('sha256'),current={}
   for(const [,file,text,code] of samples){
-    const p=io.parse(code).data
+    const p={...io.parse(code).data,replayVersion:'0.20'}
     p.brief.text=text
     archive.update(read(file))
     const generated=engine.compile(p).text
@@ -25,7 +25,7 @@ function snapshot(save=false){
   for(const [key,group] of [['check',true],['extra','extra'],['all','all']]){
     cadence[key]={}
     for(const J of [3,6,7,8,9,10]){
-      const texts=c.generate(group,J)
+      const texts=c.generate(group,J,undefined,'0.20')
       const profile=c.profile(texts)
       const score=c.similarity(old.raw.profile,profile).score
       cadence[key][J]={n:texts.length,score,repetition:profile.metrics.repetition}

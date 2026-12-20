@@ -10,7 +10,7 @@ const presets={
   team:[6,4,7,6,8,5,4], coffee:[6,4,5,6,6,5,4], story:[6,4,7,6,9,4,3],
   radio:[6,4,7,6,8,7,4], maximum:[10,1,10,10,10,10,10]
 }
-const base=io.parse(sample.recipe).data
+const base={...io.parse(sample.recipe).data,replayVersion:'0.20'}
 base.brief={text:sample.options.brief,fixed:''}
 const fixed=sample.runs['9B'].content
 const round=n=>Math.round(n*10)/10
@@ -71,7 +71,7 @@ function recorded(selected){
   for(const J of [5,6,7,8,9,10]){
     const l=levels([J,...selected.slice(1)])
     const items=captures.map(({id,brief,recipe,raw})=>{
-      const p={...io.parse(recipe).data,levels:l,brief:{text:brief,fixed:''}}
+      const p={...io.parse(recipe).data,replayVersion:'0.20',levels:l,brief:{text:brief,fixed:''}}
       const {text}=api.parse({output_text:JSON.stringify(raw)},p)
       return {id,text,mark:mark.score(text,{brief,levels:l}).score,fit:mark.daily(text).score}
     })

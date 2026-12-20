@@ -13,7 +13,7 @@ const cook=(p,content)=>api.parse({choices:[{message:{content},finish_reason:'st
 const prepare=p=>api.request(p,{provider:'llama',model:api.llamaAlias})
 test('933539 preserves the Radio plan but four recorded takes get distinct openings, rebuttals and scene-specific assignments',()=>{
   const voices=new Set(),crews=new Set(),replies=new Set(),orders=new Set()
-  const p=movie()
+  const p={...movie(),replayVersion:'0.20'}
   const plan=prepare(p).script
   assert.equal(plan.key,'travelFilm')
   assert.equal(plan.pitch.domain,'film')

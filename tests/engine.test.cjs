@@ -228,7 +228,7 @@ test('Saved listening samples are reproducible plain text from the project',()=>
   const snapshot=require('../preview/v020-juice-bench.json').listening
   assert.equal(listening().original,'ab283cfb08305ab05d7db6fccce1ebf02f155c600d7bf271ea57407736431cf2')
   for (const [,name,text,code] of samples) {
-    const p=io.parse(code).data
+    const p={...io.parse(code).data,replayVersion:'0.20'}
     p.brief.text=text
     const generated=engine.compile(p).text
     // The only J6 archive is C8. It gains a single adjective beat.

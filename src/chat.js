@@ -171,6 +171,8 @@ const RadioChat = (() => {
       (en?tags:zhTags)[(Math.floor(script.seed/(hit.index+2))+hit.index)%tags.length]:voice
     const reading=introPick+(en?', ':'')+quote(ask)
     if(!hit.reply)return reading
+    // A quiet host keeps the actual response without a shouted interjection.
+    if((script.level<=5 && !script.mix?.archived) || (hit.mode==='short' && hit.exchange))return join(reading,response)
     if(hit.mode==='short'){
       // Use a whole clause. Never cut an identifier or half a word.
       const short=response.match(/^[^.!?。！？]+[.!?。！？]+/u)?.[0]||response

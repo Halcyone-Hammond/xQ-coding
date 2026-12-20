@@ -25,7 +25,7 @@ test('Pooled high-Juice cadence clears the text target on two separate prompt se
   for(const [key,split,n] of [['check',true,120],['extra','extra',144],['all','all',360]]){
     const repeats={}
     for(const J of [3,6,7,8,9,10]){
-      const texts=c.generate(split,J)
+      const texts=c.generate(split,J,undefined,'0.20')
       assert.equal(texts.length,n)
       const g=c.profile(texts)
       const score=c.similarity(raw,g).score

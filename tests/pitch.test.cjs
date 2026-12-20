@@ -50,7 +50,7 @@ test('Keep the v0.10 recording immutable, and recompose its fields under the new
   assert.equal(result.notice,'')
   checkShare(result)
   for(const key of ['speech','reaction','turn','payoff','heckler1','replyToHeckler1','backseater1','callback'])assert.ok(result.text.includes(take[key]),key)
-  assert.ok(!result.text.includes(take.replyToBackseater1))
+  assert.ok(result.text.includes(take.replyToBackseater1))
   for(const key of ['focusA','focusB'])assert.ok(result.text.includes(take[key].toUpperCase()))
   assert.match(result.text,/star[\s\S]*ZERG IT[\s\S]*MAX COOKING/i)
   assert.equal((result.text.match(/GTA 7/g)||[]).length,1)
@@ -70,7 +70,7 @@ test('A setting comes from the request only. Propose actions under one stable ru
   assert.doesNotMatch(guide(p),/cockroach|BMW|short brief|neon sign|drains your pay|xQc|zerg it|swarm it|juicers|OVERDOSE|example for input/i)
   for(const input of ['Build a cozy game.','Create a puzzle game for two friends on a train.','Write a short story.'])
     assert.doesNotMatch(guide(project(input)),/Grand Theft Auto|wanted stars/i)
-  assert.deepEqual(names(a),['speech','backseater1','situation','guess','reveal','blurt','heckler1','replyToHeckler1','reaction','turn','payoff','keyword','focusA','focusB','closeup','callback'])
+  assert.deepEqual(names(a),['speech','backseater1','replyToBackseater1','situation','guess','reveal','blurt','heckler1','replyToHeckler1','reaction','viewer1','replyToViewer1','turn','payoff','keyword','focusA','focusB','closeup','callback'])
   assert.deepEqual(names(a),Object.keys(a.body.response_format.json_schema.schema.properties))
   assert.equal(a.body.response_format.json_schema.schema.additionalProperties,false)
   p.draft={kind:'model',text:'Private previous idea'}

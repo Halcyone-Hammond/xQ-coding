@@ -339,7 +339,8 @@ function stageVoice({p,brief,info,language,pick,localize,script,show}) {
             focusA:t('the shortcut','近路'),focusB:t('the other route','绕远那条路'),
             closeup:t(long?'the moment the long way opens up':'the extra pay',long?'绕远那条路打开的瞬间':'多出来的那笔钱')
           })
-            paragraphs[paragraphs.length-1]=join(paragraphs.at(-1),t('I want a game where messing up can be the best part of the run.','我想要那种搞砸了反而可能更好玩的游戏。'))
+            const request=p.replayVersion==='0.20'?paragraphs.at(-1):paragraphs.at(-1).replace(/([\p{L}\p{N}])$/u,'$1'+t('.','。'))
+            paragraphs[paragraphs.length-1]=join(request,t('I want a game where messing up can be the best part of the run.','我想要那种搞砸了反而可能更好玩的游戏。'))
             line(t('Say I’ve got two ways to get there. Let the shortcut pay more if I pull it off.','比如去同一个地方有两条路，我想让成功抄近路的人多拿一笔钱。'))
             if(long)line(script.burst,t('If I miss it, let the long way open up. Give me a glimpse of what I would’ve missed if I’d taken the money.','如果没赶上，就让绕远的路打开。我要能瞥见刚才光顾着拿钱会错过什么。'))
             else if(script.burst)line(script.burst)
