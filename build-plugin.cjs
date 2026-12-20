@@ -30,4 +30,8 @@ for(const id of fs.readdirSync(target,{recursive:true})){
   const copy=path.join(target,id)
   if(fs.statSync(copy).isFile() && !assets.has(path.join(__dirname,id)))throw Error('Stale plugin asset '+id)
 }
-console.log('MAX COOKING plugin · '+assets.size+' engine files verified')
+if(process.argv.includes('--files')){
+  const lib=path.relative(__dirname,target)
+  const files=[...assets].map(file=>path.join(lib,path.relative(__dirname,file)).split(path.sep).join('/'))
+  process.stdout.write(JSON.stringify(files))
+}else console.log('MAX COOKING plugin · '+assets.size+' engine files verified')

@@ -1,6 +1,6 @@
 // Self-contained bilingual catalogue and replay. No provider or credentials.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
-const {engine,parse}=require('../src/take'),io=require('../src/project')(require('../JUICERS.json'),engine)
+const dictionaryOnly=process.argv.includes('--dictionary')
 const {color,words}=require('../src/diction'),{pairs}=require('../src/local-speech')
 const labels={vanish:'鼠标悬停',save:'保存失败',connection:'掉线',frames:'掉帧',load:'加载',motion:'动效',auth:'验证',failure:'报错',search:'搜索',voice:'碎嘴',audio:'音乐',travelFilm:'旅行剪辑',camera:'运镜',weight:'重量感',numbers:'读图',palette:'配色',control:'点击',layout:'布局',journey:'路程',writing:'行文',code:'代码',art:'画面',play:'玩法',choice:'取舍',generator:'提示词',hall:'走廊',light:'光线',mesh:'网格',resume:'续播',bakery:'烘焙',chest:'宝箱',dash:'冲刺',login:'登录',plugin:'插件',timer:'计时',cut:'剪点',checkout:'结算',cinema:'电影'}
 assert.deepEqual(Object.keys(labels),Object.keys(words))
@@ -9,6 +9,7 @@ function row(label,[en,zh,meaning='',gloss='']){
   return '<article><small>'+esc(label)+'</small><div lang="en">'+esc(en)+(meaning?'<span>'+esc(meaning)+'</span>':'')+'</div><div>'+esc(zh)+(gloss?'<span>'+esc(gloss)+'</span>':'')+'</div></article>'
 }
 function replay(i){
+  const {engine,parse}=require('../src/take'),io=require('../src/project')(require('../JUICERS.json'),engine)
   const d=require('../preview/v020-zh-9b-933539-'+i+'.json')
   assert.equal(d.status,200)
   const p=io.parse(d.recipe).data
@@ -20,11 +21,11 @@ const views=[
   ['临场造词','38 种场景，各备两种说法。C6 起有机会临时发明一个词，随口把它讲明白。',Object.entries(words).flatMap(([id,group])=>group.map(x=>row(labels[id],x)))],
   ['形容词','每档八种强调语气。C8 到 C10 还可能借用导演、歌手或动作明星来形容眼前的事。',color.flatMap((group,i)=>group.map(x=>row('C'+i,x)))],
   ['双语原句','先按整段匹配，再看单句。离线词库拿不准的表达会保留原文。',pairs.map((x,i)=>row(String(i+1).padStart(2,'0'),x))],
-  ['中文 9B 回放','本机 deepseek-v4-pro-qwen35-9b-heretic 的两份真实回包。正文用 v0.20 重新拼接，展开可核对当时的模型原文。', [1,3].map(replay)]
 ]
+if(!dictionaryOnly)views.push(['中文 9B 回放','本机 deepseek-v4-pro-qwen35-9b-heretic 的两份真实回包。正文用 v0.20 重新拼接，展开可核对当时的模型原文。', [1,3].map(replay)])
 const html=`<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MAX COOKING · 双语词库和 9B 回放</title>
+<title>MAX COOKING · 双语词库${dictionaryOnly?'':'和 9B 回放'}</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#121411;color:#f9efd9;font:17px/1.55 system-ui,"Microsoft YaHei",sans-serif}
@@ -60,7 +61,7 @@ summary{color:#ffcd82;cursor:pointer}
 pre{font-family:ui-monospace,Consolas,monospace}
 @media(max-width:660px){main{padding:24px 14px}article{grid-template-columns:1fr;gap:6px;padding:13px 15px}nav{display:grid;grid-template-columns:1fr 1fr;margin-top:16px}button{font-size:15px;padding:8px 4px}button b{margin-left:5px;font-size:12px}input{width:100%;max-width:none}.take{padding:15px}small{font-size:13px}}
 </style>
-<main><header><div><div class="logo">MAX COOKING　/　V0.20</div><h1>双语词库与实测回放</h1></div><input type="search" aria-label="在当前页签搜索" placeholder="搜场景或中英文表达"></header>
+<main><header><div><div class="logo">MAX COOKING${dictionaryOnly?'':'　/　V0.20'}</div><h1>双语词库${dictionaryOnly?'':'与实测回放'}</h1></div><input type="search" aria-label="在当前页签搜索" placeholder="搜场景或中英文表达"></header>
 <nav aria-label="词库分类">~buttons~</nav><output aria-live="polite"></output><p id="intro"></p>~tabs~</main>
 <script>
 const buttons=[...document.querySelectorAll('button')],tabs=[...document.querySelectorAll('section')],search=document.querySelector('input')
@@ -86,6 +87,7 @@ search.oninput=filter
 select(Math.max(0,tabs.findIndex(x=>'#'+x.id===location.hash)))
 </script></html>`.replace('~buttons~',views.map(([name,,rows])=>'<button>'+name+'<b>'+rows.length+'</b></button>').join(''))
 .replace('~tabs~',views.map(([,desc,rows],i)=>'<section id="'+['words','color','pairs','replay'][i]+'" data-intro="'+esc(desc)+'" '+(i?'hidden':'')+'>'+rows.join('\n')+'</section>').join('\n'))
+if(dictionaryOnly) return process.stdout.write(html)
 const file=path.resolve(__dirname,'../preview/v020-words.html')
 if(process.argv.includes('--write'))fs.writeFileSync(file,html)
 else assert.equal(fs.readFileSync(file,'utf8'),html)

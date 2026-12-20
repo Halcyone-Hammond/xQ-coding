@@ -2,9 +2,7 @@
 
 解压后双击 **xQc-Mark.html**，贴入成稿，点“开始评分”。也可以导入 UTF-8 TXT 或 MAX COOKING 项目 JSON。项目中的旧分不会被沿用。输入只在当前页面处理，导出的 JSON 会包含评分证据摘句。
 
-- `samples` 里有四份原始 TXT 与项目。导入项目可带入原始条件，导入 TXT 只带正文。
-- `comparison/mark5-933539.html` 可离线查看四份档案的原句和新旧分数。`csv` 列出全部 44 行对照，`json` 保存两版数据和校验值。
-- `mark-plugin/README.md` 说明如何安装 Codex 插件，或直接使用 Node.js 脚本。只用网页无需安装这些工具。
+`mark-plugin/README.md` 说明如何安装 Codex 插件，或直接使用 Node.js 脚本。只用网页无需安装这些工具。
 
 ## 如何读分
 

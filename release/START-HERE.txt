@@ -19,19 +19,9 @@ MAX COOKING   /   SHOWTIME   /   v0.21.0
 xQc-Mark 5 评估提需求时的语流与结构。Entertainment 2 和日常开麦单独列出。
 这些分数是基于文本的规则估计。打开 Score/README.md 可查看计分方法。
 
-03   澳门四稿
+03   可选插件和本机模型
 
-Macau/mark5-933539.html 是新版评分对照表，带原稿、新旧分数和依据。
-Macau/index.html 保留生成当时的 xQc-Mark 4 分数，便于对照历史结果。
-原始输入为 I wanna make a movie of my China trip, Macau only.
-配方为 J7 或 J10，U4 I7 C6 E8 R5 S4，EN，DUCK，TIBO，种子 933539。
-每个组合只有一份样本。重评使用相同原稿，没有再次调用模型。
-可把 Macau 里的 *.project.json 导入独立评分页或主程序。
-主程序导入后点「查看正文」即可。点 COOK 会再次生成。
-
-04   可选插件和本机模型
-
-生成插件见 plugins/README.md，支持 Codex 和 Claude Code。
+生成插件面向 Codex 和 Claude Code，不保证 Claude Code 可用。安装方法见 plugins/README.md。
 评分插件见 mark-plugin/README.md，支持 Codex。例子如下。
 $max-cooking:xqcify 日常 J7 C6 帮我做一个旅行短片
 $xqc-mark:score 给刚才的成稿打分，说明主要扣分依据。
@@ -45,9 +35,9 @@ EN   Quick start
 
 Extract the entire folder. On Windows x64 open MAX COOKING.exe. For offline use
 in a browser open index.html. Place your optional chat GGUF in models/.
-Open xQc-Mark.html to score a draft offline. See Macau/mark5-933539.html for
-the four archived prompts and their rescoring. Macau/index.html retains the
-original Mark 4 results. The two plugin directories contain setup instructions.
+Open xQc-Mark.html to score a draft offline. The generator plugin targets
+Codex and Claude Code. Claude Code compatibility is not guaranteed.
+The scoring plugin is for Codex. See plugins/README.md and mark-plugin/README.md.
 The generated speech and chat are fictional. This is an independent fan project.
 
 https://github.com/Halcyone-Hammond/xQ-coding

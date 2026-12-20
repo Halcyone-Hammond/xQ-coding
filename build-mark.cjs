@@ -5,8 +5,14 @@ const read=file=>fs.readFileSync(path.join(root,file),'utf8')
 const names=['mobilize','metrics','reading','dispatch','host','evidence','register','development','entertainment','mark','grade']
 const data=['daily-reference.json','mark-reference.json']
 const scripts=path.join(root,'mark-plugin/xqc-mark/scripts')
+const libraries=names.map(n=>n+'.js').concat(data)
+if(process.argv.includes('--files')){
+  const files=libraries.map(n=>'lib/'+n)
+  process.stdout.write(JSON.stringify(files.concat('score.cjs').map(n=>'mark-plugin/xqc-mark/scripts/'+n)))
+  return
+}
 fs.mkdirSync(path.join(scripts,'lib'),{recursive:true})
-for(const file of names.map(n=>n+'.js').concat(data)){
+for(const file of libraries){
   fs.copyFileSync(path.join(root,'src',file),path.join(scripts,'lib',file))
 }
 fs.copyFileSync(path.join(root,'scorer/score.cjs'),path.join(scripts,'score.cjs'))

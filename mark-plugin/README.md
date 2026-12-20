@@ -15,11 +15,11 @@ codex plugin add xqc-mark@xqc-mark-local
 
 ## 命令行
 
-在当前目录直接运行，无需安装插件。
+在当前目录运行以下示例，无需安装插件。也可以把自己的 TXT 或项目 JSON 文件路径放在脚本名后。
 
 ```powershell
-node ./xqc-mark/scripts/score.cjs ../samples/codex-j7.project.json
-node ./xqc-mark/scripts/score.cjs ../samples/9b-j10.txt --brief "I wanna make a movie of my China trip, Macau only." --recipe 10.4.7.6.8.5.4 --json
+"Build a timer. Keep the pause button." | node ./xqc-mark/scripts/score.cjs
+"Build a timer. Keep the pause button." | node ./xqc-mark/scripts/score.cjs --brief "Build a timer." --recipe 7.4.7.6.8.5.4 --json
 ```
 
 脚本读取 UTF-8。不给文件时从标准输入读取。加 `--input-json` 可传一行 JSON，例如 `{"text":"I want a clock. When I hit the bell, stop the clock.","brief":"Design a clock.","recipe":"7.4.7.6.8.5.4"}`。配方也接受 MC3 短码。`--json` 输出每条评分依据，可能有正文摘句。脚本忽略旧评分字段，只从原文和评分条件重新计算。

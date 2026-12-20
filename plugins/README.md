@@ -1,5 +1,7 @@
 # MAX COOKING · Codex 与 Claude Code 插件
 
+**生成插件面向 Codex 和 Claude Code，不保证 Claude Code 可用。**
+
 把一句想法变成一条可粘贴的 Prompt。默认只给原话加口气和动员。想让当前会话也参与构思，在开头写「日常」。插件不执行 Prompt 里描述的任务。它没有桌面窗口，也不会启动 llama.cpp、读取 GGUF、请求 OpenCode 或索要密钥。
 
 **额度由当前会话决定。** 写创意片段和最后回复都通过你当前登录的 Codex 或 Claude Code 完成。使用订阅时按宿主的适用额度计算，使用 API 或组织配置时取决于相应计费方式。纯 xQcify 的词库计算在本机完成，调用宿主对话本身仍可能计入用量。如果希望完全离线，可以使用桌面版的纯 xQcify。
@@ -17,7 +19,7 @@ codex plugin add max-cooking@max-cooking-local
 
 ```text
 $max-cooking:xqcify 给我做个番茄钟。只要开始和暂停，用完别弹通知。
-$max-cooking:xqcify 日常 J7 C9 种子 933539 把我这次中国之行剪成电影，只剪澳门。
+$max-cooking:xqcify 日常 J7 C9 把校园音乐节剪成一支短片。
 ```
 
 ## 用 Claude Code
@@ -38,7 +40,7 @@ claude --plugin-dir ./max-cooking
 试一句
 
 ```text
-/max-cooking:xqcify 日常 J7 C9 把我的澳门旅行剪成 45 秒预告片，只用已经拍到的画面。
+/max-cooking:xqcify 日常 J7 C9 把校园音乐节剪成 45 秒预告片，只用已经拍到的画面。
 /max-cooking:xqcify S1 Keep the first photo. Change only the lighting in the second one.
 ```
 
